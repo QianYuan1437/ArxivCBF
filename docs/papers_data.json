@@ -47,7 +47,7 @@
       ],
       "year": 2023,
       "date": "2023-09-13",
-      "citations": 0,
+      "citations": 121,
       "arxiv_id": "2309.06647",
       "paper_id": "8411dbe1fa93b50ea0206687c9ae2aba7cc936c8",
       "url": "https://arxiv.org/abs/2309.06647",
@@ -130,7 +130,7 @@
       ],
       "year": 2021,
       "date": "2021-10-11",
-      "citations": 0,
+      "citations": 138,
       "arxiv_id": "2110.05415",
       "paper_id": "22e586f420b596e398072b07b1d4a08c2a067c04",
       "url": "https://arxiv.org/abs/2110.05415",
@@ -382,7 +382,7 @@
       ],
       "year": 2019,
       "date": "2019-10-01",
-      "citations": 0,
+      "citations": 276,
       "arxiv_id": "1910.00555",
       "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
       "url": "https://arxiv.org/abs/1910.00555",
@@ -403,7 +403,7 @@
       ],
       "year": 2019,
       "date": "2019-03-27",
-      "citations": 2960,
+      "citations": 0,
       "arxiv_id": "1903.11199",
       "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
       "url": "https://arxiv.org/abs/1903.11199",
@@ -420,7 +420,7 @@
       ],
       "year": 2019,
       "date": "2019-03-12",
-      "citations": 456,
+      "citations": 0,
       "arxiv_id": "1903.04706",
       "paper_id": "220908593c4bf729041989905ea86ceea2de27d7",
       "url": "https://arxiv.org/abs/1903.04706",
@@ -467,7 +467,7 @@
       ],
       "year": 2018,
       "date": "2018-03-08",
-      "citations": 0,
+      "citations": 393,
       "arxiv_id": "1803.03035",
       "paper_id": "05dd18ae103bc20c012bb034ff0ead9be30f0e58",
       "url": "https://arxiv.org/abs/1803.03035",
@@ -501,7 +501,7 @@
       ],
       "year": 2016,
       "date": "2016-12-05",
-      "citations": 0,
+      "citations": 741,
       "arxiv_id": "1612.01554",
       "paper_id": "3098826a91ba89250332fa1de1881207e619d6ea",
       "url": "https://arxiv.org/abs/1612.01554",
@@ -1462,7 +1462,7 @@
           ],
           "year": 2023,
           "date": "2023-09-13",
-          "citations": 0,
+          "citations": 121,
           "arxiv_id": "2309.06647",
           "paper_id": "8411dbe1fa93b50ea0206687c9ae2aba7cc936c8",
           "url": "https://arxiv.org/abs/2309.06647",
@@ -1515,6 +1515,24 @@
           ]
         },
         {
+          "title": "Model-Free Safety-Critical Control for Robotic Systems",
+          "authors": [
+            "T. Molnár",
+            "Ryan K. Cosner",
+            "Andrew W. Singletary",
+            "Wyatt Ubellacker",
+            "A. Ames"
+          ],
+          "year": 2021,
+          "date": "2021-09-19",
+          "citations": 0,
+          "arxiv_id": "2109.09047",
+          "paper_id": "1d6b3af3199bcbf91c2a6b0a370fef7dcefede87",
+          "url": "https://arxiv.org/abs/2109.09047",
+          "abstract": "This paper presents a framework for the safety-critical control of robotic systems, when safety is defined on safe regions in the configuration space. To maintain safety, we synthesize a safe velocity based on control barrier function theory without relying on a -- potentially complicated -- high-fidelity dynamical model of the robot. Then, we track the safe velocity with a tracking controller. This culminates in model-free safety critical control. We prove theoretical safety guarantees for the proposed method. Finally, we demonstrate that this approach is application-agnostic. We execute an obstacle avoidance task with a Segway in high-fidelity simulation, as well as with a Drone and a Quadruped in hardware experiments.",
+          "subjects": []
+        },
+        {
           "title": "Backup Control Barrier Functions: Formulation and Comparative Study",
           "authors": [
             "Yuxiao Chen",
@@ -1555,6 +1573,56 @@
           ]
         },
         {
+          "title": "Guaranteed Obstacle Avoidance for Multi-Robot Operations With Limited Actuation: A Control Barrier Function Approach",
+          "authors": [
+            "Yuxiao Chen",
+            "Andrew W. Singletary",
+            "A. Ames"
+          ],
+          "year": 2021,
+          "date": "2021-01-01",
+          "citations": 204,
+          "arxiv_id": null,
+          "paper_id": "efb2073d738f7255fda32a5d713604b877643859",
+          "url": "https://www.semanticscholar.org/paper/efb2073d738f7255fda32a5d713604b877643859",
+          "abstract": "This letter considers the problem of obstacle avoidance for multiple robotic agents moving in an environment with obstacles. A decentralized supervisory controller is synthesized based on control barrier functions (CBF) that guarantees obstacle avoidance with limited actuation capability. The proposed method is applicable to general nonlinear robot dynamics and is scalable to an arbitrary number of agents. Agent-to-agent communication is not required, yet a simple broadcasting scheme improves the performance of the algorithm. The key idea is based on a control barrier function constructed with a backup controller, and we show that by assuming other agents respecting the same CBF condition, the supervisory control algorithm can be implemented decentrally and guarantees obstacle avoidance for all agents.",
+          "subjects": []
+        },
+        {
+          "title": "Multi-Layered Safety for Legged Robots via Control Barrier Functions and Model Predictive Control",
+          "authors": [
+            "Ruben Grandia",
+            "Andrew J. Taylor",
+            "A. Ames",
+            "Marco Hutter"
+          ],
+          "year": 2020,
+          "date": "2020-10-30",
+          "citations": 182,
+          "arxiv_id": "2011.00032",
+          "paper_id": "710531789f6b5f2184f048ccaef439a1c4d08894",
+          "url": "https://arxiv.org/abs/2011.00032",
+          "abstract": "The problem of dynamic locomotion over rough terrain requires both accurate foot placement together with an emphasis on dynamic stability. Existing approaches to this problem prioritize immediate safe foot placement over longer term dynamic stability considerations, or relegate the coordination of foot placement and dynamic stability to heuristic methods. We propose a multi-layered locomotion framework that unifies Control Barrier Functions (CBFs) with Model Predictive Control (MPC) to simultaneously achieve safe foot placement and dynamic stability. Our approach incorporates CBF based safety constraints both in a low frequency kinodynamic MPC formulation and a high frequency inverse dynamics tracking controller. This ensures that safety-critical execution is considered when optimizing locomotion over a longer horizon. We validate the proposed method in a 3D stepping-stone scenario in simulation and experimentally on the ANYmal quadruped platform.",
+          "subjects": []
+        },
+        {
+          "title": "Learning for Safety-Critical Control with Control Barrier Functions",
+          "authors": [
+            "Andrew J. Taylor",
+            "Andrew W. Singletary",
+            "Yisong Yue",
+            "A. Ames"
+          ],
+          "year": 2019,
+          "date": "2019-12-20",
+          "citations": 313,
+          "arxiv_id": "1912.10099",
+          "paper_id": "13ba3b487ed129afe749cf5a12bb7759341ca776",
+          "url": "https://arxiv.org/abs/1912.10099",
+          "abstract": "Modern nonlinear control theory seeks to endow systems with properties of stability and safety, and have been deployed successfully in multiple domains. Despite this success, model uncertainty remains a significant challenge in synthesizing safe controllers, leading to degradation in the properties provided by the controllers. This paper develops a machine learning framework utilizing Control Barrier Functions (CBFs) to reduce model uncertainty as it impact the safe behavior of a system. This approach iteratively collects data and updates a controller, ultimately achieving safe behavior. We validate this method in simulation and experimentally on a Segway platform.",
+          "subjects": []
+        },
+        {
           "title": "Adaptive Safety with Control Barrier Functions",
           "authors": [
             "Andrew J. Taylor",
@@ -1562,7 +1630,7 @@
           ],
           "year": 2019,
           "date": "2019-10-01",
-          "citations": 0,
+          "citations": 276,
           "arxiv_id": "1910.00555",
           "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
           "url": "https://arxiv.org/abs/1910.00555",
@@ -1583,7 +1651,7 @@
           ],
           "year": 2019,
           "date": "2019-03-27",
-          "citations": 2960,
+          "citations": 0,
           "arxiv_id": "1903.11199",
           "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
           "url": "https://arxiv.org/abs/1903.11199",
@@ -1600,7 +1668,7 @@
           ],
           "year": 2018,
           "date": "2018-03-08",
-          "citations": 0,
+          "citations": 393,
           "arxiv_id": "1803.03035",
           "paper_id": "05dd18ae103bc20c012bb034ff0ead9be30f0e58",
           "url": "https://arxiv.org/abs/1803.03035",
@@ -1619,7 +1687,7 @@
           ],
           "year": 2016,
           "date": "2016-12-05",
-          "citations": 0,
+          "citations": 741,
           "arxiv_id": "1612.01554",
           "paper_id": "3098826a91ba89250332fa1de1881207e619d6ea",
           "url": "https://arxiv.org/abs/1612.01554",
@@ -1628,9 +1696,450 @@
             "math.OC",
             "eess.SY"
           ]
+        },
+        {
+          "title": "Correctness Guarantees for the Composition of Lane Keeping and Adaptive Cruise Control",
+          "authors": [
+            "Xiangru Xu",
+            "J. Grizzle",
+            "P. Tabuada",
+            "A. Ames"
+          ],
+          "year": 2016,
+          "date": "2016-09-22",
+          "citations": 204,
+          "arxiv_id": "1609.06807",
+          "paper_id": "98af018e4e7243a5ab49a0657fbf8f7a0a3ef115",
+          "url": "https://arxiv.org/abs/1609.06807",
+          "abstract": "This paper develops a control approach with correctness guarantees for the simultaneous operation of lane keeping and adaptive cruise control. The safety specifications for these driver assistance modules are expressed in terms of set invariance. Control barrier functions (CBFs) are used to design a family of control solutions that guarantee the forward invariance of a set, which implies satisfaction of the safety specifications. The CBFs are synthesized through a combination of sum-of-squares program and physics-based modeling and optimization. A real-time quadratic program is posed to combine the CBFs with the performance-based controllers, which can be either expressed as control Lyapunov function conditions or as black-box legacy controllers. In both cases, the resulting feedback control guarantees the safety of the composed driver assistance modules in a formally correct manner. Importantly, the quadratic program admits a closed-form solution that can be easily implemented. The effectiveness of the control approach is demonstrated by simulations in the industry-standard vehicle simulator Carsim. Note to Practitioners—Safety is of paramount importance for the control of automated vehicles. This paper is motivated by the problem of designing controllers that are provably correct for the simultaneous operation of two driver assistance modules, lane keeping and adaptive cruise control. This is a challenging problem partially, because the lateral and longitudinal dynamics of the vehicles are coupled, with few results known to exist that provide formal guarantees. In this paper, we employ an assume-guarantee formalism between these two subsystems, such that they can be considered individually; based on that, we use optimization to design safe sets that serves as “supervisors” for vehicle behavior, such that the trajectories of the closed-loop system are confined within the safe sets using predetermined bounds on wheel force and steering angle. The feedback controller is constructed by solving convex quadratic programs online, which can also be given in closed form, making the implementation much easier. One particular advantage of this control approach is that the safety set and the performance controller can be designed separately, which enables the integration of a legacy controller into a correct-by-construction solution.",
+          "subjects": []
+        },
+        {
+          "title": "Control Barrier Function Based Quadratic Programs for Safety Critical Systems",
+          "authors": [
+            "A. Ames",
+            "Xiangru Xu",
+            "J. Grizzle",
+            "P. Tabuada"
+          ],
+          "year": 2016,
+          "date": "2016-09-21",
+          "citations": 3328,
+          "arxiv_id": "1609.06408",
+          "paper_id": "291a176dc906f31e8faf760911a61f0ca9bde444",
+          "url": "https://arxiv.org/abs/1609.06408",
+          "abstract": "Safety critical systems involve the tight coupling between potentially conflicting control objectives and safety constraints. As a means of creating a formal framework for controlling systems of this form, and with a view toward automotive applications, this paper develops a methodology that allows safety conditions—expressed as  control barrier functions—to be unified with performance objectives—expressed as control Lyapunov functions—in the context of real-time optimization-based controllers. Safety conditions are specified in terms of forward invariance of a set, and are verified via two novel generalizations of barrier functions; in each case, the existence of a barrier function satisfying Lyapunov-like conditions implies forward invariance of the set, and the relationship between these two classes of barrier functions is characterized. In addition, each of these formulations yields a notion of control barrier function (CBF), providing inequality constraints in the control input that, when satisfied, again imply forward invariance of the set. Through these constructions, CBFs can naturally be unified with control Lyapunov functions (CLFs) in the context of a quadratic program (QP); this allows for the achievement of control objectives (represented by CLFs) subject to conditions on the admissible states of the system (represented by CBFs). The mediation of safety and performance through a QP is demonstrated on adaptive cruise control and lane keeping, two automotive control problems that present both safety and performance considerations coupled with actuator bounds.",
+          "subjects": []
+        },
+        {
+          "title": "Control barrier function based quadratic programs with application to bipedal robotic walking",
+          "authors": [
+            "Shao-Chen Hsu",
+            "Xiangru Xu",
+            "A. Ames"
+          ],
+          "year": 2015,
+          "date": "2015-07-01",
+          "citations": 255,
+          "arxiv_id": null,
+          "paper_id": "591898dabb9237accc4adb3fbe94d2ce1fc5fe07",
+          "url": "https://www.semanticscholar.org/paper/591898dabb9237accc4adb3fbe94d2ce1fc5fe07",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Control barrier function based quadratic programs with application to adaptive cruise control",
+          "authors": [
+            "A. Ames",
+            "J. Grizzle",
+            "P. Tabuada"
+          ],
+          "year": 2014,
+          "date": "2014-12-01",
+          "citations": 1136,
+          "arxiv_id": null,
+          "paper_id": "14e3102e6d9cd166f3a7eac1acf1eb36ed4c961b",
+          "url": "https://www.semanticscholar.org/paper/14e3102e6d9cd166f3a7eac1acf1eb36ed4c961b",
+          "abstract": "",
+          "subjects": []
         }
       ],
-      []
+      [
+        {
+          "title": "A Review of Current State-of-the-Art Control Methods for Lower-Limb Powered Prostheses",
+          "authors": [
+            "Rachel Gehlhar",
+            "Maegan Tucker",
+            "A. Young",
+            "A. Ames"
+          ],
+          "year": 2023,
+          "date": "2023-04-01",
+          "citations": 146,
+          "arxiv_id": null,
+          "paper_id": "bd672b67c67982ed1e5cc7be47f15612d34561f3",
+          "url": "https://www.semanticscholar.org/paper/bd672b67c67982ed1e5cc7be47f15612d34561f3",
+          "abstract": "Lower-limb prostheses aim to restore ambulatory function for individuals with lower-limb amputations. While the design of lower-limb prostheses is important, this paper focuses on the complementary challenge — the control of lower-limb prostheses. Specifically, we focus on powered prostheses, a subset of lower-limb prostheses, which utilize actuators to inject mechanical power into the walking gait of a human user. In this paper, we present a review of existing control strategies for lower-limb powered prostheses, including the control objectives, sensing capabilities, and control methodologies. We separate the various control methods into three main tiers of prosthesis control: high-level control for task and gait phase estimation, mid-level control for desired torque computation (both with and without the use of reference trajectories), and low-level control for enforcing the computed torque commands on the prosthesis. In particular, we focus on the high- and mid-level control approaches in this review. Additionally, we outline existing methods for customizing the prosthetic behavior for individual human users. Finally, we conclude with a discussion on future research directions for powered lower-limb prostheses based on the potential of current control methods and open problems in the field.",
+          "subjects": []
+        },
+        {
+          "title": "3-D Underactuated Bipedal Walking via H-LIP Based Gait Synthesis and Stepping Stabilization",
+          "authors": [
+            "Xiaobin Xiong",
+            "A. Ames"
+          ],
+          "year": 2021,
+          "date": "2021-01-23",
+          "citations": 0,
+          "arxiv_id": "2101.09588",
+          "paper_id": "0c4ddb5138b8a473c7dcb5a2bd0933a9bcf3c4a8",
+          "url": "https://arxiv.org/abs/2101.09588",
+          "abstract": "In this article, we holistically present a hybrid-linear inverted pendulum (H-LIP) based approach for synthesizing and stabilizing 3-D foot-underactuated bipedal walking, with an emphasis on thorough hardware realization. The H-LIP is proposed to capture the essential components of the underactuated and actuated part of the robotic walking. The robot walking gait is then directly synthesized based on the H-LIP. We comprehensively characterize the periodic orbits of the H-LIP and provably derive the stepping stabilization via its step-to-step (S2S) dynamics, which is then utilized to approximate the S2S dynamics of the horizontal state of the center of mass of the robotic walking. The approximation facilities a H-LIP based stepping controller to provide desired step sizes to stabilize the robotic walking. By realizing the desired step sizes, the robot achieves dynamic and stable walking. The approach is fully evaluated in both simulation and experiment on the 3-D underactuated bipedal robot Cassie, which demonstrates dynamic walking behaviors with both high versatility and robustness.",
+          "subjects": []
+        },
+        {
+          "title": "Biofuel-powered soft electronic skin with multiplexed and wireless sensing for human-machine interfaces",
+          "authors": [
+            "You Yu",
+            "Joanna M. Nassar",
+            "Changhao Xu",
+            "Ji-Hong Min",
+            "Yi-Ran Yang",
+            "A. Dai",
+            "Rohan Doshi",
+            "A-Qian Huang",
+            "Yu Song",
+            "Rachel Gehlhar",
+            "A. Ames",
+            "W. Gao"
+          ],
+          "year": 2020,
+          "date": "2020-04-22",
+          "citations": 575,
+          "arxiv_id": null,
+          "paper_id": "77c43b586a48c9479df634e7e283b7160fa0b2fc",
+          "url": "https://www.semanticscholar.org/paper/77c43b586a48c9479df634e7e283b7160fa0b2fc",
+          "abstract": "A flexible and fully biofuel-powered electronic skin enables continuous, multiplexed, and multimodal wireless sensing. Existing electronic skin (e-skin) sensing platforms are equipped to monitor physical parameters using power from batteries or near-field communication. For e-skins to be applied in the next generation of robotics and medical devices, they must operate wirelessly and be self-powered. However, despite recent efforts to harvest energy from the human body, self-powered e-skin with the ability to perform biosensing with Bluetooth communication are limited because of the lack of a continuous energy source and limited power efficiency. Here, we report a flexible and fully perspiration-powered integrated electronic skin (PPES) for multiplexed metabolic sensing in situ. The battery-free e-skin contains multimodal sensors and highly efficient lactate biofuel cells that use a unique integration of zero- to three-dimensional nanomaterials to achieve high power intensity and long-term stability. The PPES delivered a record-breaking power density of 3.5 milliwatt·centimeter−2 for biofuel cells in untreated human body fluids (human sweat) and displayed a very stable performance during a 60-hour continuous operation. It selectively monitored key metabolic analytes (e.g., urea, NH4+, glucose, and pH) and the skin temperature during prolonged physical activities and wirelessly transmitted the data to the user interface using Bluetooth. The PPES was also able to monitor muscle contraction and work as a human-machine interface for human-prosthesis walking.",
+          "subjects": []
+        },
+        {
+          "title": "FROST∗: Fast robot optimization and simulation toolkit",
+          "authors": [
+            "Ayonga Hereid",
+            "A. Ames"
+          ],
+          "year": 2017,
+          "date": "2017-09-01",
+          "citations": 141,
+          "arxiv_id": null,
+          "paper_id": "af219de529ea19a6d0d0ec71588e7a05ee408cbf",
+          "url": "https://www.semanticscholar.org/paper/af219de529ea19a6d0d0ec71588e7a05ee408cbf",
+          "abstract": "This paper presents FROST, an open-source MATLAB toolkit for modeling, trajectory optimization and simulation of hybrid dynamical systems with a particular focus in dynamic locomotion. The design objective of FROST is to provide a unified software environment for developing model-based control and motion planning algorithms for robotic systems whose dynamics is hybrid in nature. In particular, FROST uses directed graphs to describe the underlying discrete structure of hybrid system models, which renders it capable of representing a wide variety of robotic systems. Equipped with a custom symbolic math toolbox in MATLAB using Wolfram Mathematica, one can rapidly prototype the mathematical model of robot kinematics and dynamics and generate optimized code of symbolic expressions to boost the speed of optimization and simulation in FROST. In favor of agile and dynamic behaviors, we utilize virtual constraint based motion planning and feedback controllers for robotic systems to exploit the full-order dynamics of the model. Moreover, FROST provides a fast and tractable framework for planning optimal trajectories of hybrid dynamical systems using advanced direct collocation algorithms. FROST has been successfully used to synthesize dynamic walking in multiple bipedal robots. Case studies of such applications are considered in this paper, wherein different types of walking gaits are generated for two specific humanoid robots and validated in simulation.",
+          "subjects": []
+        },
+        {
+          "title": "Safety Barrier Certificates for Collisions-Free Multirobot Systems",
+          "authors": [
+            "Li Wang",
+            "A. Ames",
+            "M. Egerstedt"
+          ],
+          "year": 2017,
+          "date": "2017-02-15",
+          "citations": 941,
+          "arxiv_id": null,
+          "paper_id": "052d232a33bb5efade235f8b1b06a3db83eddf4e",
+          "url": "https://www.semanticscholar.org/paper/052d232a33bb5efade235f8b1b06a3db83eddf4e",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "The Robotarium: A remotely accessible swarm robotics research testbed",
+          "authors": [
+            "Daniel Pickem",
+            "Paul Glotfelter",
+            "Li Wang",
+            "Mark L. Mote",
+            "A. Ames",
+            "E. Feron",
+            "M. Egerstedt"
+          ],
+          "year": 2016,
+          "date": "2016-09-15",
+          "citations": 0,
+          "arxiv_id": "1609.04730",
+          "paper_id": "b8495ed03a0163f056fa372f55a52ec491cb2869",
+          "url": "https://arxiv.org/abs/1609.04730",
+          "abstract": "This paper describes the Robotarium — a remotely accessible, multi-robot research facility. The impetus behind the Robotarium is that multi-robot testbeds constitute an integral and essential part of the multi-robot research cycle, yet they are expensive, complex, and time-consuming to develop, operate, and maintain. These resource constraints, in turn, limit access for large groups of researchers and students, which is what the Robotarium is remedying by providing users with remote access to a state-of-the-art multi-robot test facility. This paper details the design and operation of the Robotarium and discusses the considerations one must take when making complex hardware remotely accessible. In particular, safety must be built into the system already at the design phase without overly constraining what coordinated control programs users can upload and execute, which calls for minimally invasive safety routines with provable performance guarantees.",
+          "subjects": []
+        },
+        {
+          "title": "Multi-objective compositions for collision-free connectivity maintenance in teams of mobile robots",
+          "authors": [
+            "Li Wang",
+            "A. Ames",
+            "M. Egerstedt"
+          ],
+          "year": 2016,
+          "date": "2016-08-24",
+          "citations": 0,
+          "arxiv_id": "1608.06887",
+          "paper_id": "ef972c09aceba050ef190938a6c24952b4da3b3f",
+          "url": "https://arxiv.org/abs/1608.06887",
+          "abstract": "Compositional barrier functions are proposed in this paper to systematically compose multiple objectives for teams of mobile robots. The objectives are first encoded as barrier functions, and then composed using AND and OR logical operators. The advantage of this approach is that compositional barrier functions can provably guarantee the simultaneous satisfaction of all composed objectives. The compositional barrier functions are applied to the example of ensuring collision avoidance and static/dynamical graph connectivity of teams of mobile robots. The resulting composite safety and connectivity barrier certificates are verified experimentally on a team of four mobile robots.",
+          "subjects": []
+        },
+        {
+          "title": "3D dynamic walking with underactuated humanoid robots: A direct collocation framework for optimizing hybrid zero dynamics",
+          "authors": [
+            "Ayonga Hereid",
+            "Eric A. Cousineau",
+            "C. Hubicki",
+            "A. Ames"
+          ],
+          "year": 2016,
+          "date": "2016-05-16",
+          "citations": 207,
+          "arxiv_id": null,
+          "paper_id": "d8a407784425a8b988a84f57e7adb52e0c23efc3",
+          "url": "https://www.semanticscholar.org/paper/d8a407784425a8b988a84f57e7adb52e0c23efc3",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Valkyrie: NASA's First Bipedal Humanoid Robot",
+          "authors": [
+            "N. Radford",
+            "Philip Strawser",
+            "K. Hambuchen",
+            "J. Mehling",
+            "W. Verdeyen",
+            "A. S. Donnan",
+            "James Holley",
+            "Jairo Sanchez",
+            "Vienny Nguyen",
+            "L. Bridgwater",
+            "R. Berka",
+            "R. Ambrose",
+            "Mason Myles Markee",
+            "N. J. Fraser-Chanpong",
+            "C. McQuin",
+            "J. Yamokoski",
+            "Stephen Hart",
+            "R. Guo",
+            "Adam H. Parsons",
+            "Brian J. Wightman",
+            "Paul Dinh",
+            "Barrett Ames",
+            "Charles Blakely",
+            "Courtney Edmondson",
+            "B. Sommers",
+            "Rochelle Rea",
+            "Chad Tobler",
+            "H. Bibby",
+            "Brice Howard",
+            "Lei Niu",
+            "Andrew Lee",
+            "M. Conover",
+            "L. Truong",
+            "R. Reed",
+            "David Chesney",
+            "R. Platt",
+            "Gwendolyn Johnson",
+            "Chien-Liang Fok",
+            "N. Paine",
+            "L. Sentis",
+            "Eric A. Cousineau",
+            "Ryan W. Sinnet",
+            "Jordan Lack",
+            "M. Powell",
+            "B. Morris",
+            "A. Ames",
+            "Jide Akinyode"
+          ],
+          "year": 2015,
+          "date": "2015-01-23",
+          "citations": 314,
+          "arxiv_id": null,
+          "paper_id": "f710201366d7c59c5b8e3916856b0351031c33ea",
+          "url": "https://www.semanticscholar.org/paper/f710201366d7c59c5b8e3916856b0351031c33ea",
+          "abstract": "In December 2013, 16 teams from around the world gathered at Homestead Speedway near Miami, FL to participate in the DARPA Robotics Challenge (DRC) Trials, an aggressive robotics competition partly inspired by the aftermath of the Fukushima Daiichi reactor incident. While the focus of the DRC Trials is to advance robotics for use in austere and inhospitable environments, the objectives of the DRC are to progress the areas of supervised autonomy and mobile manipulation for everyday robotics. NASA's Johnson Space Center led a team comprised of numerous partners to develop Valkyrie, NASA's first bipedal humanoid robot. Valkyrie is a 44 degree‐of‐freedom, series elastic actuator‐based robot that draws upon over 18 years of humanoid robotics design heritage. Valkyrie's application intent is aimed at not only responding to events like Fukushima, but also advancing human spaceflight endeavors in extraterrestrial planetary settings. This paper presents a brief system overview, detailing Valkyrie's mechatronic subsystems, followed by a summarization of the inverse kinematics‐based walking algorithm employed at the Trials. Next, the software and control architectures are highlighted along with a description of the operator interface tools. Finally, some closing remarks are given about the competition, and a vision of future work is provided.",
+          "subjects": []
+        },
+        {
+          "title": "Control Barrier Certificates for Safe Swarm Behavior",
+          "authors": [
+            "Urs Borrmann",
+            "Li Wang",
+            "A. Ames",
+            "M. Egerstedt"
+          ],
+          "year": 2015,
+          "date": "2015",
+          "citations": 293,
+          "arxiv_id": null,
+          "paper_id": "925655adec35cc211332dd8e4c11c5ceebcd91f1",
+          "url": "https://www.semanticscholar.org/paper/925655adec35cc211332dd8e4c11c5ceebcd91f1",
+          "abstract": "Abstract Multi-agent robotics involves the coordination of large numbers of robots, which leads to significant challenges in terms of collision avoidance. This paper generates provably collision free swarm behaviours by constructing swarm safety control barrier certificates. The safety barrier, implemented via an optimization-based controller, serves as a low level safety controller formally ensuring the forward invariance of the safe operating set. In addition, the proposed method naturally combines the goals of collision avoidance and interference with the coordination laws in a unified and computationally efficient manner. The centralized version of safety barrier certificate is designed on double integrator dynamic model, and then a decentralized formulation is proposed as a less computationally intensive and more scalable solution. The safety barrier certificate is validated in simulation and implemented experimentally on multiple mobile robots; the proposed optimization-based controller successfully generates collision free control commands with minimal overall impact on the coordination control laws.",
+          "subjects": []
+        },
+        {
+          "title": "Models, feedback control, and open problems of 3D bipedal robotic walking",
+          "authors": [
+            "J. Grizzle",
+            "C. Chevallereau",
+            "Ryan W. Sinnet",
+            "A. Ames"
+          ],
+          "year": 2014,
+          "date": "2014-08-01",
+          "citations": 353,
+          "arxiv_id": null,
+          "paper_id": "fdf409152397b4914e285f97ca8a262603fdac3b",
+          "url": "https://www.semanticscholar.org/paper/fdf409152397b4914e285f97ca8a262603fdac3b",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Rapidly Exponentially Stabilizing Control Lyapunov Functions and Hybrid Zero Dynamics",
+          "authors": [
+            "A. Ames",
+            "Kevin S. Galloway",
+            "Koushil Sreenath",
+            "J. Grizzle"
+          ],
+          "year": 2014,
+          "date": "2014-01-10",
+          "citations": 472,
+          "arxiv_id": null,
+          "paper_id": "5d5e595181a487dbd603ad9643e3ae2c51550354",
+          "url": "https://www.semanticscholar.org/paper/5d5e595181a487dbd603ad9643e3ae2c51550354",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Human-Inspired Control of Bipedal Walking Robots",
+          "authors": [
+            "A. Ames"
+          ],
+          "year": 2014,
+          "date": "2014-01-10",
+          "citations": 227,
+          "arxiv_id": null,
+          "paper_id": "444241b17653e20a784a2e11891edb8535f0befa",
+          "url": "https://www.semanticscholar.org/paper/444241b17653e20a784a2e11891edb8535f0befa",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Torque Saturation in Bipedal Robotic Walking Through Control Lyapunov Function-Based Quadratic Programs",
+          "authors": [
+            "Kevin S. Galloway",
+            "Koushil Sreenath",
+            "A. Ames",
+            "J. Grizzle"
+          ],
+          "year": 2013,
+          "date": "2013-02-28",
+          "citations": 0,
+          "arxiv_id": "1302.7314",
+          "paper_id": "da20ec99ef6f6c009133d000f207ca2f82f5f037",
+          "url": "https://arxiv.org/abs/1302.7314",
+          "abstract": "This paper presents a novel method to address the actuator saturation for nonlinear hybrid systems by directly incorporating user-defined input bounds in a controller design. In particular, we consider the application of bipedal walking and show that our method [based on a quadratic programming (QP) implementation of a control Lyapunov function (CLF)-based controller] enables a gradual performance degradation while still continuing to walk under increasingly stringent input bounds. We draw on our previous work, which has demonstrated the effectiveness of the CLF-based controllers for stabilizing periodic gaits for biped walkers. This paper presents a framework, which results in more effective handling of control saturations and provides a means for incorporating a whole family of user-defined constraints into the online computation of a CLF-based controller. This paper concludes with an experimental validation of the main results on the bipedal robot MABEL, demonstrating the usefulness of the QP-based CLF approach for real-time robotic control.",
+          "subjects": []
+        },
+        {
+          "title": "Towards the Unification of Locomotion and Manipulation through Control Lyapunov Functions and Quadratic Programs",
+          "authors": [
+            "A. Ames",
+            "M. Powell"
+          ],
+          "year": 2013,
+          "date": "2013",
+          "citations": 106,
+          "arxiv_id": null,
+          "paper_id": "2845211725fce10387756116a443236534ea26da",
+          "url": "https://www.semanticscholar.org/paper/2845211725fce10387756116a443236534ea26da",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "First Steps toward Automatically Generating Bipedal Robotic Walking from Human Data",
+          "authors": [
+            "A. Ames"
+          ],
+          "year": 2012,
+          "date": "2012",
+          "citations": 86,
+          "arxiv_id": null,
+          "paper_id": "849551945a1c0c656778fdcdd7f5f5f2291e30e8",
+          "url": "https://www.semanticscholar.org/paper/849551945a1c0c656778fdcdd7f5f5f2291e30e8",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "3D Bipedal Robotic Walking: Models, Feedback Control, and Open Problems",
+          "authors": [
+            "J. Grizzle",
+            "C. Chevallereau",
+            "A. Ames",
+            "Ryan W. Sinnet"
+          ],
+          "year": 2010,
+          "date": "2010-09-01",
+          "citations": 150,
+          "arxiv_id": null,
+          "paper_id": "3b808fa389bcc8a1c89b83381ef82842661f4bb8",
+          "url": "https://www.semanticscholar.org/paper/3b808fa389bcc8a1c89b83381ef82842661f4bb8",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "CNS energy metabolism as related to function.",
+          "authors": [
+            "A. Ames"
+          ],
+          "year": 2000,
+          "date": "2000-11-01",
+          "citations": 683,
+          "arxiv_id": null,
+          "paper_id": "e4c04bc9608fcf79706a8051bc70333f3ceea40c",
+          "url": "https://www.semanticscholar.org/paper/e4c04bc9608fcf79706a8051bc70333f3ceea40c",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Energy metabolism of rabbit retina as related to function: high cost of Na+ transport",
+          "authors": [
+            "A. Ames",
+            "Y.-Y. Li",
+            "EC Heher",
+            "CR Kimble"
+          ],
+          "year": 1992,
+          "date": "1992-03-01",
+          "citations": 445,
+          "arxiv_id": null,
+          "paper_id": "7f59b4b0a6360c1b4bebdc2098950b71edccf087",
+          "url": "https://www.semanticscholar.org/paper/7f59b4b0a6360c1b4bebdc2098950b71edccf087",
+          "abstract": "Experiments designed to examine the energy requirements of neurophysiological function were performed on isolated rabbit retina. Function was altered by photic stimulation or by function-specific drugs, and the response of energy metabolism was assessed by simultaneous measurements of O2 consumption and lactate production. In other experiments, the supply of O2 or glucose was reduced and the effect on energy metabolism and electrophysiological function was observed. Energy requirements under control conditions in darkness were high, with O2 consumption (per gm dry wt) at 11.3 mumol min-1, with lactate production at 14.8 mumol min-1, and with the derived value for glucose consumption at 9.3 mumol min-1 and for high-energy phosphate (approximately P) generation at 82.6 mumol min-1. Energy reserves were small. Removing glucose abolished the b-wave of the electroretinogram (ERG) with a t1/2 of 1 min, but did not immediately affect O2 consumption or the PIII of the ERG. Removing O2 caused increases of up to 2.7-fold in glycolysis (Pasteur effect) and caused both PIII and b- wave to fail, with a t1/2 of about 5 min. Neurotransmission through the inner retina was supported almost entirely by glycolysis, as evidenced by large increases in lactate production in response to flashing light and decreases in response to transmitter blockers (2.3-fold overall change), with no change in O2 consumption. Phototransduction, on the other hand, was normally supported by oxidative metabolism. The dark current accounted for 41% of the retina's O2 consumption. With O2 reduced, the dark current was partially supported by glycolysis, which accounts (at least in part) for the large Pasteur effect. Na+ transport by NaK ATPase accounted for about half of all energy used, as evidenced by the response to strophanthidin, that is, for 49% of the oxidative energy and 58% of the glycolytic energy. The t1/2 for the turnover of intracellular Na+ was calculated from these data to be less than 1 min. Changes in temperature caused changes in the amplitude of light-evoked electrical responses of 6.5% per degree and caused changes in both O2 consumption and glycolysis of 6.8% per degree (Q10 = 1.9). A surprisingly large fraction of oxidative energy, corresponding to about 40% of the total energy generated, could not be assigned to phototransduction, to neurotransmission, to Na+ transport for other purposes, or to vegetative metabolism. We cannot account for its usage, but it may be related to the (previously reported) rapid turnover of the gamma-phosphate of retinal GTP, the function of which also remains unknown.(ABSTRACT TRUNCATED AT 400 WORDS)",
+          "subjects": []
+        },
+        {
+          "title": "Energy requirements of CNS cells as related to their function and to their vulnerability to ischemia: a commentary based on studies on retina.",
+          "authors": [
+            "A. Ames"
+          ],
+          "year": 1992,
+          "date": "1992",
+          "citations": 179,
+          "arxiv_id": null,
+          "paper_id": "16008f594b6f87c4dea2339111f61f77dc9ae793",
+          "url": "https://www.semanticscholar.org/paper/16008f594b6f87c4dea2339111f61f77dc9ae793",
+          "abstract": "",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Koushil Sreenath",
@@ -1707,7 +2216,7 @@
           ],
           "year": 2019,
           "date": "2019-03-27",
-          "citations": 2960,
+          "citations": 0,
           "arxiv_id": "1903.11199",
           "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
           "url": "https://arxiv.org/abs/1903.11199",
@@ -1827,7 +2336,7 @@
           ],
           "year": 2019,
           "date": "2019-03-12",
-          "citations": 456,
+          "citations": 0,
           "arxiv_id": "1903.04706",
           "paper_id": "220908593c4bf729041989905ea86ceea2de27d7",
           "url": "https://arxiv.org/abs/1903.04706",
@@ -1912,7 +2421,7 @@
           ],
           "year": 2019,
           "date": "2019-10-01",
-          "citations": 0,
+          "citations": 276,
           "arxiv_id": "1910.00555",
           "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
           "url": "https://arxiv.org/abs/1910.00555",
@@ -1984,7 +2493,7 @@
           ],
           "year": 2019,
           "date": "2019-03-12",
-          "citations": 456,
+          "citations": 0,
           "arxiv_id": "1903.04706",
           "paper_id": "220908593c4bf729041989905ea86ceea2de27d7",
           "url": "https://arxiv.org/abs/1903.04706",
@@ -2081,6 +2590,148 @@
           ]
         },
         {
+          "title": "Uniform Feasibility For Smoothed Backup Control Barrier Functions",
+          "authors": [
+            "Anil Alan",
+            "B. de Schutter"
+          ],
+          "year": 2025,
+          "date": "2025-11-17",
+          "citations": 0,
+          "arxiv_id": "2511.13499",
+          "paper_id": "8049de0c7815e3e03572a1f7934fa62e5d62944a",
+          "url": "https://arxiv.org/abs/2511.13499",
+          "abstract": "We study feasibility guarantees for safety filters developed using Control Barrier Functions (CBFs) when a safe set is defined using the pointwise minimum of continuously differentiable functions, a construction that is common for the backup CBF (BCBF) method and typically nonsmooth. We replace the minimum by its log–sum–exp (soft-min) smoothing and show that, under a strict safety condition, the smooth function becomes a CBF (or extended CBF) for a range of the smoothing parameter. For compact safe sets, we derive an explicit lower bound on the smoothing parameter that makes the smooth function a CBF and hence renders the corresponding safety constraint feasible. For unbounded sets, we introduce tail conditions under which the smooth function satisfies an extended CBF condition uniformly. Finally, we apply these results to BCBFs. We show that safety of a compact (terminal) backup set under a backup controller, together with a condition ensuring safety of the backup trajectories on the relevant boundary of the safe set, is sufficient for constraint feasibility for BCBFs. These results provide a recipe for a priori feasibility guarantees for smooth inner approximations of nonsmooth safe sets without the need for additional online certification.",
+          "subjects": []
+        },
+        {
+          "title": "Predictive control barrier functions for piecewise affine systems with non-smooth constraints",
+          "authors": [
+            "Kang-Hui He",
+            "Anil Alan",
+            "Sheng-Ling Shi",
+            "T. V. D. van den Boom",
+            "B. de Schutter"
+          ],
+          "year": 2025,
+          "date": "2025-10-24",
+          "citations": 0,
+          "arxiv_id": "2510.21321",
+          "paper_id": "b8042fac57ae58d320124bb7708f53f41dac713c",
+          "url": "https://arxiv.org/abs/2510.21321",
+          "abstract": "Obtaining control barrier functions (CBFs) with large safe sets for complex nonlinear systems and constraints is a challenging task. Predictive CBFs address this issue by using an online finite-horizon optimal control problem that implicitly defines a large safe set. The optimal control problem, also known as the predictive safety filter (PSF), involves predicting the system's flow under a given backup control policy. However, for non-smooth systems and constraints, some key elements, such as CBF gradients and the sensitivity of the flow, are not well-defined, making the current methods inadequate for ensuring safety. Additionally, for control-non-affine systems, the PSF is generally nonlinear and non-convex, posing challenges for real-time computation. This paper considers piecewise affine systems, which are usually control-non-affine, under nonlinear state and polyhedral input constraints. We solve the safety issue by incorporating set-valued generalized Clarke derivatives in the PSF design. We show that enforcing CBF constraints across all elements of the generalized Clarke derivatives suffices to guarantee safety. Moreover, to lighten the computational overhead, we propose an explicit approximation of the PSF. The resulting control methods are demonstrated through numerical examples.",
+          "subjects": []
+        },
+        {
+          "title": "Robust Adaptive Discrete-Time Control Barrier Certificate",
+          "authors": [
+            "Chang-Rui Liu",
+            "Anil Alan",
+            "Sheng-Ling Shi",
+            "B. de Schutter"
+          ],
+          "year": 2025,
+          "date": "2025-08-11",
+          "citations": 0,
+          "arxiv_id": "2508.08153",
+          "paper_id": "6c9216fb95607f2780db8c59b504c7943fa9fad0",
+          "url": "https://arxiv.org/abs/2508.08153",
+          "abstract": "This work develops a robust adaptive control strategy for discrete-time systems using Control Barrier Functions (CBFs) to ensure safety under parametric model uncertainty and disturbances. A key contribution of this work is establishing a barrier function certificate in discrete time for general online parameter estimation algorithms. This barrier function certificate guarantees positive invariance of the safe set despite disturbances and parametric uncertainty without access to the true system parameters. In addition, real-time implementation and inherent robustness guarantees are provided. The proposed robust adaptive safe control framework demonstrates that the parameter estimation module can be designed separately from the CBF-based safety filter, simplifying the development of safe adaptive controllers for discrete-time systems. The resulting safe control approach guarantees that the system remains within the safe set while the controller adapts to model uncertainties, making it a promising strategy for discrete-time safety-critical systems.",
+          "subjects": []
+        },
+        {
+          "title": "Uncertainty Estimators for Robust Backup Control Barrier Functions",
+          "authors": [
+            "David E. J. van Wijk",
+            "Ersin Daş",
+            "Anil Alan",
+            "Samuel D. Coogan",
+            "T. Molnár",
+            "J. Burdick",
+            "M. Majji",
+            "Kerianne L. Hobbs"
+          ],
+          "year": 2025,
+          "date": "2025-03-19",
+          "citations": 0,
+          "arxiv_id": "2503.15734",
+          "paper_id": "1440fddd8e2d1d985a4cfbb9aca51c9403bf9401",
+          "url": "https://arxiv.org/abs/2503.15734",
+          "abstract": "Designing safe controllers is crucial and notoriously challenging for input-constrained safety-critical control systems. Backup control barrier functions offer an approach for the construction of safe controllers online by considering the flow of the system under a backup controller. However, in the presence of model uncertainties, the flow cannot be accurately computed, making this method insufficient for safety assurance. To tackle this shortcoming, we integrate backup control barrier functions with uncertainty estimators and calculate the flow under a reconstruction of the model uncertainty while refining this estimate over time. We prove that the controllers resulting from the proposed Uncertainty Estimator Backup Control Barrier Function (UE-bCBF) approach guarantee safety, are robust to unknown disturbances, and satisfy input constraints.",
+          "subjects": []
+        },
+        {
+          "title": "Generalizing Robust Control Barrier Functions From a Controller Design Perspective",
+          "authors": [
+            "Anil Alan",
+            "T. Molnár",
+            "A. Ames",
+            "Gábor Orosz"
+          ],
+          "year": 2025,
+          "date": "2025",
+          "citations": 15,
+          "arxiv_id": null,
+          "paper_id": "8f98c605720405ac0f93aa796a12a795f88590cc",
+          "url": "https://www.semanticscholar.org/paper/8f98c605720405ac0f93aa796a12a795f88590cc",
+          "abstract": "While control barrier functions provide a powerful tool to endow controllers with formal safety guarantees, robust control barrier functions (RCBF) can be used to extend these guarantees for systems with model inaccuracies. This paper presents a generalized RCBF framework that unifies and extends existing notions of RCBFs for a broad class of model uncertainties. Main results are conditions for robust safety through generalized RCBFs. We apply these generalized principles for more specific design examples: a worst-case type design, an estimation-based design, and a tunable version of the latter. These examples are demonstrated to perform increasingly closer to an oracle design with ideal model information. Theoretical contributions are demonstrated on a practical example of a pendulum with unknown periodic excitation. Using numerical simulations, a comparison among design examples are carried out based on a performance metric depicting the increased likeness to the oracle design.",
+          "subjects": []
+        },
+        {
+          "title": "Integrating Safety With Performance in Connected Automated Truck Control: Experimental Validation",
+          "authors": [
+            "Anil Alan",
+            "Chao-Zhe R. He",
+            "T. Molnár",
+            "Johaan C. Mathew",
+            "A. Bell",
+            "G. Orosz"
+          ],
+          "year": 2024,
+          "date": "2024-01-01",
+          "citations": 19,
+          "arxiv_id": null,
+          "paper_id": "6af60f642f74e64afbede4ed4a8feb6bcf57cb0c",
+          "url": "https://www.semanticscholar.org/paper/6af60f642f74e64afbede4ed4a8feb6bcf57cb0c",
+          "abstract": "Combining efficiency with safety is one of the most important design challenges for connected automated trucks. In order to address this challenge for longitudinal control problems, we propose a scheme that integrates a performance-based controller with a safety-oriented controller in a seamless manner. This safe integration scheme operates instantaneously, and it is compatible with a large class of controllers. We first link this practical integration method to the theoretical framework of control barrier functions that endows controllers with formal safety guarantees. Then, through this scheme we safely integrate a predictive-type controller minimizing energy consumption (predictive cruise control—PCC) with a safety-oriented cruise controller structure relying on connectivity (connected cruise control—CCC). Importantly, the efficacy of the safe and seamless integration between the PCC and the CCC is demonstrated using on-road experiments with a full-scale connected automated truck. Initial experimental campaign is held on a closed test track, and safe driving is achieved thanks to the CCC while up to 18% energy saving is obtained thanks to the PCC. Finally, experiments are extended to a public highway, and similar results are obtained with up to 4.3% energy saving.",
+          "subjects": []
+        },
+        {
+          "title": "Parameterized Barrier Functions to Guarantee Safety Under Uncertainty",
+          "authors": [
+            "Anil Alan",
+            "T. Molnár",
+            "A. Ames",
+            "G. Orosz"
+          ],
+          "year": 2023,
+          "date": "2023-03-20",
+          "citations": 0,
+          "arxiv_id": "2303.11385",
+          "paper_id": "3eabc8bf727928729cf1b92ce6778c75cc67de71",
+          "url": "https://arxiv.org/abs/2303.11385",
+          "abstract": "Deploying safety-critical controllers in practice necessitates the ability to modulate uncertainties in control systems. In this context, robust control barrier functions—in a variety of forms—have been used to obtain safety guarantees for uncertain systems. Yet the differing types of uncertainty experienced in practice have resulted in a fractured landscape of robustification—with a variety of instantiations depending on the structure of the uncertainty. This letter proposes a framework for generalizing these variations into a single form: parameterized barrier functions (PBFs), which yield safety guarantees for a wide spectrum of uncertainty types. This leads to controllers that enforce robust safety guarantees while their conservativeness scales by the parameterization. To illustrate the generality of this approach, we show that input-to-state safety (ISSf) is a special case of the PBF framework, whereby improved safety guarantees can be given relative to ISSf.",
+          "subjects": []
+        },
+        {
+          "title": "Disturbance Observers for Robust Safety-Critical Control With Control Barrier Functions",
+          "authors": [
+            "Anil Alan",
+            "T. Molnár",
+            "Ersin Daş",
+            "A. Ames",
+            "G. Orosz"
+          ],
+          "year": 2022,
+          "date": "2022-09-16",
+          "citations": 0,
+          "arxiv_id": "2209.08123",
+          "paper_id": "e7b29676ce2c0b6f3735cac1a9d0d81b22c56b85",
+          "url": "https://arxiv.org/abs/2209.08123",
+          "abstract": "This letter provides formal safety guarantees for control systems with disturbance. A disturbance observer-based robust safety-critical controller is proposed, that estimates the effect of the disturbance on safety and utilizes this estimate with control barrier functions to attain provably safe dynamic behavior. The observer error bound – which consists of transient and steady-state parts – is quantified, and the system is endowed with robustness against this error via the proposed controller. A connected cruise control problem is used as illustrative example through simulations including real disturbance data.",
+          "subjects": []
+        },
+        {
           "title": "Control Barrier Functions and Input-to-State Safety With Application to Automated Vehicles",
           "authors": [
             "Anil Alan",
@@ -2100,6 +2751,47 @@
             "eess.SY",
             "cs.RO"
           ]
+        },
+        {
+          "title": "Input-to-State Safety with Input Delay in Longitudinal Vehicle Control",
+          "authors": [
+            "T. Molnár",
+            "Anil Alan",
+            "A. Kiss",
+            "A. Ames",
+            "G. Orosz"
+          ],
+          "year": 2022,
+          "date": "2022-05-29",
+          "citations": 0,
+          "arxiv_id": "2205.14567",
+          "paper_id": "3a3483e0006c400e5b66e80181486cc252ec6113",
+          "url": "https://arxiv.org/abs/2205.14567",
+          "abstract": "Safe longitudinal control is discussed for a connected automated truck traveling behind a preceding connected vehicle. A controller is proposed based on control barrier function theory and predictor feedback for provably safe, collision-free behavior by taking into account the significant response time of the truck as input delay and the uncertainty of its dynamical model as input disturbance. The benefits of the proposed controller compared to control designs that neglect the delay or treat the delay as disturbance are shown by numerical simulations.",
+          "subjects": []
+        },
+        {
+          "title": "Safety-Aware Preference-Based Learning for Safety-Critical Control",
+          "authors": [
+            "Ryan K. Cosner",
+            "Maegan Tucker",
+            "Andrew J. Taylor",
+            "Kejun Li",
+            "T. Molnár",
+            "Wyatt Ubellacker",
+            "Anil Alan",
+            "G. Orosz",
+            "Yisong Yue",
+            "A. Ames"
+          ],
+          "year": 2021,
+          "date": "2021-12-15",
+          "citations": 0,
+          "arxiv_id": "2112.08516",
+          "paper_id": "e35eb765ea76c3a2b3d362edd42d9286acee1972",
+          "url": "https://arxiv.org/abs/2112.08516",
+          "abstract": "Bringing dynamic robots into the wild requires a tenuous balance between performance and safety. Yet controllers designed to provide robust safety guarantees often result in conservative behavior, and tuning these controllers to find the ideal trade-off between performance and safety typically requires domain expertise or a carefully constructed reward function. This work presents a design paradigm for systematically achieving behaviors that balance performance and robust safety by integrating safety-aware Preference-Based Learning (PBL) with Control Barrier Functions (CBFs). Fusing these concepts -- safety-aware learning and safety-critical control -- gives a robust means to achieve safe behaviors on complex robotic systems in practice. We demonstrate the capability of this design paradigm to achieve safe and performant perception-based autonomous operation of a quadrupedal robot both in simulation and experimentally on hardware.",
+          "subjects": []
         },
         {
           "title": "Safe Controller Synthesis With Tunable Input-to-State Safe Control Barrier Functions",
@@ -2122,7 +2814,162 @@
           ]
         }
       ],
-      []
+      [
+        {
+          "title": "Asynchronous Model Predictive Control Under Model Mismatch: Stability and Performance Guarantees",
+          "authors": [
+            "Chang-Rui Liu",
+            "Anil Alan",
+            "Sheng-Ling Shi",
+            "B. de Schutter"
+          ],
+          "year": 2026,
+          "date": "2026-09-08",
+          "citations": 0,
+          "arxiv_id": "2609.08836",
+          "paper_id": "962d7606da31d48be92e83783deefee04adc7c97",
+          "url": "https://arxiv.org/abs/2609.08836",
+          "abstract": "Certainty-equivalence model predictive control (CE-MPC) is widely used for its simplicity and efficiency, but theoretical guarantees under asynchronous feedback remain limited. This paper establishes stability and performance guarantees for asynchronous CE-MPC of input-constrained nonlinear systems. We first derive a nominal stability condition and competitive-ratio bound that explicitly account for inter-execution intervals without prescribing a feedback mechanism. A value-function perturbation analysis for quadratic stage costs then accommodates additive, potentially non-smooth model mismatch without constraint qualification conditions. Combining these results yields stability criteria and competitive-ratio bounds for CE-MPC under general asynchronous feedback, including event/self-triggered and multi-step MPC. The guarantees explicitly relate prediction horizon, inter-execution time, and uncertainty magnitude, quantifying performance degradation relative to an ideal infinite-horizon controller. These results clarify tradeoffs between feedback frequency, model accuracy, and horizon length, guiding asynchronous MPC design using approximate or learned models.",
+          "subjects": []
+        },
+        {
+          "title": "Approximate Model Predictive Control for Microgrid Energy Management via Imitation Learning",
+          "authors": [
+            "Chang-Rui Liu",
+            "Sheng-Ling Shi",
+            "Anil Alan",
+            "G. Venayagamoorthy",
+            "B. de Schutter"
+          ],
+          "year": 2025,
+          "date": "2025-10-22",
+          "citations": 0,
+          "arxiv_id": "2510.20040",
+          "paper_id": "984d432e9caa61df90c935b2a5fbfb75da13a3bf",
+          "url": "https://arxiv.org/abs/2510.20040",
+          "abstract": "Efficient energy management is essential for reliable and sustainable microgrid operation amid increasing renewable integration. In this paper, an imitation learning-based framework to approximate mixed-integer Economic Model Predictive Control (EMPC) is proposed for microgrid energy management, considering fuel generators, renewable energy resources, a unified energy storage unit, and curtailable loads. Within the proposed framework, a neural network is trained to imitate expert EMPC control actions from offline trajectories, thereby enabling fast real-time decision making without solving online mixed-integer optimization problems, which often exhibit highly variable solution times across instances and do not scale well to large problem sizes; in particular, worst-case solve times can be excessively large and therefore unsuitable for real-time deployment. In contrast, the learned policy provides predictable and consistently low computation times. To enhance robustness and generalization, the learning process incorporates noise injection during training to mitigate distribution shift and explicitly accounts for forecast uncertainty in renewable generation and demand. Furthermore, a constraint-tightening approach combined with a projection layer is proposed to ensure recursive feasibility and constraint satisfaction of the learned controller. Simulation results demonstrate that the learned policy achieves economic performance comparable to EMPC, while reducing computation time by approximately one order of magnitude relative to the optimization-based EMPC.",
+          "subjects": []
+        },
+        {
+          "title": "Experimental Validation of a Safe Controller Integration Scheme for Connected Automated Trucks",
+          "authors": [
+            "Anil Alan",
+            "Chao-Zhe R. He",
+            "T. Molnár",
+            "Johaan C. Mathew",
+            "A. Bell",
+            "G. Orosz"
+          ],
+          "year": 2022,
+          "date": "2022-12-07",
+          "citations": 0,
+          "arxiv_id": "2212.03986",
+          "paper_id": "82f38622bb8346aa5fdc8c5eaa4d74937ef824a3",
+          "url": "https://arxiv.org/abs/2212.03986",
+          "abstract": "Accomplishing safe and efficient driving is one of the predominant challenges in the controller design of connected automated vehicles (CAVs). It is often more convenient to address these goals separately and integrate the resulting controllers. In this study, we propose a controller integration scheme to fuse performance-based controllers and safety-oriented controllers safely for the longitudinal motion of a CAV. The resulting structure is compatible with a large class of controllers, and offers flexibility to design each controller individually without affecting the performance of the others. We implement the proposed safe integration scheme on a connected automated truck using an optimal-in-energy controller and a safety-oriented connected cruise controller. We validate the premise of the safe integration through experiments with a full-scale truck in two scenarios: a controlled experiment on a test track and a real-world experiment on a public highway. In both scenarios, we achieve energy efficient driving without violating safety.",
+          "subjects": []
+        },
+        {
+          "title": "Improving fuel economy of heavy-duty vehicles in daily driving",
+          "authors": [
+            "Chao-Zhe R. He",
+            "Anil Alan",
+            "T. Molnár",
+            "Sergei S. Avedisov",
+            "A. Bell",
+            "Russell P. Zukouski",
+            "Matthew Hunkler",
+            "Jim Yan",
+            "G. Orosz"
+          ],
+          "year": 2020,
+          "date": "2020-07-01",
+          "citations": 7,
+          "arxiv_id": null,
+          "paper_id": "b680ecbb801f5e041f60761611726fdcaeb93d6d",
+          "url": "https://www.semanticscholar.org/paper/b680ecbb801f5e041f60761611726fdcaeb93d6d",
+          "abstract": "In this work, we integrate two once separate concepts for longitudinal control of heavy duty vehicles: responding to elevation changes to improve fuel economy using preview and reacting to the motion of preceding vehicles using feedback. The two concepts are unified to provide a safe yet fuel efficient connected and automated technology for heavy duty vehicles. First, we establish an integrated control framework of the two concepts based on barrier function theory and then we discuss the detailed control design of each concept. Finally, we demonstrate the benefits of the proposed design against a naive switching controller by experimentally evaluating the performance of a connected automated truck.",
+          "subjects": []
+        },
+        {
+          "title": "High-Performance Adaptive Pressure Control in the Presence of Time Delays: Pressure Control for Use in Variable-Thrust Rocket Development",
+          "authors": [
+            "Anil Alan",
+            "Yıldıray Yildiz",
+            "U. Poyraz"
+          ],
+          "year": 2018,
+          "date": "2018-09-18",
+          "citations": 18,
+          "arxiv_id": null,
+          "paper_id": "abc12ee28c141f36aba9fbad8f5336cc0a293ae5",
+          "url": "https://www.semanticscholar.org/paper/abc12ee28c141f36aba9fbad8f5336cc0a293ae5",
+          "abstract": "Smart defense systems using missiles that can fine-tune their velocity profiles have significant technological superiority over their conventional counterparts. This tuning is possible, in part, due to the deployment of advanced sensing, actuation, and computation capabilities and sophisticated guidance, navigation, and control algorithms. The capability to alter velocity during operation helps sustain optimum performance for different flight conditions. In addition, it makes it possible to slow down while turning and then speed up along a straight path, rendering the maneuvers more efficient. This ability to modify velocity (known as throttleability) is also known to increase a missile's no-escape zone, which is the maximum range that the missile can outrun its target [1]. As presented in \"Summary,\" this article discusses the advanced control technologies needed to obtain throttleability.",
+          "subjects": []
+        },
+        {
+          "title": "Adaptive pressure control experiment: Controller design and implementation",
+          "authors": [
+            "Anil Alan",
+            "Yıldıray Yildiz",
+            "U. Poyraz"
+          ],
+          "year": 2017,
+          "date": "2017-08-01",
+          "citations": 12,
+          "arxiv_id": null,
+          "paper_id": "97195a7b4ca6a06cedf2ff5ef017d10428129345",
+          "url": "https://www.semanticscholar.org/paper/97195a7b4ca6a06cedf2ff5ef017d10428129345",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Pressure control of gas generator in throttleable ducted rockets: a time delay resistant adaptive control approach",
+          "authors": [
+            "Anil Alan"
+          ],
+          "year": 2017,
+          "date": "2017-06-01",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "39956a9dc979021b8957ba8646902133a50a3f54",
+          "url": "https://www.semanticscholar.org/paper/39956a9dc979021b8957ba8646902133a50a3f54",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Pressure control of cold air testing plant with delay resistant closed-loop reference model adaptive control",
+          "authors": [
+            "Anil Alan",
+            "Yıldıray Yildiz",
+            "U. Poyraz"
+          ],
+          "year": 2017,
+          "date": "2017-01-09",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "3f860c8e7699bcf5655541a3ea68006864890a35",
+          "url": "https://www.semanticscholar.org/paper/3f860c8e7699bcf5655541a3ea68006864890a35",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Gas Generator Pressure Control in Throttleable Ducted Rockets: A Classical and Adaptive Control Approach",
+          "authors": [
+            "Anil Alan",
+            "Yıldıray Yildiz",
+            "U. Poyraz"
+          ],
+          "year": 2015,
+          "date": "2015-07-27",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "b4bb51f92ff8eeff47ca1f07b0f102372fb04db7",
+          "url": "https://www.semanticscholar.org/paper/b4bb51f92ff8eeff47ca1f07b0f102372fb04db7",
+          "abstract": "",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Manuel Hess",
@@ -2209,159 +3056,7 @@
           ]
         }
       ],
-      [
-        {
-          "title": "Abstract A138: Emergency department visits within 90 days prior to colon cancer diagnosis and survival: A single-center study in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Jorge Cortes",
-            "Parmida Jamshidi",
-            "R. Salloum",
-            "Justin X. Moore",
-            "S. Gearhart",
-            "P. Gravitt"
-          ],
-          "year": 2026,
-          "date": "2026-10-18",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "ea66d283b1fbc16e282796e34f37f2482b4bd1e9",
-          "url": "https://www.semanticscholar.org/paper/ea66d283b1fbc16e282796e34f37f2482b4bd1e9",
-          "abstract": "\n \n \n Colon cancer is one of the leading causes of cancer-related death in the southeastern US, including in the Central Savannah River Area (CSRA, eastern Georgia/western South Carolina), with a disproportionate burden among underserved populations. Pre-diagnostic emergency department (ED) utilization has been identified as an important indicator of cancer outcomes; however, prior ED use has not been evaluated in this CSRA population with unique demographic/geographic characteristics. Therefore, we examined overall survival (OS) at 1-, 3-, and 5-years following colon cancer diagnosis across ED use patterns: ≤90 days pre-diagnosis, >90 days pre-diagnosis, post-diagnosis, and no ED visits, using a classification established in a prior Canadian study.\n \n \n \n We conducted a retrospective cohort analysis of colon cancer patients diagnosed from 2014–2024 using the Georgia Cancer Center registry, linked to medical records, all-payer ED billing data, and the Social Vulnerability Index. The primary outcome was OS after colon cancer diagnosis, with patients censored at last follow-up. ED use was categorized into four patterns; participants with both >90-day and ≤90-day ED visits were classified into the ≤90-day group based on their most recent ED utilization. Cox proportional hazards models with piecewise Cox models evaluating time-specific effects. All models were adjusted for demographics, health behaviors, stage, colon-related symptoms, receipt of treatment, and diagnosis year.\n \n \n \n Among 592 adults with colon cancer, 29.9% had an ED visit within 90 days before diagnosis, with higher prevalence among uninsured patients (42.2%), those living in highly socially vulnerable areas (37.5%), those diagnosed at a late stage (33.3%), and those who did not receive treatment (55.1%). Notably, pre-diagnostic ED visits were more common among patients with colon-related symptoms (e.g., GI bleeding, abdominal pain, bowel habit change) than among those without symptoms (55.1% vs. 26.6%). Survival was lowest among those with ≤90-day pre-diagnostic ED visits than those without ED visit history (5-year: 49.2% vs. 68.5%; 3-year: 52.0% vs. 70.8%; 1-year: 65.5% vs. 84.9%; all p<0.001). Adjusted analyses showed patients with pre-diagnostic ED visits ≤90 days had higher mortality at 1 year (HR, 1.94; 95% CI, 1.18-3.17), 3 years (HR, 1.62; 95% CI, 1.11-2.37), and 5 years (HR, 1.67; 95% CI, 1.16-2.41). Further, patients with ED visits ≤90 days prior to diagnosis had a 2.10 higher risk of death within the 1-year post-diagnosis (HR, 2.10; 95% CI, 1.26-3.50).\n \n \n \n Colon cancer patients with ED visits ≤90 days before diagnosis had higher mortality at all follow-up periods, with the greatest risk within 1 year; most presented with colon-related symptoms. These findings highlight healthcare access disparities and suggest that some pre-diagnostic ED visits may represent barriers to routine care and missed opportunities for earlier diagnosis, potentially contributing to early mortality. More studies are needed to better understand missed diagnostic opportunities.\n \n \n \n Meng-Han Tsai, Jorge Cortes, Parmida Jamshidi, Ramzi G. Salloum, Justin X. Moore, Susan Gearhart, Patti E. Gravitt. Emergency department visits within 90 days prior to colon cancer diagnosis and survival: A single-center study in Georgia [abstract]. In: Proceedings of the 19th AACR Conference on the Science of Cancer Health Disparities; 2026 Oct 18-21; Atlanta, GA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2026;35(10 Suppl):Abstract nr A138.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract B119: Social vulnerability and early-onset colorectal cancer outcomes in Kentucky and Georgia",
-          "authors": [
-            "Justin X. Moore",
-            "Tristan Ntego",
-            "Sydney P. Howard",
-            "J. Burris",
-            "Caitlyn Grunert",
-            "Kshitij Thakur",
-            "A. Bhakta",
-            "Li Chen",
-            "Jorge Cortes",
-            "Erin M. Wolf Horrell",
-            "Meng-Han Tsai"
-          ],
-          "year": 2026,
-          "date": "2026-10-18",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "6998b5faabb3a75405f944055de3f03e0166b528",
-          "url": "https://www.semanticscholar.org/paper/6998b5faabb3a75405f944055de3f03e0166b528",
-          "abstract": "\n \n \n Colorectal cancer (CRC) remains a leading cause of cancer incidence and mortality in the U.S., with rising rates of early-onset CRC (EOCRC; diagnosis before age 50). Marked socioeconomic and geographic disparities in CRC outcomes indicate neighborhood-level social vulnerability may play an important role in shaping access to care and survival, particularly among individuals diagnosed at younger ages. We hypothesized that living in more social disadvantaged areas would be associated with delayed CRC treatment and increased CRC-specific mortality, particularly among patients diagnosed before age 50.\n \n \n \n We conducted analyses using data from 2011-2022 Kentucky and Georgia cancer registries to examine associations between overall area-level 2022 Social Vulnerability Index (SVI) and its four domains (Socioeconomic Status, Household Composition, Minority Status, and Housing and Transportation) with time to treatment initiation and five-year EOCRC survival. Analyses were stratified by age at diagnosis, defined as early-onset (<50 years) or average-onset (≥50 years). Primary outcomes were delayed treatment initiation (>30 days) and five-year CRC-specific survival. Associations were evaluated using Cox proportional hazards models with age-stratified, interaction, and competing risk analyses, adjusting for sociodemographic and clinical covariates (e.g., age, SVI domains, sex, race, marital status, insurance status, geographic location, stage at diagnosis [only in survival model], year of diagnosis).\n \n \n \n Among 68,789 CRC patients (31.2% from Kentucky and 68.8% from Georgia), 13.6% were diagnosed with EOCRC. Patients living in overall socially disadvantaged areas were 4% (aHR: 0.96, 95% CI: 0.94-0.98) less likely to initiate treatment within 30 days of diagnosis, while EOCRC patients were more likely overall to receive timely treatment. EOCRC patients had better five-year CRC-specific survival than average-onset patients; however, living in disadvantaged areas was associated with an 18% higher overall hazard of CRC-specific mortality (adjusted HR: 1.18, 95% CI: 1.12-1.22). Patients diagnosed with EOCRC had a 27% lower rate of five-year CRC mortality than average onset patients (aHR: 0.73, 95% CI: 0.69-0.76). However, among all EOCRC cases, residing in disadvantaged areas was associated with a 30% increased risk of five-year CRC-death (aHR: 1.30, 95% CI: 1.18-1.44), nearly double the 16% increased risk seen among older patients in similarly disadvantaged areas (aHR: 1.16, 95% CI: 1.12-1.21). Disadvantage in the socioeconomic status (aHR: 1.14, 95% CI: 1.09-1.18) and housing/transportation (aHR: 1.08, 95% CI: 1.04-1.12) domains was significantly associated with increased five-year CRC-specific mortality.\n \n \n \n Area-level socioeconomic and housing/transportation disadvantages are key, potentially modifiable drivers of EOCRC mortality, with strong adverse effects on survival but not on treatment timeliness among patients diagnosed before age 50.\n \n \n \n Justin X. Moore, Tristan Ntego, Sydney Howard, Jessica L. Burris, Caitlyn Grunert, Kshitij Thakur, Avinash Bhakta, Li Chen, Jorge Cortes, Erin Wolf Horrell, Meng-Han Tsai. Social vulnerability and early-onset colorectal cancer outcomes in Kentucky and Georgia [abstract]. In: Proceedings of the 19th AACR Conference on the Science of Cancer Health Disparities; 2026 Oct 18-21; Atlanta, GA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2026;35(10 Suppl):Abstract nr B119.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract B035: Multilevel Insights into Obesity, Race/Ethnicity, and Survival in Early-Onset Colorectal Cancer in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "M. Vernon",
-            "Malcolm S. Bevel",
-            "H. Sifuentes",
-            "Jorge Cortes",
-            "Rebecca L. Siegel"
-          ],
-          "year": 2025,
-          "date": "2025-12-10",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "449fe42b1a347214e0dabef41dfca338f1a9c239",
-          "url": "https://www.semanticscholar.org/paper/449fe42b1a347214e0dabef41dfca338f1a9c239",
-          "abstract": "\n \n \n Early-onset colorectal cancer (EOCRC) is rising among adults aged 18–49, with Georgia showing particularly high mortality rates. Racial minorities (e.g., Black or Hispanic adults) in the state are more likely to face higher obesity rates and live in areas with limited access to healthy food and safe spaces for physical activity- factors that may hinder healthy lifestyle adoption and worsen cancer outcomes. However, most research on obesity and EOCRC mortality relies on either ecological or individual-level data and rarely examines changes in survival over time. By integrating county-level obesity rates into individual-level data, we evaluated how structural barriers affect cause-specific EOCRC survival across racial groups and time intervals in Georgia.\n \n \n \n We conducted a retrospective cohort study using data from the 2010-2020 Georgia Cancer Registry, linked with County Health Rankings. The primary exposures were race/ethnicity (White, Black, Hispanic/Other) and log-transformed county-level obesity rates (body mass index, [BMI] ≥ 30), categorized as low vs. high based on the median value. Outcome was survival time from diagnosis to 12, 36, and 60 months, censored at death from other causes or at the date of last contact. Traditional and piecewise Cox regression models were used, adjusting for sociodemographic characteristics (sex, age at diagnosis, marital status, insurance status, county-level rurality, and poverty), stage at diagnosis, and diagnosis year.\n \n \n \n Among 6,291 EOCRC patients, 63.4% lived in high-obesity areas, and 53.3% were White patients. White patients living in high-obesity areas had significantly lower 3-year (76.6% vs. 81.1%; p=0.002) and 5-year (71.3% vs. 75.7%; p =0.001) survival rates compared to those in low-obesity areas. Survival differences were not observed for Black and Hispanic/Other patients. Adjusted analysis showed that patients living in high-obesity areas were 14% more likely to die from CRC than those living in low-obesity areas at both 3- (HR,1.14; 95% CI, 1.02-1.28) and 5-year (HR,1.14; 95% CI, 1.03-1.27) intervals, whereas White patients specifically were 32% (HR,1.32; 95% CI, 1.11-1.54) and 33% (HR,1.33; 95% CI, 1.13-1.50) more likely to die from CRC, respectively. Piecewise models revealed a 29% increased risk of CRC mortality within 1–3 years (HR,1.29; 95% CI, 1.11–1.50), with subgroup analysis showing an even higher 51% risk for White patients during the same interval (HR,1.51; 95% CI, 1.21–1.89).\n \n \n \n Distinct results between traditional and piecewise models suggest that mortality risk varies over time, with elevated risk in the first 1–3 years for White patients in high-obesity areas. These findings support targeted efforts to promote healthy lifestyles and invest in infrastructure that fosters healthier living to reduce early mortality. Finally, our study did not observe similar disparities among racial minorities due to limited sample size that could reduce the power to detect survival differences. Future research incorporating more diverse datasets is warranted.\n \n \n \n Meng-Han Tsai, Marlo Vernon, Malcolm Bevel, Humberto Sifuentes, Jorge Cortes, Rebecca L. Siegel. Multilevel Insights into Obesity, Race/Ethnicity, and Survival in Early-Onset Colorectal Cancer in Georgia [abstract]. In: Proceedings of the AACR Special Conference in Cancer Research: The Rise in Early-Onset Cancers—Knowledge Gaps and Research Opportunities; 2025 Dec 10-13; Montreal, QC, Canada. Philadelphia (PA): AACR; Clin Cancer Res 2025;31(23_Suppl):Abstract nr B035.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A131: Time tells a different story: Sex and age-related differences in 1-, 3-, and 5-year survival for early-onset CRC in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Yue Guan",
-            "Justin X. Moore",
-            "H. Sifuentes",
-            "Jorge Cortes"
-          ],
-          "year": 2025,
-          "date": "2025-09-18",
-          "citations": 1,
-          "arxiv_id": null,
-          "paper_id": "f4635d036f6a007401be5aed478e0c36c838074c",
-          "url": "https://www.semanticscholar.org/paper/f4635d036f6a007401be5aed478e0c36c838074c",
-          "abstract": "\n \n \n Early-onset colorectal cancer (EOCRC) is increasing rapidly among adults aged 18–49 in the United States (U.S.), with Georgia showing disproportionately high mortality rates, especially in medically underserved communities. Sex and age significantly impact outcomes, with males experience higher mortality and survival rates varying by age group. However, limited studies have assessed cause-specific survival across different time interval while accounting for both sex and age simultaneously. Thus, we examined the relationships of sex and age specific groups with cause-specific survival for EOCRC. This regionally focused approach may offer broader implications for other states and regions across the U.S., particularly in the Southeast.\n \n \n \n We conducted a retrospective cohort analysis utilizing data from the 2000-2020 Georgia Cancer Registry. Sex (male or female) and age at diagnosis (18-29, 30-39, or 40-49 years) were exposures of interest. Causes-specific survival for CRC at 1-, 3, and 5-year intervals were our primary outcomes of interest. Patients’ survival time was measured in months from the date of diagnosis up to 12, 36, and 60 months of follow-up, censored at last known contact date or death due to other causes. Traditional Cox proportional hazards regression and Piecewise Cox regression models were performed to examine the mentioned association, adjusting for sociodemographic characteristics, geographic factors, and tumor features.\n \n \n \n Among 11,935 EOCRC patients, males had lower 1- (89.4% vs. 91.9%), 3- (75.7% vs. 79.2%), and 5-year (69.7% vs. 74.3%) survival rates than female patients (all p-value <0.001). In adjusted analysis, regardless of survival intervals, male patients aged 30-39 years were more likely to die from CRC at 1-year (HR, 1.40; 95% CI, 1.08-1.82), 3-year (HR, 1.26; 95% CI, 1.06-1.49), 5-year (HR, 1.27; 95% CI, 1.09-1.48) than female aged 30-39 years, respectively. Our piecewise models also confirmed male patients aged 30-39 years were 33% more likely to die from CRC within 1 year interval. Similarly, male patients aged 40-49 years were more likely to die from CRC at 1-year (HR, 1.33; 95% CI, 1.16-1.53), 3-year (HR, 1.20; 95% CI, 1.10-1.32), and 5-year (HR, 1.22; 95% CI, 1.13-1.33) intervals than female patients aged 40-49 years, respectively.\n \n \n \n Age related disparities in EOCRC mortality were observed among male patients. Male patients aged 30-49 years demonstrated the greater risk of EOCRC death at 1-, 3- and 5- year intervals. In particular, the greater risk of EOCRC mortality at 1-year interval was observed among males aged 30-39 years. Prioritizing prevention and treatment strategies may reduce the risk of 1-year EOCRC mortality for males and 30-39 age group. Improving awareness of CRC risk and promoting healthy lifestyle for these groups may also be beneficial. Future research should evaluate multifaceted factors and identify/address specific barriers among young males to reduce disparities in EOCRC mortality in Georgia.\n \n \n \n Meng-Han Tsai, Yue Guan, Justin X. Moore, Humberto Sifuentes, Jorge Cortes. Time tells a different story: Sex and age-related differences in 1-, 3-, and 5-year survival for early-onset CRC in Georgia [abstract]. In: Proceedings of the 18th AACR Conference on the Science of Cancer Health Disparities; 2025 Sep 18-21; Baltimore, MD. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2025;34(9 Suppl):Abstract nr A131.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A015: Small area-estimation for low mammography screening: Geographic and racial disparities in mammography screening, 2015 – 2022",
-          "authors": [
-            "Sydney P. Howard",
-            "Justin X. Moore",
-            "Elinita Pollard",
-            "Ryan C. Johnson",
-            "Lovoria B. Williams",
-            "A. Adegboyega",
-            "Jie Chen",
-            "Jorge Cortes",
-            "Aimee James"
-          ],
-          "year": 2024,
-          "date": "2024-09-21",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "bbc6d555aff8b1256549b9f4505ce844759467fe",
-          "url": "https://www.semanticscholar.org/paper/bbc6d555aff8b1256549b9f4505ce844759467fe",
-          "abstract": "\n Background: Mammography screening is associated with at least a 20% reduction in breast cancer mortality. However, there are racial/ethnic differences in breast cancer mortality. For example, non-Hispanic Black (NHB) women are significantly more likely to die of breast cancer than non-Hispanic White (NHW) women. Few studies have reported small-area estimates for mammography screening among the entire US population; differences by race were either not examined or resulted in mixed findings. The American Cancer Society (ACS) and the United States Preventive Services Taskforce (USPSTF) recommend regular mammography screening from age 40 through 74 years. The current study aims to identify areas of up-to-date mammography screening and to elucidate whether mammography screening varied by geographical location, race, or ethnicity. Methods: Mammography screening within the past 12 months was retrieved from the 2015-2022 Behavioral Risk Factor Surveillance System data. The study population consisted of adult women aged 40 and older residing within the United States. 2020 US census tract population estimates were used to generate gender (all women), race/ethnicity (NHB, NHW, non-Hispanic Asian, and Hispanic/Latina), income, and age group weights for each US census tract. Synthetic estimates of mammography screening uptake at the census tract were conducted using our novel PARIS model (Probability of mammography screening within the past year, given age, race/ethnicity, income, and state) using a multilevel logistic regression model. Regional differences in mammography screening by US Census Bureau regions and divisions were examined. Results: Up-to-date mammography among all women in the sample was 55.98% (SD = 2.07; F (3, 72429) = 2886.81, p < .0001). Mammography screening examined by race indicated the greatest screening rates among non-Hispanic Black women (M = 60.78, SD = 3.11) and least among Asian women (M = 48.68, SD = 3.15). Among four US Census Bureau regions, the West region had the lowest rates of mammography screening among women (M = 54.74, SD = 1.85) while the South region had the highest rates (M = 56.55, SD = 2.18; F(3, 72429) = 2886.81, p < .0001). After further parsing geographical units, the West Pacific region, among the 9 US Census Bureau divisions, had the lowest mammography screening (M = 54.53, SD = 1.81) while the East South Central division had the highest rates of mammography screening (M = 56.94, SD = 2.10; F(8, 72429) = 1360.60, p < .0001).Conclusion: Using novel geospatial methods, the current study elucidated significant differences in mammography screening by race and place. These results suggest that Black women and women living in the South have higher up-to-date mammography screening compared to other women. Thus, the existing inequities in breast cancer outcomes may be explained by differences in the cancer care continuum (delays in follow-up care, treatment, and breast cancer survival). Further examination of the interplay between screening uptake, late-stage diagnosis, and death is needed.\n Citation Format: Sydney P. Howard, Justin X. Moore, Elinita Pollard, Ryan Johnson, Lovoria Williams, Adebola Adegboyega, Jie Chen, Jorge Cortes, Aimee James. Small area-estimation for low mammography screening: Geographic and racial disparities in mammography screening, 2015 – 2022 [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A015.",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A157: Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Jorge Cortes",
-            "M. Vernon",
-            "Elinita Pollard",
-            "S. Coughlin",
-            "Yan-Bin Dong",
-            "K. Vega"
-          ],
-          "year": 2024,
-          "date": "2024-09-21",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "url": "https://www.semanticscholar.org/paper/bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "abstract": "\n Background: Significantly higher colorectal cancer (CRC) mortality exists in Augusta-Richmond County of Georgia, an area with a large proportion of underserved African Americans. Although age is one of the most important prognostic factors in cancer survival, age disparities in survival following CRC diagnosis have been understudied within geographic areas of Georgia. Thus, we examined overall survival (OS) rates following CRC diagnosis between 18-49, 50-59, 60-69, and 70+ age groups. We also determined whether age-specific differences were associated with OS and examined factors contributing to OS across these four age groups in a cancer center population in Augusta-Richmond County. Methods: A retrospective cohort analysis was performed using 2012-2022 data from the Georgia Cancer Center cancer registry linked with electronic medical records and billing data. OS following CRC diagnosis was the outcome of interest; those who survived until 2023 were censored. Cox proportional hazard regression was used to examine the mentioned associations in different age groups adjusted for sociodemographic characteristics (gender, race, marital status, insurance, county-level poverty), health-related factors (body mass index, smoking status, alcohol use, chronic disease conditions, family history of CRC/cancer), tumor characteristics (tumor grade, stage at diagnosis, primary site), and diagnosis year. Results: Among 839 CRC patients, OS rates were lowest among patients aged 70+ years (52.8%) followed by 60-69 (61.2%), 18-49 (63.7%), and 50-59 (65.2%) years (p <0.001). In the adjusted analysis, CRC patients aged 70+ years had a 2.1-fold increased risk of death due to all causes compared to those aged 18-49 years (HR, 2.1; 95% CI, 1.2-3.7). Regardless of age groups, CRC patients with a late stage at diagnosis were associated with increased risk of all causes of death by 2.0-5.7 times (18-49 year: HR, 4.9; 95% CI,2.7-8.8; 50-59 year: HR, 5.7; 95% CI,3.6-9.0; 60-69 year: HR, 5.3; 95% CI, 3.5-8.0; 70+ year: HR,2.0; 95% CI,1.3-3.0). Among patients aged 60-69 years, those living in poverty areas had an increased risk of all causes of death by 1.8-times (HR, 1.8; 95% CI, 1.2-2.7). However, having private insurance (HR, 0.3; 95% CI,0.2-0.5) was associated with lower risk of mortality by 69% for 50- 59 age group. Conclusion: Patients aged 70+ years reported lower OS rates. Late stage at diagnosis was strongly associated with increased risk of death regardless of age; significantly greater risk was observed at 50-59 age group followed by 60-69, 18-49, and 70+ age groups. In particular, poverty had an negative impact on the risk of death following CRC diagnosis for the 60-69 age group. The high mortality among patients aged 50 and older emphasizes the need for developing strategies for increasing the screening uptake and starting at earlier ages, particularly among the most vulnerable populations. Equally important are strategies to improve access to screening and treatment resources for patients with limited access to healthcare.\n Citation Format: Meng-Han Tsai, Jorge Cortes, Marlo Vernon, Elinita Pollard, Steven S. Coughlin, Yanbin Dong, Kenneth J. Vega. Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A157.",
-          "subjects": []
-        },
-        {
-          "title": "The impact of COVID-19 on cancer care and oncology clinical research: an experts’ perspective",
-          "authors": [
-            "C. Sessa",
-            "Jorge Cortes",
-            "P. Conte",
-            "Fatima Cardoso",
-            "T. Choueiri",
-            "R. Dummer",
-            "P. Lorusso",
-            "O. Ottmann",
-            "B. Ryll",
-            "Tony S. K. Mok",
-            "M. Tempero",
-            "S. Comis",
-            "C. Oliva",
-            "S. Peters",
-            "J. Tabernero"
-          ],
-          "year": 2021,
-          "date": "2021-11-01",
-          "citations": 36,
-          "arxiv_id": null,
-          "paper_id": "73f9432f192d06e573789f1887d5dcfeb50e8ea1",
-          "url": "https://www.semanticscholar.org/paper/73f9432f192d06e573789f1887d5dcfeb50e8ea1",
-          "abstract": "The coronavirus disease-19 (COVID-19) pandemic promises to have lasting impacts on cancer clinical trials that could lead to faster patient access to new treatments. In this article, an international panel of oncology experts discusses the lasting impacts of the pandemic on oncology clinical trials and proposes solutions for clinical trial stakeholders, with the support of recent data on worldwide clinical trials collected by IQVIA. These lasting impacts and proposed solutions encompass three topic areas. Firstly, acceleration and implementation of new operational approaches to oncology trials with patient-centric, fully decentralized virtual approaches that include remote assessments via telemedicine and remote devices. Geographical differences in the uptake of remote technology, including telemedicine, are discussed in the article, focusing on the impact of the local adoption of new operational approaches. Secondly, innovative clinical trials. The pandemic has highlighted the need for new trial designs that accelerate research and limit risks and burden for patients while driving optimization of clinical trial objectives and endpoints, while testing is being minimized. Areas of considerations for clinical trial stakeholders are discussed in detail. In addition, the COVID-19 pandemic has exposed the underrepresentation of minority groups in clinical trials; the approach for oncology clinical trials to improve generalizability of efficacy and outcomes data is discussed. Thirdly, a new problem-focused collaborative framework between oncology trial stakeholders, including decision makers, to leverage and further accelerate the innovative approaches in clinical research developed during the COVID-19 pandemic. This could shorten timelines for patient access to new treatments by addressing the cultural and technological barriers to adopting new operational approaches and innovative clinical trials. The role of the different stakeholders is described, with the aim of making COVID-19 a catalyst for positive change in oncology clinical research and eventually in cancer care.",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Soeren Hohmann",
@@ -2563,7 +3258,7 @@
           ],
           "year": 2023,
           "date": "2023-09-13",
-          "citations": 0,
+          "citations": 121,
           "arxiv_id": "2309.06647",
           "paper_id": "8411dbe1fa93b50ea0206687c9ae2aba7cc936c8",
           "url": "https://arxiv.org/abs/2309.06647",
@@ -2771,7 +3466,7 @@
           ],
           "year": 2021,
           "date": "2021-10-11",
-          "citations": 0,
+          "citations": 138,
           "arxiv_id": "2110.05415",
           "paper_id": "22e586f420b596e398072b07b1d4a08c2a067c04",
           "url": "https://arxiv.org/abs/2110.05415",
@@ -2795,7 +3490,7 @@
           ],
           "year": 2019,
           "date": "2019-03-27",
-          "citations": 2960,
+          "citations": 0,
           "arxiv_id": "1903.11199",
           "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
           "url": "https://arxiv.org/abs/1903.11199",
@@ -2821,7 +3516,7 @@
           ],
           "year": 2021,
           "date": "2021-10-11",
-          "citations": 0,
+          "citations": 138,
           "arxiv_id": "2110.05415",
           "paper_id": "22e586f420b596e398072b07b1d4a08c2a067c04",
           "url": "https://arxiv.org/abs/2110.05415",
@@ -2845,7 +3540,7 @@
           ],
           "year": 2019,
           "date": "2019-03-27",
-          "citations": 2960,
+          "citations": 0,
           "arxiv_id": "1903.11199",
           "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
           "url": "https://arxiv.org/abs/1903.11199",
@@ -3044,7 +3739,7 @@
           ],
           "year": 2019,
           "date": "2019-03-27",
-          "citations": 2960,
+          "citations": 0,
           "arxiv_id": "1903.11199",
           "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
           "url": "https://arxiv.org/abs/1903.11199",
@@ -3063,7 +3758,7 @@
           ],
           "year": 2016,
           "date": "2016-12-05",
-          "citations": 0,
+          "citations": 741,
           "arxiv_id": "1612.01554",
           "paper_id": "3098826a91ba89250332fa1de1881207e619d6ea",
           "url": "https://arxiv.org/abs/1612.01554",
@@ -3234,7 +3929,7 @@
             "Nader Motee"
           ],
           "date": "2026-09-16",
-          "citations": 1,
+          "citations": 0,
           "arxiv_id": "2609.19330v1",
           "url": "https://arxiv.org/abs/2609.19330v1",
           "abstract": "Autonomous robots operating in partially observed environments must navigate safely while acquiring observations that improve future planning. Existing safety formulations generally reason primarily about geometry. Consequently, geometrically similar scene elements may induce comparable control responses despite having different semantic consequences. We present a semantic risk aware safe-active perception framework for navigation in attributed 3D Gaussian maps. Semantic attributes modulate an Average Value-at-Risk collision clearance model through class dependent risk weights, allowing safety-critical Gaussian primitives to receive greater influence in the composite barrier. The resulting weighted clearances are aggregated into a control barrier function, while a trajectory-relevant active perception barrier promotes observations that reduce geometric map uncertainty along the robot's anticipated motion. Both objectives are integrated in a unified CBF-QP that enforces semantic risk-aware collision avoidance as a hard constraint while relaxing information acquisition when it conflicts with safety or task progress. Experiments demonstrate efficient safety constraint, improved navigation through active perception, semantic dependent trajectory adaptation, and real-robot execution under Ackermann dynamics.",
@@ -3321,7 +4016,7 @@
             "Qin Lin"
           ],
           "date": "2026-07-01",
-          "citations": 1,
+          "citations": 0,
           "arxiv_id": "2607.00424v1",
           "url": "https://arxiv.org/abs/2607.00424v1",
           "abstract": "Redundant robotic manipulators operating in constrained and human-interactive environments require accurate task-space tracking together with rigorous safety guarantees under dynamic uncertainties. Classical operational space computed torque controller (OSCTC) relies on accurate dynamic models and degrades in the presence of disturbances. In contrast, the data-driven paradigm of residual learning approximates disturbances as functions learned from full-state measurements, which are often noisy in practice, lack rigorous theoretical guarantees, and introduce additional design complexity. This paper proposes a robust OSCTC framework that integrates an extended state observer (ESO) with conformal prediction to combine model-based robustness and data-driven adaptability. The ESO estimates lumped disturbances directly in operational space without requiring full-state measurements as in residual learning, and a robust control barrier function (CBF) is constructed to enforce safety under uncertainty. However, robust CBFs require a known disturbance-variation bound to guarantee absolute safety, which often leads to conservatism in practice. To address this limitation, we further employ a sliding-window conformal prediction mechanism to estimate the bound online in a distribution-free manner, thereby achieving practical probabilistic safety guarantees. Experiments on a 7-DoF Franka Research 3 manipulator demonstrate millimeter-level tracking accuracy and real-time safe control at 1~kHz under various disturbances.",
