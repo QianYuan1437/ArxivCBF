@@ -54,7 +54,7 @@
       ],
       "year": 2022,
       "date": "2022-09-18",
-      "citations": 181,
+      "citations": 0,
       "arxiv_id": "2209.08539",
       "paper_id": "c75841c3223bac648fbf347072e38aa3373278b8",
       "url": "https://arxiv.org/abs/2209.08539",
@@ -140,7 +140,7 @@
       ],
       "year": 2016,
       "date": "2016-09-21",
-      "citations": 3322,
+      "citations": 0,
       "arxiv_id": "1609.06408",
       "paper_id": "291a176dc906f31e8faf760911a61f0ca9bde444",
       "url": "https://arxiv.org/abs/1609.06408",
@@ -1081,7 +1081,7 @@
           ],
           "year": 2016,
           "date": "2016-09-21",
-          "citations": 3322,
+          "citations": 0,
           "arxiv_id": "1609.06408",
           "paper_id": "291a176dc906f31e8faf760911a61f0ca9bde444",
           "url": "https://arxiv.org/abs/1609.06408",
@@ -1278,26 +1278,6 @@
           "subjects": []
         },
         {
-          "title": "Abstract A157: Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Jorge Cortes",
-            "M. Vernon",
-            "Elinita Pollard",
-            "S. Coughlin",
-            "Yan-Bin Dong",
-            "K. Vega"
-          ],
-          "year": 2024,
-          "date": "2024-09-21",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "url": "https://www.semanticscholar.org/paper/bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "abstract": "\n Background: Significantly higher colorectal cancer (CRC) mortality exists in Augusta-Richmond County of Georgia, an area with a large proportion of underserved African Americans. Although age is one of the most important prognostic factors in cancer survival, age disparities in survival following CRC diagnosis have been understudied within geographic areas of Georgia. Thus, we examined overall survival (OS) rates following CRC diagnosis between 18-49, 50-59, 60-69, and 70+ age groups. We also determined whether age-specific differences were associated with OS and examined factors contributing to OS across these four age groups in a cancer center population in Augusta-Richmond County. Methods: A retrospective cohort analysis was performed using 2012-2022 data from the Georgia Cancer Center cancer registry linked with electronic medical records and billing data. OS following CRC diagnosis was the outcome of interest; those who survived until 2023 were censored. Cox proportional hazard regression was used to examine the mentioned associations in different age groups adjusted for sociodemographic characteristics (gender, race, marital status, insurance, county-level poverty), health-related factors (body mass index, smoking status, alcohol use, chronic disease conditions, family history of CRC/cancer), tumor characteristics (tumor grade, stage at diagnosis, primary site), and diagnosis year. Results: Among 839 CRC patients, OS rates were lowest among patients aged 70+ years (52.8%) followed by 60-69 (61.2%), 18-49 (63.7%), and 50-59 (65.2%) years (p <0.001). In the adjusted analysis, CRC patients aged 70+ years had a 2.1-fold increased risk of death due to all causes compared to those aged 18-49 years (HR, 2.1; 95% CI, 1.2-3.7). Regardless of age groups, CRC patients with a late stage at diagnosis were associated with increased risk of all causes of death by 2.0-5.7 times (18-49 year: HR, 4.9; 95% CI,2.7-8.8; 50-59 year: HR, 5.7; 95% CI,3.6-9.0; 60-69 year: HR, 5.3; 95% CI, 3.5-8.0; 70+ year: HR,2.0; 95% CI,1.3-3.0). Among patients aged 60-69 years, those living in poverty areas had an increased risk of all causes of death by 1.8-times (HR, 1.8; 95% CI, 1.2-2.7). However, having private insurance (HR, 0.3; 95% CI,0.2-0.5) was associated with lower risk of mortality by 69% for 50- 59 age group. Conclusion: Patients aged 70+ years reported lower OS rates. Late stage at diagnosis was strongly associated with increased risk of death regardless of age; significantly greater risk was observed at 50-59 age group followed by 60-69, 18-49, and 70+ age groups. In particular, poverty had an negative impact on the risk of death following CRC diagnosis for the 60-69 age group. The high mortality among patients aged 50 and older emphasizes the need for developing strategies for increasing the screening uptake and starting at earlier ages, particularly among the most vulnerable populations. Equally important are strategies to improve access to screening and treatment resources for patients with limited access to healthcare.\n Citation Format: Meng-Han Tsai, Jorge Cortes, Marlo Vernon, Elinita Pollard, Steven S. Coughlin, Yanbin Dong, Kenneth J. Vega. Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A157.",
-          "subjects": []
-        },
-        {
           "title": "Abstract A015: Small area-estimation for low mammography screening: Geographic and racial disparities in mammography screening, 2015 – 2022",
           "authors": [
             "Sydney P. Howard",
@@ -1320,18 +1300,23 @@
           "subjects": []
         },
         {
-          "title": "On the detectability of transiting planets orbiting white dwarfs using LSST",
+          "title": "Abstract A157: Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia",
           "authors": [
+            "Meng-Han Tsai",
             "Jorge Cortes",
-            "D. Kipping"
+            "M. Vernon",
+            "Elinita Pollard",
+            "S. Coughlin",
+            "Yan-Bin Dong",
+            "K. Vega"
           ],
-          "year": 2018,
-          "date": "2018-10-01",
-          "citations": 20,
-          "arxiv_id": "1810.00776",
-          "paper_id": "462936d39c9708cdc13488a7f7ce9f39f7d0814c",
-          "url": "https://arxiv.org/abs/1810.00776",
-          "abstract": "\n White dwarfs are one of the few types of stellar object for which we have yet to confirm the existence of companion planets. Recent evidence for metal contaminated atmospheres, circumstellar debris discs, and transiting planetary debris all indicates that planets may be likely. However, white dwarf transit surveys are challenging due to the intrinsic faintness of such objects, the short time-scale of the transits, and the low transit probabilities due to their compact radii. The Large Synoptic Survey Telescope (LSST) offers a remedy to these problems as a deep, half-sky survey with fast exposures encompassing approximately 10 million white dwarfs with r < 24.5 apparent magnitude (mr). We simulate LSST photometric observations of 3.5 million white dwarfs over a 10 yr period and calculate the detectability of companion planets with P < 10 d via transits. We find typical detection rates in the range of 5 × 10−6 to 4 × 10−4 for Ceres-sized bodies to Earth-sized worlds, yielding ∼50–$4000$ detections for a 100 per cent occurrence rate of each. For terrestrial planets in the continuously habitable zone, we find detection rates of ∼10−3 indicating that LSST would reveal hundreds of such worlds for occurrence rates in the range of 1–10 per cent.",
+          "year": 2024,
+          "date": "2024-09-21",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "bfea4b22eb5be8c08280ba5d575e67c944ec2738",
+          "url": "https://www.semanticscholar.org/paper/bfea4b22eb5be8c08280ba5d575e67c944ec2738",
+          "abstract": "\n Background: Significantly higher colorectal cancer (CRC) mortality exists in Augusta-Richmond County of Georgia, an area with a large proportion of underserved African Americans. Although age is one of the most important prognostic factors in cancer survival, age disparities in survival following CRC diagnosis have been understudied within geographic areas of Georgia. Thus, we examined overall survival (OS) rates following CRC diagnosis between 18-49, 50-59, 60-69, and 70+ age groups. We also determined whether age-specific differences were associated with OS and examined factors contributing to OS across these four age groups in a cancer center population in Augusta-Richmond County. Methods: A retrospective cohort analysis was performed using 2012-2022 data from the Georgia Cancer Center cancer registry linked with electronic medical records and billing data. OS following CRC diagnosis was the outcome of interest; those who survived until 2023 were censored. Cox proportional hazard regression was used to examine the mentioned associations in different age groups adjusted for sociodemographic characteristics (gender, race, marital status, insurance, county-level poverty), health-related factors (body mass index, smoking status, alcohol use, chronic disease conditions, family history of CRC/cancer), tumor characteristics (tumor grade, stage at diagnosis, primary site), and diagnosis year. Results: Among 839 CRC patients, OS rates were lowest among patients aged 70+ years (52.8%) followed by 60-69 (61.2%), 18-49 (63.7%), and 50-59 (65.2%) years (p <0.001). In the adjusted analysis, CRC patients aged 70+ years had a 2.1-fold increased risk of death due to all causes compared to those aged 18-49 years (HR, 2.1; 95% CI, 1.2-3.7). Regardless of age groups, CRC patients with a late stage at diagnosis were associated with increased risk of all causes of death by 2.0-5.7 times (18-49 year: HR, 4.9; 95% CI,2.7-8.8; 50-59 year: HR, 5.7; 95% CI,3.6-9.0; 60-69 year: HR, 5.3; 95% CI, 3.5-8.0; 70+ year: HR,2.0; 95% CI,1.3-3.0). Among patients aged 60-69 years, those living in poverty areas had an increased risk of all causes of death by 1.8-times (HR, 1.8; 95% CI, 1.2-2.7). However, having private insurance (HR, 0.3; 95% CI,0.2-0.5) was associated with lower risk of mortality by 69% for 50- 59 age group. Conclusion: Patients aged 70+ years reported lower OS rates. Late stage at diagnosis was strongly associated with increased risk of death regardless of age; significantly greater risk was observed at 50-59 age group followed by 60-69, 18-49, and 70+ age groups. In particular, poverty had an negative impact on the risk of death following CRC diagnosis for the 60-69 age group. The high mortality among patients aged 50 and older emphasizes the need for developing strategies for increasing the screening uptake and starting at earlier ages, particularly among the most vulnerable populations. Equally important are strategies to improve access to screening and treatment resources for patients with limited access to healthcare.\n Citation Format: Meng-Han Tsai, Jorge Cortes, Marlo Vernon, Elinita Pollard, Steven S. Coughlin, Yanbin Dong, Kenneth J. Vega. Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A157.",
           "subjects": []
         }
       ]
@@ -1519,7 +1504,7 @@
           ],
           "year": 2016,
           "date": "2016-09-21",
-          "citations": 3322,
+          "citations": 0,
           "arxiv_id": "1609.06408",
           "paper_id": "291a176dc906f31e8faf760911a61f0ca9bde444",
           "url": "https://arxiv.org/abs/1609.06408",
@@ -1552,113 +1537,6 @@
       "P. Tabuada",
       [
         {
-          "title": "Secure Safety Filter: Towards Safe Flight Control under Sensor Attacks",
-          "authors": [
-            "Xiao Tan",
-            "Junior Sundar",
-            "Renzo Bruzzone",
-            "Pio Ong",
-            "W. Lunardi",
-            "M. Andreoni",
-            "P. Tabuada",
-            "A. Ames"
-          ],
-          "year": 2025,
-          "date": "2025-05-11",
-          "citations": 0,
-          "arxiv_id": "2505.06845",
-          "paper_id": "9837cb0c10523a61fcd4c49ce3e37b0a1cd0b7cc",
-          "url": "https://arxiv.org/abs/2505.06845",
-          "abstract": "Modern autopilot systems are prone to sensor attacks that can jeopardize flight safety. To mitigate this risk, we proposed a modular solution: the secure safety filter, which extends the well-established control barrier function (CBF)-based safety filter to account for, and mitigate, sensor attacks. This module consists of a secure state reconstructor (which generates plausible states) and a safety filter (which computes the safe control input that is closest to the nominal one). Differing from existing work focusing on linear, noise-free systems, the proposed secure safety filter handles bounded measurement noise and, by leveraging reduced-order model techniques, is applicable to the nonlinear dynamics of drones. Software-in-the-loop simulations and drone hardware experiments demonstrate the effectiveness of the secure safety filter in rendering the system safe in the presence of sensor attacks.",
-          "subjects": []
-        },
-        {
-          "title": "Safety of Linear Systems under Severe Sensor Attacks",
-          "authors": [
-            "Xiao Tan",
-            "Pio Ong",
-            "P. Tabuada",
-            "A. Ames"
-          ],
-          "year": 2024,
-          "date": "2024-09-12",
-          "citations": 10,
-          "arxiv_id": "2409.08413",
-          "paper_id": "45ea7d99d46bbcefbd741625bb3a749d044b0231",
-          "url": "https://arxiv.org/abs/2409.08413",
-          "abstract": "Cyber-physical systems can be subject to sensor attacks, e.g., sensor spoofing, leading to unsafe behaviors. This paper addresses this problem in the context of linear systems when an omniscient attacker can spoof several system sensors at will. In this adversarial environment, existing results have derived necessary and sufficient conditions under which the state estimation problem has a unique solution. In this work, we consider a severe attacking scenario when such conditions do not hold. To deal with potential state estimation uncertainty, we derive an exact characterization of the set of all possible state estimates. Using the framework of control barrier functions, we propose design principles for system safety in offline and online phases. For the offline phase, we derive conditions on safe sets for all possible sensor attacks that may be encountered during system deployment. For the online phase, with past system measurements collected, a quadratic program-based safety filter is proposed to enforce system safety. A 2 D -vehicle example is used to illustrate the theoretical results.",
-          "subjects": []
-        },
-        {
-          "title": "Control Barrier Function-Based Quadratic Programs Introduce Undesirable Asymptotically Stable Equilibria",
-          "authors": [
-            "Matheus F. Reis",
-            "Antonio Pedro Aguiar",
-            "P. Tabuada"
-          ],
-          "year": 2020,
-          "date": "2020-03-17",
-          "citations": 0,
-          "arxiv_id": "2003.07819",
-          "paper_id": "41efa4d755cff2bd72071d0bbeb326c7ed73b717",
-          "url": "https://arxiv.org/abs/2003.07819",
-          "abstract": "Control Lyapunov functions (CLFs) and control barrier functions (CBFs) have been used to develop provably safe controllers by means of quadratic programs (QPs), guaranteeing safety in the form of trajectory invariance with respect to a given set. In this letter, we show that this framework can introduce equilibrium points (particularly at the boundary of the safe set) other than the minimum of the Lyapunov function into the closed-loop system. We derive explicit conditions under which these undesired equilibria (which can even appear in the simple case of linear systems with just one convex unsafe set) are asymptotically stable. To address this issue, we propose an extension to the QP-based controller unifying CLFs and CBFs such that the resulting system trajectories avoid the undesirable equilibria problem on the boundary of the safe set. The solution is illustrated in the design of a collision-free controller.",
-          "subjects": []
-        },
-        {
-          "title": "Control Barrier Functions: Theory and Applications",
-          "authors": [
-            "A. Ames",
-            "Samuel D. Coogan",
-            "M. Egerstedt",
-            "Gennaro Notomista",
-            "Koushil Sreenath",
-            "P. Tabuada"
-          ],
-          "year": 2019,
-          "date": "2019-03-27",
-          "citations": 0,
-          "arxiv_id": "1903.11199",
-          "paper_id": "2a9fd99d95d857b4d9283ea80cb6f31f72569bc6",
-          "url": "https://arxiv.org/abs/1903.11199",
-          "abstract": "This paper provides an introduction and overview of recent work on control barrier functions and their use to verify and enforce safety properties in the context of (optimization based) safety-critical controllers. We survey the main technical results and discuss applications to several domains including robotic systems.",
-          "subjects": []
-        },
-        {
-          "title": "Robustness of Control Barrier Functions for Safety Critical Control",
-          "authors": [
-            "Xiangru Xu",
-            "P. Tabuada",
-            "J. Grizzle",
-            "A. Ames"
-          ],
-          "year": 2016,
-          "date": "2016-12-05",
-          "citations": 740,
-          "arxiv_id": "1612.01554",
-          "paper_id": "3098826a91ba89250332fa1de1881207e619d6ea",
-          "url": "https://arxiv.org/abs/1612.01554",
-          "abstract": "Abstract Barrier functions (also called certificates) have been an important tool for the verification of hybrid systems, and have also played important roles in optimization and multi-objective control. The extension of a barrier function to a controlled system results in a control barrier function. This can be thought of as being analogous to how Sontag extended Lyapunov functions to control Lypaunov functions in order to enable controller synthesis for stabilization tasks. A control barrier function enables controller synthesis for safety requirements specified by forward invariance of a set using a Lyapunov-like condition. This paper develops several important extensions to the notion of a control barrier function. The first involves robustness under perturbations to the vector field defining the system. Input-to-State stability conditions are given that provide for forward invariance, when disturbances are present, of a “relaxation” of set rendered invariant without disturbances. A control barrier function can be combined with a control Lyapunov function in a quadratic program to achieve a control objective subject to safety guarantees. The second result of the paper gives conditions for the control law obtained by solving the quadratic program to be Lipschitz continuous and therefore to gives rise to well-defined solutions of the resulting closed-loop system.",
-          "subjects": []
-        },
-        {
-          "title": "Correctness Guarantees for the Composition of Lane Keeping and Adaptive Cruise Control",
-          "authors": [
-            "Xiangru Xu",
-            "J. Grizzle",
-            "P. Tabuada",
-            "A. Ames"
-          ],
-          "year": 2016,
-          "date": "2016-09-22",
-          "citations": 0,
-          "arxiv_id": "1609.06807",
-          "paper_id": "98af018e4e7243a5ab49a0657fbf8f7a0a3ef115",
-          "url": "https://arxiv.org/abs/1609.06807",
-          "abstract": "This paper develops a control approach with correctness guarantees for the simultaneous operation of lane keeping and adaptive cruise control. The safety specifications for these driver assistance modules are expressed in terms of set invariance. Control barrier functions (CBFs) are used to design a family of control solutions that guarantee the forward invariance of a set, which implies satisfaction of the safety specifications. The CBFs are synthesized through a combination of sum-of-squares program and physics-based modeling and optimization. A real-time quadratic program is posed to combine the CBFs with the performance-based controllers, which can be either expressed as control Lyapunov function conditions or as black-box legacy controllers. In both cases, the resulting feedback control guarantees the safety of the composed driver assistance modules in a formally correct manner. Importantly, the quadratic program admits a closed-form solution that can be easily implemented. The effectiveness of the control approach is demonstrated by simulations in the industry-standard vehicle simulator Carsim. Note to Practitioners—Safety is of paramount importance for the control of automated vehicles. This paper is motivated by the problem of designing controllers that are provably correct for the simultaneous operation of two driver assistance modules, lane keeping and adaptive cruise control. This is a challenging problem partially, because the lateral and longitudinal dynamics of the vehicles are coupled, with few results known to exist that provide formal guarantees. In this paper, we employ an assume-guarantee formalism between these two subsystems, such that they can be considered individually; based on that, we use optimization to design safe sets that serves as “supervisors” for vehicle behavior, such that the trajectories of the closed-loop system are confined within the safe sets using predetermined bounds on wheel force and steering angle. The feedback controller is constructed by solving convex quadratic programs online, which can also be given in closed form, making the implementation much easier. One particular advantage of this control approach is that the safety set and the performance controller can be designed separately, which enables the integration of a legacy controller into a correct-by-construction solution.",
-          "subjects": []
-        },
-        {
           "title": "Control Barrier Function Based Quadratic Programs for Safety Critical Systems",
           "authors": [
             "A. Ames",
@@ -1668,7 +1546,7 @@
           ],
           "year": 2016,
           "date": "2016-09-21",
-          "citations": 3322,
+          "citations": 0,
           "arxiv_id": "1609.06408",
           "paper_id": "291a176dc906f31e8faf760911a61f0ca9bde444",
           "url": "https://arxiv.org/abs/1609.06408",
@@ -1695,342 +1573,7 @@
           "subjects": []
         }
       ],
-      [
-        {
-          "title": "Deep Learning From a Control Vantage Point: Feedforward, Residual, Transformers, Large Language Models, And Selective State-Space Models",
-          "authors": [
-            "Álvaro Rodríguez Abella",
-            "João Pedro Silvestre",
-            "Bahman Gharesifard",
-            "P. Tabuada"
-          ],
-          "year": 2026,
-          "date": "2026-10-01",
-          "citations": 1,
-          "arxiv_id": "2610.14385",
-          "paper_id": "e400e136638bed6116a591109cf9dc233f111335",
-          "url": "https://arxiv.org/abs/2610.14385",
-          "abstract": "This article provides a gentle introduction to recent advances in deep learning from a control theory perspective. Building upon old and new connections between deep learning and control, it discusses how control theory has recently been used to better understand and design deep neural networks. The focus is on important results as well as nascent research directions.",
-          "subjects": []
-        },
-        {
-          "title": "Consensus Is All You Get: The Role of Attention in Transformers",
-          "authors": [
-            "Álvaro Rodríguez Abella",
-            "João Pedro Silvestre",
-            "P. Tabuada"
-          ],
-          "year": 2025,
-          "date": "2025",
-          "citations": 17,
-          "arxiv_id": null,
-          "paper_id": "54ff9c8e9b3d78d5f054b64086770c184d831504",
-          "url": "https://www.semanticscholar.org/paper/54ff9c8e9b3d78d5f054b64086770c184d831504",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "The Asymptotic Behavior of Attention in Transformers",
-          "authors": [
-            "Álvaro Rodríguez Abella",
-            "João Pedro Silvestre",
-            "P. Tabuada"
-          ],
-          "year": 2024,
-          "date": "2024-12-03",
-          "citations": 0,
-          "arxiv_id": "2412.02682",
-          "paper_id": "29342327112d48d017ee7f4d7cc59c73508b8441",
-          "url": "https://arxiv.org/abs/2412.02682",
-          "abstract": "The transformer architecture has become the foundation of modern Large Language Models (LLMs), yet its theoretical properties are still not well understood. As with classic neural networks, a common approach to improve these models is to increase their size and depth. However, such strategies may be suboptimal, as several works have shown that adding more layers yields increasingly diminishing returns. More importantly, prior studies have shown that increasing depth may lead to model collapse, i.e., all the tokens converge to a single cluster, undermining the ability of LLMs to generate diverse outputs. Building on differential equation models for the transformer dynamics, we prove that all the tokens in a transformer asymptotically converge to a cluster as depth increases. At the technical level we leverage tools from control theory, including consensus dynamics on manifolds and input-to-state stability (ISS). We then extend our analysis to autoregressive models, exploiting their structure to further generalize the theoretical guarantees.",
-          "subjects": []
-        },
-        {
-          "title": "Confidently Incorrect: Nonlinear Observers with Online Error Bounds",
-          "authors": [
-            "Jonathan Bunton",
-            "P. Tabuada"
-          ],
-          "year": 2024,
-          "date": "2024-07-10",
-          "citations": 3,
-          "arxiv_id": null,
-          "paper_id": "a7d7fabbe290db459f2d4015820ed451c1e53e66",
-          "url": "https://www.semanticscholar.org/paper/a7d7fabbe290db459f2d4015820ed451c1e53e66",
-          "abstract": "Feedback control typically relies on an estimate of the system state provided by an estimation scheme. These estimates, however, are always affected by errors that have non-negligible impacts on control performance. Various stabilizing and safety-critical control frameworks address this issue, but all require some characterization of the current estimation error to determine when to apply more or less conservative control inputs. Current methods of bounding these errors either take a very coarse worst-case bound or employ computationally expensive time-varying set-valued methods. This paper fills the missing gap in these works, presenting new deterministic worst-case error bounds for a state estimation scheme for generic nonlinear systems. Crucially, these error bounds can be efficiently computed in real-time and shrink or grow depending on the current system behavior and the current measurement quality. These new, lightweight, “online” error bounds can directly interface with the aforementioned measurement-robust control frameworks, resulting in less conservative control actions while retaining safety and stability guarantees.",
-          "subjects": []
-        },
-        {
-          "title": "Heat Death of Generative Models in Closed-Loop Learning",
-          "authors": [
-            "Matteo Marchi",
-            "S. Soatto",
-            "Pratik Chaudhari",
-            "P. Tabuada"
-          ],
-          "year": 2024,
-          "date": "2024-04-02",
-          "citations": 0,
-          "arxiv_id": "2404.02325",
-          "paper_id": "78e96f372a96b70c5516a270091e6dc24731cc09",
-          "url": "https://arxiv.org/abs/2404.02325",
-          "abstract": "Improvement and adoption of generative machine learning models is rapidly accelerating, as exemplified by the popularity of LLMs (Large Language Models) for text, and diffusion models for image generation. As generative models become widespread, data they generate is incorporated into shared content through the public web. This opens the question of what happens when data generated by a model is fed back to the model in subsequent training campaigns. This is a question about the stability of the training process, whether the distribution of publicly accessible content, which we refer to as “knowledge”, remains stable or collapses. Small scale empirical experiments reported in the literature show that this closed-loop training process is prone to degenerating. Models may start producing gibberish data, or sample from only a small subset of the desired data distribution (a phenomenon referred to as mode collapse). So far there has been only limited theoretical understanding of this process, in part due to the complexity of the deep networks underlying these generative models. The aim of this paper is to provide insights into this process (that we refer to as “generative closed-loop learning”) by studying the learning dynamics of generative models that are fed back their own produced content in addition to their original training dataset. The sampling of many of these models can be controlled via a “temperature” parameter. Using dynamical systems tools, we show that, unless a sufficient amount of external data is introduced at each iteration, any non-trivial temperature leads the model to asymptotically degenerate. In fact, either the generative distribution collapses to a small set of outputs, or becomes uniform over a large set of outputs.",
-          "subjects": []
-        },
-        {
-          "title": "A Framework for Time-Varying Optimization via Derivative Estimation",
-          "authors": [
-            "Matteo Marchi",
-            "Jonathan Bunton",
-            "João Pedro Silvestre",
-            "P. Tabuada"
-          ],
-          "year": 2024,
-          "date": "2024-03-28",
-          "citations": 0,
-          "arxiv_id": "2403.19088",
-          "paper_id": "405346cf71bd6e2fa664795b96eaeecf1c90058d",
-          "url": "https://arxiv.org/abs/2403.19088",
-          "abstract": "Optimization algorithms have a rich and funda-mental relationship with ordinary differential equations given by its continuous-time limit. When the cost function varies with time - typically in response to a dynamically changing environment - online optimization becomes a continuous-time trajectory tracking problem. To accommodate these time vari-ations, one typically requires some inherent knowledge about their nature such as a time derivative. In this paper, we propose a novel construction and analysis of a continuous-time derivative estimation scheme based on “dirty-derivatives”, and show how it naturally interfaces with continuous- time optimization algorithms using the language of ISS (Input-to-State Stability). More generally, we show how a simple Lyapunov redesign technique leads to provable sub optimality guarantees when composing this estimator with any well-behaved optimization algorithm for time-varying costs.",
-          "subjects": []
-        },
-        {
-          "title": "Learning to Control Known Feedback Linearizable Systems From Demonstrations",
-          "authors": [
-            "Alimzhan Sultangazin",
-            "Luigi Pannocchi",
-            "Lucas Fraile",
-            "P. Tabuada"
-          ],
-          "year": 2024,
-          "date": "2024-01-01",
-          "citations": 6,
-          "arxiv_id": null,
-          "paper_id": "151db22e379f8240797dcc4562db91839ef8ad0b",
-          "url": "https://www.semanticscholar.org/paper/151db22e379f8240797dcc4562db91839ef8ad0b",
-          "abstract": "In this article, we revisit the problem of learning a stabilizing controller from a finite number of demonstrations by an expert. By first focusing on feedback linearizable systems, we show how to combine expert demonstrations into a stabilizing controller, provided that demonstration trajectories are sufficiently long and there are at least <inline-formula><tex-math notation=\"LaTeX\">$n+1$</tex-math></inline-formula> of them, where <inline-formula><tex-math notation=\"LaTeX\">$n$</tex-math></inline-formula> is the number of states of the system being controlled. When we have more than <inline-formula><tex-math notation=\"LaTeX\">$n+1$</tex-math></inline-formula> demonstration trajectories, we discuss how to optimally choose the best <inline-formula><tex-math notation=\"LaTeX\">$n+1$</tex-math></inline-formula> demonstrations to construct the stabilizing controller. We then extend these results to a class of systems that can be embedded into a higher dimensional system containing a chain of integrators. The feasibility of the proposed algorithm is demonstrated by applying it on a CrazyFlie 2.0 quadrotor.",
-          "subjects": []
-        },
-        {
-          "title": "Universal Approximation Power of Deep Residual Neural Networks Through the Lens of Control",
-          "authors": [
-            "P. Tabuada",
-            "Bahman Gharesifard"
-          ],
-          "year": 2023,
-          "date": "2023-05-01",
-          "citations": 68,
-          "arxiv_id": null,
-          "paper_id": "b3ab7600b657b97df12913966196b532fdd43750",
-          "url": "https://www.semanticscholar.org/paper/b3ab7600b657b97df12913966196b532fdd43750",
-          "abstract": "In this article, we show that deep residual neural networks have the power of universal approximation by using, in an essential manner, the observation that these networks can be modeled as nonlinear control systems. We first study the problem of using a deep residual neural network to exactly memorize training data by formulating it as a controllability problem for an ensemble control system. Using techniques from geometric control theory, we identify a class of activation functions that allow us to ensure controllability on an open and dense submanifold of sample points. Using this result, and resorting to the notion of monotonicity, we establish that any continuous function can be approximated on a compact set to arbitrary accuracy, with respect to the uniform norm, by this class of neural networks. Moreover, we provide optimal bounds on the number of required neurons.",
-          "subjects": []
-        },
-        {
-          "title": "Watch and Learn: Learning to control feedback linearizable systems from expert demonstrations",
-          "authors": [
-            "Alimzhan Sultangazin",
-            "Luigi Pannocchi",
-            "Lucas Fraile",
-            "P. Tabuada"
-          ],
-          "year": 2022,
-          "date": "2022-05-23",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "f99fb9ac50b3ca7fbc18becdc4973829839d7f0d",
-          "url": "https://www.semanticscholar.org/paper/f99fb9ac50b3ca7fbc18becdc4973829839d7f0d",
-          "abstract": "In this paper, we revisit the problem of learning a stabilizing controller from a finite number of demonstrations by an expert. By focusing on feedback linearizable systems, we show how to combine expert demonstrations into a stabilizing controller, provided that demonstrations are sufficiently long and there are at least $n+1$ of them, where $n$ is the number of states of the system being controlled. The results are experimentally demonstrated on a CrazyFlie 2.0 quadrotor.",
-          "subjects": []
-        },
-        {
-          "title": "Automaton-based Implicit Controlled Invariant Set Computation for Discrete-Time Linear Systems",
-          "authors": [
-            "Ze-Xiang Liu",
-            "Tzanis Anevlavis",
-            "Necmiye Ozay",
-            "P. Tabuada"
-          ],
-          "year": 2021,
-          "date": "2021-09-25",
-          "citations": 0,
-          "arxiv_id": "2109.12378",
-          "paper_id": "affeb1f570d611581d555a28456764cbfd406b55",
-          "url": "https://arxiv.org/abs/2109.12378",
-          "abstract": "In this paper, we derive closed-form expressions for implicit controlled invariant sets for discrete-time controllable linear systems with measurable disturbances. In particular, a disturbance-reactive (or disturbance feedback) controller in the form of a parameterized finite automaton is considered. We show that, for a class of automata, the robust positively invariant sets of the corresponding closed-loop systems can be expressed by a set of linear inequality constraints in the joint space of system states and controller parameters. This leads to an implicit representation of the invariant set in a lifted space. We further show how the same parameterization can be used to compute invariant sets when the disturbance is not available for measurement.",
-          "subjects": []
-        },
-        {
-          "title": "Controlled Invariant Sets: Implicit Closed-Form Representations and Applications",
-          "authors": [
-            "Tzanis Anevlavis",
-            "Ze-Xiang Liu",
-            "Necmiye Ozay",
-            "P. Tabuada"
-          ],
-          "year": 2021,
-          "date": "2021-07-19",
-          "citations": 0,
-          "arxiv_id": "2107.08566",
-          "paper_id": "2740586b120c28cbacf9e8ab12c11ab457e54a15",
-          "url": "https://arxiv.org/abs/2107.08566",
-          "abstract": "In this article, we revisit the problem of computing (robust) controlled invariant sets for discrete-time linear systems. Departing from previous approaches, we consider implicit, rather than explicit, representations for controlled invariant sets. Moreover, by considering such representations in the space of states and finite input sequences we obtain closed-form expressions for controlled invariant sets. An immediate advantage is the ability to handle high-dimensional systems since the closed-form expression is computed in a single step rather than iteratively. To validate the proposed method, we present thorough case studies illustrating that in safety-critical scenarios the implicit representation suffices in place of the explicit invariant set. The proposed method is complete in the absence of disturbances, and we provide a weak completeness result when disturbances are present.",
-          "subjects": []
-        },
-        {
-          "title": "Synthesis of Large-Scale Instant IoT Networks",
-          "authors": [
-            "Pradipta Ghosh",
-            "Jonathan Bunton",
-            "Dimitrios Pylorof",
-            "M. Vieira",
-            "Kevin Chan",
-            "R. Govindan",
-            "G. Sukhatme",
-            "P. Tabuada",
-            "Gunjan Verma"
-          ],
-          "year": 2021,
-          "date": "2021-07-01",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "3272030a52aac20c6c29e86dd1ae8cbc0469badc",
-          "url": "https://www.semanticscholar.org/paper/3272030a52aac20c6c29e86dd1ae8cbc0469badc",
-          "abstract": "While most networks have long lifetimes, temporary network infrastructure is often useful for special events, pop-up retail, or disaster response. An instant IoT network is one that is rapidly constructed, used for a few days, then dismantled. We consider the synthesis of instant IoT networks in urban settings. This synthesis problem must satisfy complex and competing constraints: sensor coverage, line-of-sight visibility, and network connectivity. The central challenge in our synthesis problem is quickly scaling to large regions while producing cost-effective solutions. We explore two qualitatively different representations of the synthesis problems using satisfiability modulo convex optimization (SMC), and mixed-integer linear programming (MILP). The former is more expressive, for our problem, than the latter, but is less well-suited for solving optimization problems like ours. We show how to express our network synthesis in these frameworks. To scale to problem sizes beyond what these frameworks are capable of, we develop a hierarchical synthesis technique that independently synthesizes networks in sub-regions of the deployment area, then combines these. We find that, while MILP outperforms SMC in some settings for smaller problem sizes, the fact that SMC's expressivity matches our problem ensures that it uniformly generates better quality solutions at larger problem sizes.",
-          "subjects": []
-        },
-        {
-          "title": "Learned Uncertainty Calibration for Visual Inertial Localization",
-          "authors": [
-            "Stephanie Tsuei",
-            "Stefano Soatto",
-            "P. Tabuada",
-            "Mark B. Milam"
-          ],
-          "year": 2021,
-          "date": "2021-05-30",
-          "citations": 3,
-          "arxiv_id": "2110.02136",
-          "paper_id": "394efe0910cdbe2c51f53852ef04e7aa7299e077",
-          "url": "https://arxiv.org/abs/2110.02136",
-          "abstract": "The widely-used Extended Kalman Filter (EKF) provides a straightforward recipe to estimate the mean and covariance of the state given all past measurements in a causal and recursive fashion. For a wide variety of applications, the EKF is known to produce accurate estimates of the mean and typically inaccurate estimates of the covariance. For applications in visual inertial localization, we show that inaccuracies in the covariance estimates are systematic, i.e. it is possible to learn a nonlinear map from the empirical ground truth to the estimated one. This is demonstrated on both a standard EKF in simulation and a Visual Inertial Odometry system on real-world data.",
-          "subjects": []
-        },
-        {
-          "title": "On the Computational Complexity of the Secure State-Reconstruction Problem",
-          "authors": [
-            "Yan-Wen Mao",
-            "A. Mitra",
-            "S. Sundaram",
-            "P. Tabuada"
-          ],
-          "year": 2021,
-          "date": "2021-01-06",
-          "citations": 0,
-          "arxiv_id": "2101.01827",
-          "paper_id": "aa4d957f2db8688cdd66c0866b6885165fe45ed0",
-          "url": "https://arxiv.org/abs/2101.01827",
-          "abstract": "In this paper, we discuss the computational complexity of reconstructing the state of a linear system from sensor measurements that have been corrupted by an adversary. The first result establishes that the problem is, in general, NP-hard. We then introduce the notion of eigenvalue observability and show that the state can be reconstructed in polynomial time when each eigenvalue is observable by at least $2s+1$ sensors and at most $s$ sensors are corrupted by an adversary. However, there is a gap between eigenvalue observability and the possibility of reconstructing the state despite attacks - this gap has been characterized in the literature by the notion of sparse observability. To better understand this, we show that when the $\\mathbf{A}$ matrix of the linear system has unitary geometric multiplicity, the gap disappears, i.e., eigenvalue observability coincides with sparse observability, and there exists a polynomial time algorithm to reconstruct the state provided the state can be reconstructed.",
-          "subjects": []
-        },
-        {
-          "title": "The Secure State Estimation Problem",
-          "authors": [
-            "Yasser Shoukry",
-            "P. Tabuada"
-          ],
-          "year": 2021,
-          "date": "2021",
-          "citations": 1,
-          "arxiv_id": null,
-          "paper_id": "f76bdd1458672b3fd9bb1f8cc090f406961668e6",
-          "url": "https://www.semanticscholar.org/paper/f76bdd1458672b3fd9bb1f8cc090f406961668e6",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Universal approximation power of deep residual neural networks via nonlinear control theory",
-          "authors": [
-            "P. Tabuada",
-            "Bahman Gharesifard"
-          ],
-          "year": 2020,
-          "date": "2020-07-12",
-          "citations": 0,
-          "arxiv_id": "2007.06007",
-          "paper_id": "ac4d9ff742c5b778934e3eaee1c3cf9ed6c82232",
-          "url": "https://arxiv.org/abs/2007.06007",
-          "abstract": "In this paper, we explain the universal approximation capabilities of deep residual neural networks through geometric nonlinear control. Inspired by recent work establishing links between residual networks and control systems, we provide a general sufficient condition for a residual network to have the power of universal approximation by asking the activation function, or one of its derivatives, to satisfy a quadratic differential equation. Many activation functions used in practice satisfy this assumption, exactly or approximately, and we show this property to be sufficient for an adequately deep neural network with $n+1$ neurons per layer to approximate arbitrarily well, on a compact set and with respect to the supremum norm, any continuous function from $\\mathbb{R}^n$ to $\\mathbb{R}^n$. We further show this result to hold for very simple architectures for which the weights only need to assume two values. The first key technical contribution consists of relating the universal approximation problem to controllability of an ensemble of control systems corresponding to a residual network and to leverage classical Lie algebraic techniques to characterize controllability. The second technical contribution is to identify monotonicity as the bridge between controllability of finite ensembles and uniform approximability on compact sets.",
-          "subjects": []
-        },
-        {
-          "title": "Privacy Against Adversarial Classification in Cyber-Physical Systems",
-          "authors": [
-            "C. Murguia",
-            "P. Tabuada"
-          ],
-          "year": 2020,
-          "date": "2020-06-12",
-          "citations": 0,
-          "arxiv_id": "2006.07063",
-          "paper_id": "a6ae982a18ef040f9d3f3559ad2ab08b033ff7cf",
-          "url": "https://arxiv.org/abs/2006.07063",
-          "abstract": "For a class of Cyber-Physical Systems (CPSs), we address the problem of performing computations over the cloud without revealing private information about the structure and operation of the system. We model CPSs as a collection of input-output dynamical systems (the system operation modes). Depending on the mode the system is operating on, the output trajectory is generated by one of these systems in response to driving inputs. Output measurements and driving inputs are sent to the cloud for processing purposes. We capture this \"processing\" through some function (of the input-output trajectory) that we require the cloud to compute accurately – referred here as the trajectory utility. However, for privacy reasons, we would like to keep the mode private, i.e., we do not want the cloud to correctly identify what mode of the CPS produced a given trajectory. To this end, we distort trajectories before transmission and send the corrupted data to the cloud. We provide mathematical tools (based on output-regulation techniques) to properly design distorting mechanisms so that: 1) the original and distorted trajectories lead to the same utility; and the distorted data leads the cloud to misclassify the mode.",
-          "subjects": []
-        },
-        {
-          "title": "Data-driven Stabilization of SISO Feedback Linearizable Systems",
-          "authors": [
-            "P. Tabuada",
-            "Lucas Fraile"
-          ],
-          "year": 2020,
-          "date": "2020-03-30",
-          "citations": 0,
-          "arxiv_id": "2003.14240",
-          "paper_id": "96754da4cfed57c67dd70c6bee7cab6c3cdac29f",
-          "url": "https://arxiv.org/abs/2003.14240",
-          "abstract": "In this paper we propose a methodology for stabilizing single-input single-output feedback linearizable systems when no system model is known and no prior data is available to identify a model. Conceptually, we have been greatly inspired by the work of Fliess and Join on intelligent PID controllers and the results in this paper provide sufficient conditions under which a modified version of their approach is guaranteed to result in asymptotically stable behavior. One of the key advantages of the proposed results is that, contrary to other approaches to controlling systems without a model (or with a partial model), such as reinforcement learning, there is no need for extensive training neither large amounts of data. Technically, our results draw heavily from the work of Nesic and co-workers on observer and controller design based on approximate models. Along the way we also make connections with other well established results such as high-gain observers and adaptive control. Although we focus on the simple setting of single-input single-output feedback linearizable systems we believe the presented results are already theoretically insightful and practically useful, the last point being substantiated by experimental evidence.",
-          "subjects": []
-        },
-        {
-          "title": "Controller Synthesis for CPS",
-          "authors": [
-            "P. Tabuada"
-          ],
-          "year": 2020,
-          "date": "2020",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "ded5067c2996b74d7f36d0abdefd22177f969b83",
-          "url": "https://www.semanticscholar.org/paper/ded5067c2996b74d7f36d0abdefd22177f969b83",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Position paper on the challenges posed by modern applications to cyber-physical systems theory",
-          "authors": [
-            "F. Allgöwer",
-            "J. B. de Sousa",
-            "J. Kapinski",
-            "P. Mosterman",
-            "Jens Oehlerking",
-            "P. Panciatici",
-            "M. Prandini",
-            "A. Rajhans",
-            "P. Tabuada",
-            "Philipp Wenzelburger"
-          ],
-          "year": 2019,
-          "date": "2019-11-01",
-          "citations": 38,
-          "arxiv_id": null,
-          "paper_id": "f729c5a421dfdc257ef99937266b2607478b41d1",
-          "url": "https://www.semanticscholar.org/paper/f729c5a421dfdc257ef99937266b2607478b41d1",
-          "abstract": "Abstract Cyber-physical systems theory offers a powerful framework for modeling, analyzing, and designing real engineering systems integrating communication, control, and computation functionalities (the cyber part) within a natural and/or man-made system governed by the laws of physics (the physical part). New methodological developments in cyber-physical systems theory are required by traditional application domains such as manufacturing, transportation, and energy systems, which are currently experiencing significant and – to some extent – revolutionary changes to address the needs of our modern society. The goal of this position paper is to provide the cyber-physical systems community, and especially young researchers, a clear view on what are research directions worth pursuing motivated by the challenges posed by modern applications.",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Matthew Kim",
@@ -2927,7 +2470,545 @@
           ]
         }
       ],
-      []
+      [
+        {
+          "title": "Ocular Nanomedicine (Adv. Sci. 15/2022)",
+          "authors": [
+            "Zhimin Tang",
+            "Xian-Qun Fan",
+            "Yu Chen",
+            "P. Gu"
+          ],
+          "year": 2022,
+          "date": "2022-05-01",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "9b43e3be17055781fc09a971d41be5354b656753",
+          "url": "https://www.semanticscholar.org/paper/9b43e3be17055781fc09a971d41be5354b656753",
+          "abstract": "Ocular Nanomedicine In article number 2003699, Zhimin Tang, Xianqun Fan, Yu Chen, and Ping Gu comprehensively overview the distinctive functional ocular nanomedicine as potential alternatives for multipurpose ocular applications. By affording insight into challenges encountered by ocular nanomedicine and further highlighting the direction of future studies, this review provides an incentive for enriching ocular nanomedicine‐based fundamental research and future clinical translation.",
+          "subjects": []
+        },
+        {
+          "title": "Retraction Note: Research on non-point source pollution and prevention countermeasures of river basin based on remote sensing and GIS",
+          "authors": [
+            "Guoyan Zheng",
+            "Xiong Cui",
+            "Shi-Yao Li",
+            "Fei-Yun Zhu",
+            "Yu Chen",
+            "Shuangjiang Li"
+          ],
+          "year": 2021,
+          "date": "2021-12-01",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "ad18b891be682aadbedafa49e5b6a0dbfaee2f0e",
+          "url": "https://www.semanticscholar.org/paper/ad18b891be682aadbedafa49e5b6a0dbfaee2f0e",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "International consensus on severe lung cancer—the first edition",
+          "authors": [
+            "C. Zhou",
+            "Shi-Yue Li",
+            "J. Liu",
+            "Q. Chu",
+            "L. Miao",
+            "L. Cai",
+            "Xiuyu Cai",
+            "Yu Chen",
+            "Fei Cui",
+            "Yu-Chao Dong",
+            "Wen-jian Dong",
+            "W. Fang",
+            "Yong He",
+            "Wei-Feng Li",
+            "Min Li",
+            "W. Liang",
+            "G. Lin",
+            "Jie Lin",
+            "X. Lin",
+            "Hong-Bing Liu",
+            "Ming Liu",
+            "X. Mu",
+            "Yi Hu",
+            "Jie Hu",
+            "Yang Jin",
+            "Zi-Ming Li",
+            "Yinyin Qin",
+            "S. Ren",
+            "Geng-Yun Sun",
+            "Yi-Hong Shen",
+            "C. Su",
+            "Ke-Jing Tang",
+            "Linlin Wu",
+            "Meng-Zhao Wang",
+            "Hui-Juan Wang",
+            "Kai Wang",
+            "Yue-Hong Wang",
+            "Ping Wang",
+            "Hong-Mei Wang",
+            "Qi Wang",
+            "Zhi-Jie Wang",
+            "Xiao-Hong Xie",
+            "Z. Xie",
+            "Xin Xu",
+            "Fei Xu",
+            "Meng Yang",
+            "Bo-Yan Yang",
+            "Xian-da Yi",
+            "Xiao-Qun Ye",
+            "F. Ye",
+            "Zong-Yang Yu",
+            "D. Yue",
+            "Bi-Cheng Zhang",
+            "Jian Zhang",
+            "Jianqing Zhang",
+            "Xiao-Ju Zhang",
+            "Wei Zhang",
+            "Wei Zhao",
+            "Bo Zhu",
+            "Z. Zhu",
+            "W. Zhong",
+            "C. Bai",
+            "Liang'an Chen",
+            "Bao-Hui Han",
+            "Cheng-Ping Hu",
+            "Shun Lu",
+            "Wei-Min Li",
+            "Yong Song",
+            "Jie Wang",
+            "Cai-Cun Zhou",
+            "Jian-Ying Zhou",
+            "Yan-Bin Zhou",
+            "Y. Saito",
+            "Y. Ichiki",
+            "H. Igai",
+            "Satoshi Watanabe",
+            "S. Bravaccini",
+            "A. Fiorelli",
+            "F. Petrella",
+            "Takeo Nakada",
+            "P. Solli",
+            "N. Tsoukalas",
+            "Yukihito Kataoka",
+            "T. Goto",
+            "R. Berardi",
+            "Jian-Xing He",
+            "N. Zhong"
+          ],
+          "year": 2021,
+          "date": "2021-06-01",
+          "citations": 19,
+          "arxiv_id": null,
+          "paper_id": "72e794c2f26ee0fee3fd97c0e7be4c99a08cb38c",
+          "url": "https://www.semanticscholar.org/paper/72e794c2f26ee0fee3fd97c0e7be4c99a08cb38c",
+          "abstract": "Chengzhi Zhou, Shiyue Li, Jun Liu, Qian Chu, Liyun Miao, Linbo Cai, Xiuyu Cai, Yu Chen, Fei Cui, Yuchao Dong, Wen Dong, Wenfeng Fang, Yong He, Weifeng Li, Min Li, Wenhua Liang, Gen Lin, Jie Lin, Xinqing Lin, Hongbing Liu, Ming Liu, Xinlin Mu, Yi Hu, Jie Hu, Yang Jin, Ziming Li, Yinyin Qin, Shengxiang Ren, Gengyun Sun, Yihong Shen, Chunxia Su, Kejing Tang, Lin Wu, Mengzhao Wang, Huijuan Wang, Kai Wang, Yuehong Wang, Ping Wang, Hongmei Wang, Qi Wang, Zhijie Wang, Xiaohong Xie, Zhanhong Xie, Xin Xu, Fei Xu, Meng Yang, Boyan Yang, Xiangjun Yi, Xiaoqun Ye, Feng Ye, Zongyang Yu, Dongsheng Yue, Bicheng Zhang, Jian Zhang, Jianqing Zhang, Xiaoju Zhang, Wei Zhang, Wei Zhao, Bo Zhu, Zhengfei Zhu, Wenzhao Zhong, Chunxue Bai, Liangan Chen, Baohui Han, Chengping Hu, Shun Lu, Weimin Li, Yong Song, Jie Wang, Caicun Zhou, Jianying Zhou, Yanbin Zhou, Yuichi Saito, Yoshinobu Ichiki, Hitoshi Igai, Satoshi Watanabe, Sara Bravaccini, Alfonso Fiorelli, Francesco Petrella, Takeo Nakada, Piergiorgio Solli, Nikolaos Tsoukalas, Yuki Kataoka, Taichiro Goto, Rossana Berardi, Jianxing He, Nanshan Zhong",
+          "subjects": []
+        },
+        {
+          "title": "Natural Astaxanthin From Haematococcus Pluvialis Enhanced Antioxidant Capacity And Improved Semen Quality In Aging Layer Breeder Roosters Through The Mitogen-Activated Protein Kinase/Nuclear Factor-Erythroid 2-Related Factor 2 (MAPK/Nrf2) Pathway",
+          "authors": [
+            "Shan Gao",
+            "Nuo Heng",
+            "Fang Liu",
+            "Yong Guo",
+            "Yu Chen",
+            "Liang Wang",
+            "He-Min Ni",
+            "Xi-Hui Sheng",
+            "Xiang-Guo Wang",
+            "K. Xing",
+            "Long-Fei Xiao",
+            "Xiao-Long Qi"
+          ],
+          "year": 2021,
+          "date": "2021-04-13",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "cb742511345ea24d23a9be0b03bfc6c7827dfe39",
+          "url": "https://www.semanticscholar.org/paper/cb742511345ea24d23a9be0b03bfc6c7827dfe39",
+          "abstract": "Shan Gao (  1197116620@qq.com ) Beijing University of Agriculture Nuo Heng Beijing University of Agriculture Fang Liu Beijing University of Agriculture Yong Guo Beijing University of Agriculture Yu Chen Beijing General Station of Animal Husbandry Liang Wang Beijing University of Agriculture Hemin Ni Beijing University of Agriculture Xihui Sheng Beijing University of Agriculture Xiangguo Wang Beijing University of Agriculture Kai Xing Beijing University of Agriculture Longfei Xiao Beijing University of Agriculture Xiaolong Qi Beijing University of Agriculture",
+          "subjects": []
+        },
+        {
+          "title": "Experimental Adiabatic Quantum Metrology with the Heisenberg scaling",
+          "authors": [
+            "Ran Liu",
+            "Yu Chen",
+            "Min Jiang",
+            "Xiao-Dong Yang",
+            "Ze Wu",
+            "Yu-Chen Li",
+            "Hai-Dong Yuan",
+            "Xin-Hua Peng",
+            "Jiang-Feng Du"
+          ],
+          "year": 2021,
+          "date": "2021-02-14",
+          "citations": 0,
+          "arxiv_id": "2102.07056",
+          "paper_id": "040a1cacf955c93c1bfb8417ec7fb912d346eed3",
+          "url": "https://arxiv.org/abs/2102.07056",
+          "abstract": "Ran Liu, 2, 3, ∗ Yu Chen, ∗ Min Jiang, 2, 3 Xiaodong Yang, 2, 3 Ze Wu, 2, 3 Yuchen Li, 2, 3 Haidong Yuan, † Xinhua Peng, 2, 3, ‡ and Jiangfeng Du 2, 3 Hefei National Laboratory for Physical Sciences at the Microscale and Department of Modern Physics, University of Science and Technology of China, Hefei 230026, China CAS Key Laboratory of Microscale Magnetic Resonance, University of Science and Technology of China, Hefei 230026, China Synergetic Innovation Center of Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong, Shatin, Hong Kong SAR, China (Dated: February 16, 2021)",
+          "subjects": []
+        },
+        {
+          "title": "Present-day interseismic deformation characteristics of the Beng Co-Dongqiao conjugate fault system in central Tibet: implications from InSAR observations",
+          "authors": [
+            "Yong-Sheng Li",
+            "Yun-Feng Tian",
+            "Yu Chen",
+            "Z. Su",
+            "Wen-Liang Jiang",
+            "Zhen-Hong Li",
+            "Jing-Fa Zhang",
+            "Yi Luo",
+            "Bing-Quan Li"
+          ],
+          "year": 2020,
+          "date": "2020-04-01",
+          "citations": 16,
+          "arxiv_id": null,
+          "paper_id": "3494b461238d037f0a1549c2413e718f07858b8d",
+          "url": "https://www.semanticscholar.org/paper/3494b461238d037f0a1549c2413e718f07858b8d",
+          "abstract": "Present-day interseismic deformation characteristics of the Beng Co-Dongqiao conjugate fault system in central Tibet: implications from InSAR observations Li Yongsheng, Tian Yunfeng, Yu Chen, Su Zhe, Jiang Wenliang, Li Zhenhong, Zhang Jingfa, Luo Yi, Li Bingquan Institute of Crustal Dynamics, China Earthquake Administration, Beijing, 100086, China, E-mail: yongsheng2009@gmail.com 2 COMET, School of Engineering, Newcastle University, Newcastle upon Tyne, NE1 7R7, United Kingdom",
+          "subjects": []
+        },
+        {
+          "title": "Coal Mining Deformation Monitoring Using SBAS-InSAR and Offset Tracking: A Case Study of Yu County, China",
+          "authors": [
+            "Yu Chen",
+            "Yunxiao Tong",
+            "Kun Tan"
+          ],
+          "year": 2020,
+          "date": "2020",
+          "citations": 69,
+          "arxiv_id": null,
+          "paper_id": "0e8661ba40fa35b09250c4e5a931712dfe00ae02",
+          "url": "https://www.semanticscholar.org/paper/0e8661ba40fa35b09250c4e5a931712dfe00ae02",
+          "abstract": "Ground deformation caused by underground coal mining has a large subsidence gradient and high nonlinearity and may cause continuous destruction to the surface structure after mining. A synthetic aperture radar interferometry (InSAR) is a powerful method for measuring and reconstructing the ground displacement. In this article, a total of 19 descending orbit X-band TerraSAR-X and 16 ascending orbit C-band Sentinel-1 images were integrated to monitor the ground displacement of a coal mining area in Yu County (Hebei Province, China) using a small baseline subset (SBAS-InSAR) algorithm. We found that the SBAS-InSAR technology can obtain reliable results in regions without a high gradient deformation by combining the deformation rates derived from both the TerraSAR-X and Sentinel-1 datasets. The maximum subsidence rate was approximately 125 mm/y between 17 June 2015 and 07 January 2016. In the case of large-gradient deformation, it is indeed difficult to obtain the mining-induced surface subsidence information accurately using the conventional multitemporal (MT-InSAR) techniques owing to the limitations of the SAR wavelength. In response to this problem, a new decision-making fusion method based on SBAS-InSAR and offset tracking was developed to monitor the large-gradient settlement in mining areas. The results show that the method developed compensates for the shortcomings of the traditional MT-InSAR technologies in the field of large-gradient deformation and obtains reliable results.",
+          "subjects": []
+        },
+        {
+          "title": "Cancer Therapy: Mitochondria‐Targeted Artificial “Nano‐RBCs” for Amplified Synergistic Cancer Phototherapy by a Single NIR Irradiation (Adv. Sci. 8/2018)",
+          "authors": [
+            "Liang-Ke Zhang",
+            "Dong Wang",
+            "Ke Yang",
+            "Da-Lin Sheng",
+            "Bin Tan",
+            "Zhi-Gang Wang",
+            "Hai-Tao Ran",
+            "Heng-jing Yi",
+            "Yixin Zhong",
+            "Han Lin",
+            "Yu Chen"
+          ],
+          "year": 2018,
+          "date": "2018-08-01",
+          "citations": 24,
+          "arxiv_id": null,
+          "paper_id": "6f6c9075cac26763679ba4ed62f19f1999b9404a",
+          "url": "https://www.semanticscholar.org/paper/6f6c9075cac26763679ba4ed62f19f1999b9404a",
+          "abstract": "In article number https://doi.org/10.1002/advs.201800049, Dong Wang, Yu Chen, and co‐workers report amplification of photo‐therapeutic efficacy by constructing a near infrared (NIR)‐responsive multifunctional nanoplatform, i.e., Nano‐RBCs (red blood cells), for synergistic cancer phototherapy using a single NIR irradiation (808 nm laser). The Nano‐RBCs concurrently achieve mitochondria‐targeting phototherapy, synergistic photothermal therapy (PTT)/photodynamic therapy (PDT), self‐sufficient oxygen‐augmented PDT, and multiple‐imaging guidance/monitoring.",
+          "subjects": []
+        },
+        {
+          "title": "Progress towards a small-scale quantum annealer I: Architecture",
+          "authors": [
+            "Yu Chen",
+            "C. Quintana",
+            "D. Kafri",
+            "A. Shabani",
+            "B. Chiaro",
+            "B. Foxen",
+            "Zi-Jun Chen",
+            "A. Dunsworth",
+            "C. Neill",
+            "J. Wenner",
+            "H. Neven",
+            "J. Martinis"
+          ],
+          "year": 2017,
+          "date": "2017-03-13",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "b7d76ca786a342eae5b5edab7a2aeb1037b768ed",
+          "url": "https://www.semanticscholar.org/paper/b7d76ca786a342eae5b5edab7a2aeb1037b768ed",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "A Highly Efficient and Robust Nanofiber Cathode for Solid Oxide Fuel Cells",
+          "authors": [
+            "Yu Chen",
+            "Yun-Fei Bu",
+            "Yan-Xiang Zhang",
+            "Ruiqiang Yan",
+            "D. Ding",
+            "Bo-Te Zhao",
+            "Seonyoung Yoo",
+            "Dai Dang",
+            "Ren-Zong Hu",
+            "Chenghao Yang",
+            "Mei-Lin Liu"
+          ],
+          "year": 2017,
+          "date": "2017-03-01",
+          "citations": 177,
+          "arxiv_id": null,
+          "paper_id": "16cf07009d6241fa148e552b6f0518a036be57c0",
+          "url": "https://www.semanticscholar.org/paper/16cf07009d6241fa148e552b6f0518a036be57c0",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Organic Biomimicking Memristor for Information Storage and Processing Applications",
+          "authors": [
+            "Gang Liu",
+            "Cheng Wang",
+            "Wen-Bin Zhang",
+            "Liang Pan",
+            "Chaochao Zhang",
+            "Xi Yang",
+            "Fei Fan",
+            "Yu Chen",
+            "Run-Wei Li"
+          ],
+          "year": 2016,
+          "date": "2016-02-01",
+          "citations": 227,
+          "arxiv_id": null,
+          "paper_id": "fae3820098cb8cf3f0fb8940673acf5fd0d802a0",
+          "url": "https://www.semanticscholar.org/paper/fae3820098cb8cf3f0fb8940673acf5fd0d802a0",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Corrigendum to \"Superparamagnetic PLGA-iron oxide microcapsules for dual-modality US/MR imaging and high intensity focused US breast cancer ablation\" [Biomaterials 33 (2012) 5854-5864].",
+          "authors": [
+            "Yang Sun",
+            "Yuan-Yi Zheng",
+            "Hai-Tao Ran",
+            "Yang Zhou",
+            "Hong-Xia Shen",
+            "Yu Chen",
+            "Hang-Rong Chen",
+            "Tianyi M. Krupka",
+            "Ao Li",
+            "Pan Li",
+            "Zhi-Biao Wang",
+            "Zhi-Gang Wang"
+          ],
+          "year": 2015,
+          "date": "2015-06-20",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "6ee71e7af87dbfd9b0d05c02f1cc192f4171f63a",
+          "url": "https://www.semanticscholar.org/paper/6ee71e7af87dbfd9b0d05c02f1cc192f4171f63a",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Applications of plasmonics: general discussion.",
+          "authors": [
+            "V. Bochenkov",
+            "J. Baumberg",
+            "M. Noginov",
+            "Felix Benz",
+            "H. Aldewachi",
+            "S. Schmid",
+            "V. Podolskiy",
+            "J. Aizpurua",
+            "Kaiqiang Lin",
+            "T. Ebbesen",
+            "A. Kornyshev",
+            "J. Hutchison",
+            "K. Matczyszyn",
+            "Samir Kumar",
+            "B. de Nijs",
+            "F. Rodríguez-Fortuño",
+            "James T. Hugall",
+            "P. D. de Roque",
+            "N. V. van Hulst",
+            "Santhosh Kotni",
+            "Olivier Martin",
+            "F. J. de Abajo",
+            "M. Flatté",
+            "A. Mount",
+            "M. Moskovits",
+            "P. Ginzburg",
+            "D. Zueco",
+            "A. Zayats",
+            "Sang-Hyun Oh",
+            "Yu Chen",
+            "David Richards",
+            "A. Belardini",
+            "P. Narang"
+          ],
+          "year": 2015,
+          "date": "2015-05-20",
+          "citations": 17,
+          "arxiv_id": null,
+          "paper_id": "83bd4889552fbdbf339baaab6f5017a3716dd6ba",
+          "url": "https://www.semanticscholar.org/paper/83bd4889552fbdbf339baaab6f5017a3716dd6ba",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Dissipative superconductivity: a universal non-equilibrium state of nanowires",
+          "authors": [
+            "Yu Chen",
+            "Yen-Hsiang Lin",
+            "S. Snyder",
+            "A. Goldman",
+            "A. Kamenev"
+          ],
+          "year": 2014,
+          "date": "2014-03-26",
+          "citations": 0,
+          "arxiv_id": "1403.6880",
+          "paper_id": "969e723e5eb8d5fcb0bb2eab608e6e6647e4cac3",
+          "url": "https://arxiv.org/abs/1403.6880",
+          "abstract": "Yu Chen, Yen-Hsiang Lin, Stephen Snyder, Allen Goldman, and Alex Kamenev Department of Physics, University of California Santa Barbara, Santa Barbara, CA 93106, USA School of Physics and Astronomy, University of Minnesota, Minneapolis, MN 55455, USA William I. Fine Theoretical Physics Institute, University of Minnesota, Minneapolis, MN 55455, USA Department of Physics, University of Michigan, Ann Arbor, MI., 48109 and 5 Intel Corp., Portland OR, 97124 (Dated: March 28, 2014)",
+          "subjects": []
+        },
+        {
+          "title": "Simulating weak localization using a superconducting quantum circuit",
+          "authors": [
+            "Yu Chen",
+            "P. Roushan",
+            "D. Sank",
+            "C. Neill",
+            "E. Lucero",
+            "M. Mariantoni",
+            "R.",
+            "Barends",
+            "B. Chiaro",
+            "J. Kelly",
+            "A. Megrant",
+            "J. Mutus",
+            "P. O'Malley",
+            "A.",
+            "Vainsencher",
+            "J. Wenner",
+            "T. White",
+            "Yi Yin",
+            "A. Cleland",
+            "J. Martinis"
+          ],
+          "year": 2014,
+          "date": "2014",
+          "citations": 5,
+          "arxiv_id": null,
+          "paper_id": "bdaefec06825ea6d221826b4e835316f99e2a735",
+          "url": "https://www.semanticscholar.org/paper/bdaefec06825ea6d221826b4e835316f99e2a735",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Dissipative superconducting state of no-equili ri nanowires Supplementary information for \" Dissipative superconducting state of non-equilibrium nanowires ”",
+          "authors": [
+            "Yu Chen",
+            "Yen-Hsiang Lin",
+            "S. Snyder",
+            "A. Goldman",
+            "A. Kamenev"
+          ],
+          "year": 2014,
+          "date": "2014",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "35e6d3b4098c27e369792a304c03dc68be16cb07",
+          "url": "https://www.semanticscholar.org/paper/35e6d3b4098c27e369792a304c03dc68be16cb07",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Supplement to “ Catching Shaped Microwave Photons with 99 . 4 % Absorption Efficiency ”",
+          "authors": [
+            "J. Wenner",
+            "Yi Yin",
+            "Yu Chen",
+            "R. Barends",
+            "B. Chiaro",
+            "E. Jeffrey",
+            "J. Kelly",
+            "A. Megrant",
+            "J. Mutus",
+            "C. Neill",
+            "P. O'Malley",
+            "P. Roushan",
+            "D. Sank",
+            "A. Vainsencher",
+            "T. White",
+            "A. Korotkov",
+            "A. Cleland",
+            "J. Martinis"
+          ],
+          "year": 2014,
+          "date": "2014",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "dfaf1db59b9671a5b33770d4cb44a170a93ec319",
+          "url": "https://www.semanticscholar.org/paper/dfaf1db59b9671a5b33770d4cb44a170a93ec319",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Goldstone and Higgs modes of photons inside an cavity and their detections",
+          "authors": [
+            "Yi-Xiang Yu",
+            "Yu Chen",
+            "Jin-Wu Ye",
+            "Wu-Ming Liu"
+          ],
+          "year": 2013,
+          "date": "2013-03-19",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "4ca93dba88cf787838447184673bf403f84b140c",
+          "url": "https://www.semanticscholar.org/paper/4ca93dba88cf787838447184673bf403f84b140c",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "The Association of Angiotensin-Converting Enzyme Gene Insertion/Deletion Polymorphisms with Acute Mountain Sickness Susceptibility: A Meta-Analysis",
+          "authors": [
+            "Yong-Jun Luo",
+            "Yu Chen",
+            "Yao Zhang",
+            "Yu-Qi Gao"
+          ],
+          "year": 2012,
+          "date": "2012-12-01",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "1870ae822ccfee22535fc064d47da67d0d2926e7",
+          "url": "https://www.semanticscholar.org/paper/1870ae822ccfee22535fc064d47da67d0d2926e7",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Selective Attention in Cross-Situational Statistical Learning: Evidence From Eye Tracking",
+          "authors": [
+            "Yu Chen",
+            "Yiwen Zhong",
+            "Damian Fricker"
+          ],
+          "year": 2012,
+          "date": "2012-06-14",
+          "citations": 88,
+          "arxiv_id": null,
+          "paper_id": "2a888a121f8b27829d36588f36a8b6e07ef3e3bd",
+          "url": "https://www.semanticscholar.org/paper/2a888a121f8b27829d36588f36a8b6e07ef3e3bd",
+          "abstract": "A growing set of data show that adults are quite good at accumulating statistical evidence across individually ambiguous learning contexts with multiple novel words and multiple novel objects (Yu and Smith, 2007; Fitneva and Christiansen, 2011; Kachergis et al., 2012; Yurovsky et al., under resubmission); experimental studies also indicate that infants and young children do this kind of learning as well (Smith and Yu, 2008; Vouloumanos and Werker, 2009). The present study provides evidence for the operation of selective attention in the course of cross-situational learning with two main goals. The first was to show that selective attention is critical for the underlying mechanisms that support successful cross-situational learning. The second one was to test whether an associative mechanism with selective attention can explain momentary gaze data in cross-situational learning. Toward these goals, we collected eye movement data from participants when they engaged in a cross-situational statistical learning task. Various gaze patterns were extracted, analyzed and compared between strong learners who acquired more word-referent pairs through training, and average and weak learners who learned fewer pairs. Fine-grained behavioral patterns from gaze data reveal how learners control their attention after hearing a word, how they selectively attend to individual objects which compete for attention within a learning trial, and how statistical evidence is accumulated trial by trial, and integrated across words, across objects, and across word–object mappings. Taken together, those findings from eye movements provide new evidence on the real-time statistical learning mechanisms operating in the human cognitive system.",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Ruijia Liu",
@@ -3091,7 +3172,7 @@
           ],
           "year": 2025,
           "date": "2025-06-19",
-          "citations": 182,
+          "citations": 183,
           "arxiv_id": null,
           "paper_id": "5318247a282470124e34befb265bc0443686d4d7",
           "url": "https://www.semanticscholar.org/paper/5318247a282470124e34befb265bc0443686d4d7",
@@ -3189,7 +3270,7 @@
           ],
           "year": 2025,
           "date": "2025-02-28",
-          "citations": 143,
+          "citations": 144,
           "arxiv_id": null,
           "paper_id": "9a985ae46ba9522a66438468191c0e32fe4d21a5",
           "url": "https://www.semanticscholar.org/paper/9a985ae46ba9522a66438468191c0e32fe4d21a5",
@@ -3491,7 +3572,439 @@
           ]
         }
       ],
-      []
+      [
+        {
+          "title": "Assessing the suitability of boiling in the boletus species: a multimodal analysis of texture, flavor, and volatile profiles",
+          "authors": [
+            "Feng Zhang",
+            "Cun-Chao Zhao",
+            "Xiaolin Huang",
+            "Yu-Wei Guo",
+            "Jing-Chuan Zheng",
+            "Zhen Zhang",
+            "Ya-Ling Gu",
+            "Lijiu Yang",
+            "Weiqian Wang",
+            "Cheng-Xu Liu",
+            "Jia Liu",
+            "Ya Wang"
+          ],
+          "year": 2025,
+          "date": "2025-10-01",
+          "citations": 6,
+          "arxiv_id": null,
+          "paper_id": "1f7e3ea5c9d91c0f2a530a651466c0802772d7c4",
+          "url": "https://www.semanticscholar.org/paper/1f7e3ea5c9d91c0f2a530a651466c0802772d7c4",
+          "abstract": "Multi-dimensional characterization was conducted to assess post-boiling quality variations among five Boletus species, with the aim of identifying the most suitable variety for boiling. Texture profile analysis revealed that Suillus luteus (HLT) and Leccinum aurantiacum (HC) exhibited tender textures, Boletus edulis (MW) was soft, Leccinum holopus (BC) was crisp, and Boletus aereus (YSH) was firm. Taste activity value analysis indicated that umami amino acids contributed most to the flavor of BC, sweet amino acids predominated in HLT, and bitter amino acids shaped the taste profiles of MW, HC, and YSH. Volatile flavor compound analysis showed that HLT was characterized by mushroom-like and fruity aromas, BC by fruity and creamy notes, HC by chocolate and fatty flavors, and MW and YSH by mushroom-like, fatty, and fruity aromas. Overall, HLT was identified as the most suitable species for boiling. These findings provide a theoretical basis for the precise processing of Boletus mushrooms.",
+          "subjects": []
+        },
+        {
+          "title": "Microbiomics and flavoromics insights into the effect of high temperature steam pretreatment on the flavor of walnut meal-based soy sauce",
+          "authors": [
+            "Chunlei Tan",
+            "Lei Peng",
+            "Xiaolin Huang",
+            "Mingming Wang",
+            "Feng Zhang",
+            "Hong-Yu Mu",
+            "Si Huang",
+            "Kuan Wu",
+            "Jun Sheng",
+            "Yang Tian",
+            "Cun-Chao Zhao"
+          ],
+          "year": 2025,
+          "date": "2025-09-28",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "6246cc05d674d24ee9b8f705cd95b9767e234769",
+          "url": "https://www.semanticscholar.org/paper/6246cc05d674d24ee9b8f705cd95b9767e234769",
+          "abstract": "Walnut, the world's most cultivated oilseed tree, produces protein-rich meal after oil extraction, offering a promising plant protein source, though its efficient utilization remains challenging. This study employed high throughput sequencing and flavoromics to evaluate the effects of high temperature steam pretreatment (HTSP) on the flavor and microbial composition of walnut meal soy sauce (WMSS). HTSP increased the total nitrogen (1.10 g/100 g), amino acid nitrogen (1.46 g/100 g), and titratable acidity (0.77 g/100 g) in WMSS. During fermentation, Aspergillus and Enterobacter were the dominant microorganisms, while Weissella, Acinetobacter, Lactobacillus, and Rhodotorula showed substantial growth after HTSP. A total of 383 non-volatile compounds and 56 volatile compounds were identified by LC-MS and GC-IMS respectively. Among these, the relative contents of esters (4.31 %) and furans (2.23 %) were found to be increased following HTSP. Pathway analysis revealed that the alanine, aspartic acid and glutamic acid metabolism was most strongly expressed on the 16th day, which was closely related to the formation of umami. This study provides insights into the impact of HTSP on the flavor and microbial composition of WMSS.",
+          "subjects": []
+        },
+        {
+          "title": "Rapid Joule-Heating Synthesis of Efficient Low-Crystallinity Ru-Mo Oxide Catalysts for Alkaline Hydrogen Evolution Reaction",
+          "authors": [
+            "Tao Shi",
+            "Xiaolin Huang",
+            "Zhan-Peng Zhao",
+            "Zi-Zhen Li",
+            "Ke-Lei Huang",
+            "Xiangchao Meng"
+          ],
+          "year": 2025,
+          "date": "2025-08-16",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "df8442970eabd3b163d85964b2841163473227df",
+          "url": "https://www.semanticscholar.org/paper/df8442970eabd3b163d85964b2841163473227df",
+          "abstract": "Electrocatalytic water splitting has been demonstrated to be a highly efficient and promising technology for green hydrogen production. However, the inefficiency and instability of the cathode hinder its wide application in water electrolysis. Herein, we report a rapid Joule heating method for synthesizing the Ru-Mo oxide catalyst. Comprehensive characterization results confirmed that the as-prepared catalyst featured an internal porous structure with low crystallinity, which weakened the strength of Ru-H bonds through structural and electronic modulation. The enhanced HER performance was attributed to the incorporation of Mo4+ species, which strengthened Ru-O-Mo interactions. As tested, the optimized catalyst exhibited ultralow overpotentials (25.08 mV and 120.52 mV @ 10 and 100 mA cm−2, respectively) and excellent stability (100 h @ 100 mA cm−2) in a 1 M KOH solution. Meanwhile, the as-prepared catalyst was equipped in an anion exchange membrane (AEM) alkaline water electrolyzer, which could deliver 185 mA cm−2 at only 2.16 V with 100% Faradaic efficiency. This study provides a feasible strategy for constructing highly efficient low-crystallinity electrocatalysts.",
+          "subjects": []
+        },
+        {
+          "title": "Process optimization and flavor characteristics of cream cheese fermented with avocado co-cultures",
+          "authors": [
+            "Feng Zhang",
+            "Ya-Ling Gu",
+            "Yu-Wei Guo",
+            "Muhammad Aaqil",
+            "Xiaolin Huang",
+            "Jing-Chuan Zheng",
+            "Ze-Kun Shi",
+            "Yang Tian",
+            "Li Zhuang",
+            "Cun-Chao Zhao"
+          ],
+          "year": 2025,
+          "date": "2025-07-01",
+          "citations": 10,
+          "arxiv_id": null,
+          "paper_id": "acd9dd12a43d8dcaec7af5c236e150cb66edd105",
+          "url": "https://www.semanticscholar.org/paper/acd9dd12a43d8dcaec7af5c236e150cb66edd105",
+          "abstract": "This study investigated the impact of avocado co-fermentation on the texture, microstructure, and flavor profile of cream cheese. Avocado puree served as an substrate for R704, yielding a viable cell count of 187.67 × 106 CFU/g after fermentation. All five starter cultures reduced leathery and earthy notes, with R704 showing the most pronounced improvement. In avocado cream cheese 1 (ACC1), protein and fat aggregates were densely packed. ACC2 exhibited a uniform protein–fat distribution, whereas ACC3 showed whey separation. Headspace gas chromatography-ion mobility spectrometry (HS-GC-IMS) revealed that ACC1 had a complex aroma profile characterized by floral, fruity, and cheesy notes, as well as a pungent odor. ACC3 exhibited creamy and fruity aromas, yet was accompanied by rancid and bitter undertones. In contrast, ACC2 presented a dominant fruity aroma, minimal off-flavor compounds, and a well-balanced flavor profile. This study provides theoretical support for the development of fermented dairy products incorporating plant-derived lipids.",
+          "subjects": []
+        },
+        {
+          "title": "Unveiling the potential of Rumex hanus diets on chicken meat quality: Insights from metabolomics and molecular dynamics approach",
+          "authors": [
+            "Yu-Wei Guo",
+            "Ya-Ling Gu",
+            "Lijiu Yang",
+            "Muhammad Aaqil",
+            "Feng Zhang",
+            "Jing-Chuan Zheng",
+            "Zhen Zhang",
+            "Xiaolin Huang",
+            "Yewei Huang",
+            "Ya Wang",
+            "Cun-Chao Zhao"
+          ],
+          "year": 2025,
+          "date": "2025-07-01",
+          "citations": 3,
+          "arxiv_id": null,
+          "paper_id": "05903669b763b51e7be0464efd91a3d44becb071",
+          "url": "https://www.semanticscholar.org/paper/05903669b763b51e7be0464efd91a3d44becb071",
+          "abstract": "In order to solve the problem of loose meat quality and single flavor level of broiler chicken, the present study was conducted to improve the quality characteristics of chicken by incorporating unfermented (URH) and fermented Rumex hanus (FRH) in basal diets. URH supplementation significantly improved meat textural properties, evidenced by increased hardness, gumminess and chewiness. Histomorphological analysis demonstrated denser myofibrillar structures in URH-treated samples, concomitant with elevated immobilized water content and reduced free water fraction, contributing to enhanced tenderness and juiciness. Compared to CON, supplementation of FRH increased volatile organic compounds (48.97 %), notably increasing the content of nitrogen oxides and sulfur-containing compounds, as well as saltiness, umami and richness, with higher alcohol (wine aroma) and ester (fruity) contents. Liquid chromatography-mass spectrometry (LC-MS) detected the coclaurine and L-aspartic acid as molecular mimetic candidates. Molecular simulations revealed stable binding of flavor compounds to myosin without conformational perturbation, primarily mediated by intermolecular interactions with residues Lys273 and Tyr135. These findings highlight the potential of Rumex hanus to improve meat quality and flavor and also provide a theoretical framework for innovation in the field of feed.",
+          "subjects": []
+        },
+        {
+          "title": "From waste to flavor enhancer: differential pressure explosion puffing modifies spent coffee grounds for microbial consortia-driven flavor synthesis in craft beer systems.",
+          "authors": [
+            "Jing-Chuan Zheng",
+            "Shun-Qi Luo",
+            "Muhammad Aaqil",
+            "Yu-Wei Guo",
+            "Feng Zhang",
+            "Xiaolin Huang",
+            "Ya-Ling Gu",
+            "Zhen Zhang",
+            "Fan-Rui Li",
+            "Cun-Chao Zhao",
+            "Yang Tian"
+          ],
+          "year": 2025,
+          "date": "2025-06-01",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "3091d330d4abae0c8db9a1669c567d0ff0744354",
+          "url": "https://www.semanticscholar.org/paper/3091d330d4abae0c8db9a1669c567d0ff0744354",
+          "abstract": "The high lignocellulosic encapsulation of spent coffee grounds (SCG) severely restricts their substrate accessibility and microbial responsiveness. This study elucidated the regulatory mechanism by which differential pressure explosion puffing (DPEP) optimizes microbial-flavor metabolic networks in SCG beer through the structural remodeling of SCG. Results demonstrated that DPEP significantly enriched Klebsiella abundance, enhancing sugar-phenol synergistic metabolism to promote the synthesis of key flavor compounds, including butyl propionate (fruity), 4-hydroxycinnamic acid (bitter), D-Mannose (caramel), and Indanone (floral). In contrast, untreated groups exhibited Aeromonas and Enhydrobacter dominated proteolytic and alkane oxidation pathways, generating off-flavor compounds such as 2-heptanone (musty). DPEP created a three-tiered regulatory axis (substrate deconstruction-microbial adaptation-metabolic redirection) to transform SCG from a carbon‑nitrogen imbalanced matrix into a flavor-enhancing agent. This process synergistically enhanced the harmonious integration of \"coffee-malt\" richness and \"floral-fruity\" aftertaste in the brewed beer. Our findings provide a technical paradigm for flavor-oriented valorization of lignocellulosic waste, advancing sustainable strategies for biomass upcycling.",
+          "subjects": []
+        },
+        {
+          "title": "M2 macrophage-derived exosomes reverse TGF-β1-induced epithelial mesenchymal transformation in BEAS-2B cells via the TGF-βRI/Smad2/3 signaling pathway",
+          "authors": [
+            "Chao Liu",
+            "Xiaolin Huang",
+            "Si-Qi Li",
+            "Wen-Tao Ji",
+            "Tian Luo",
+            "Jian-Ping Liang",
+            "Yanhua Lv"
+          ],
+          "year": 2025,
+          "date": "2025-04-11",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "509ff8f212a686cb6a2466e56ffa67ff40e31262",
+          "url": "https://www.semanticscholar.org/paper/509ff8f212a686cb6a2466e56ffa67ff40e31262",
+          "abstract": "Airway remodeling in bronchial asthma can be inhibited by disrupting the epithelial mesenchymal transition (EMT) of activated airway epithelial cells. Exosomes, as key mediators of intercellular communication, have been implicated in the pathophysiology of asthma-related airway inflammation, remodeling, and hyperresponsiveness. This study aimed to investigate the role of M2 macrophage-derived exosomes (M2φ-exos) in modulating TGF-β1-induced EMT in airway epithelial (BEAS-2B) cells and elucidate the underlying molecular mechanism, if any. THP-1 cells were induced to differentiate into M2 macrophages via phorbol 12-myristate 13-acetate (PMA) and IL-4. Exosomes were subsequently isolated and purified via ultracentrifugation. M2φ-exos expression was characterized by protein marker levels, transmission electron microscopy imaging, and nanoparticle tracking analysis. TGF-β1-induced BEAS-2B cells were exposed to M2φ-exos to determine the latter’s effects. THP-1 cells were successfully differentiated into M2 macrophages, as confirmed by in vitro flow cytometry. The isolated exosomes presented typical cup-shaped structures and expressed CD81 and TSG101. TGF-β1 induction altered the morphological characteristics of BEAS-2B cells and activated the TGF-βRI/Smad2/3 signaling pathway, leading to increased expression of Snail, Vimentin and Collagen 1 and decreased expression of E-cadherin. After exosome or SB431542 induction, TGF-β1-induced EMT was reversed. GW4869, an exosome release inhibitor, exhibited the ability to block the beneficial effects of exosomes. M2Φ-exos inhibited EMT in BEAS-2B cells through the TGF-βRI/Smad2/3 signaling pathway. This novel insight into the role of M2Φ-exos in modulating EMT may have important implications for the beneficial effects of asthma, particularly in addressing airway remodeling.",
+          "subjects": []
+        },
+        {
+          "title": "Indole compounds from fermented soybean products activate the aryl hydrocarbon receptor to reduce liver injury",
+          "authors": [
+            "Yanyun Wang",
+            "Leping Quan",
+            "Xiaomin Zheng",
+            "Qiang Hu",
+            "Xiaolin Huang",
+            "Yang Pu",
+            "Guang-Fa Xie",
+            "Qi Peng"
+          ],
+          "year": 2025,
+          "date": "2025-03-24",
+          "citations": 7,
+          "arxiv_id": null,
+          "paper_id": "293dc542bf92e89ed059e6c565138452ae32a9b4",
+          "url": "https://www.semanticscholar.org/paper/293dc542bf92e89ed059e6c565138452ae32a9b4",
+          "abstract": "The consumption of stinky tofu, a traditional fermented soybean product from China, elevates the concentrations of indole and trimethylindole in murine feces and increases the levels of indole in serum, as well as indole in the liver. These hepatic compounds act as ligands for the Aryl Hydrocarbon Receptor (AHR), triggering activation of this receptor, which subsequently enhances the expression of the enzyme cytochrome P450 (CYP) 1A1. This upregulation diminishes the levels of pro-inflammatory cytokines, thereby attenuating alcohol-induced liver injury. This study underscores the potential of dietary indole from stinky tofu to mitigate Alcoholic liver disease (ALD), laying a foundation for the development of functional foods and novel treatment strategies for ALD.",
+          "subjects": []
+        },
+        {
+          "title": "Exploring the potential of chlorophyll a fluorescence for detecting phosphorus status in cotton leaves (Gossypium hirsutum L.) to optimize phosphorus management in cotton production",
+          "authors": [
+            "Xiaolin Huang",
+            "Jia-Wei Wang",
+            "Qin Wang",
+            "Wei Hu",
+            "Shanshan Wang",
+            "Zhi-Guo Zhou"
+          ],
+          "year": 2025,
+          "date": "2025-03-01",
+          "citations": 5,
+          "arxiv_id": null,
+          "paper_id": "69e2beaaaeb844f61a72f756bce5c5bdb8706b42",
+          "url": "https://www.semanticscholar.org/paper/69e2beaaaeb844f61a72f756bce5c5bdb8706b42",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Optimization by artificial neural network and modeling of ultrasound-assisted flavonoid extraction from Phyllanthus emblica L. based on deep eutectic solvents",
+          "authors": [
+            "Xiaolan Weng",
+            "Yuli Luo",
+            "Fei Pan",
+            "Huixin Pan",
+            "Zi-Zhao Lao",
+            "Z. Lin",
+            "Xiaolin Huang",
+            "Jiajun Xu",
+            "Xu-Wei Liu"
+          ],
+          "year": 2025,
+          "date": "2025-01-01",
+          "citations": 15,
+          "arxiv_id": null,
+          "paper_id": "39a08f6b77f7c81a23666e92ac9e0caf8b282815",
+          "url": "https://www.semanticscholar.org/paper/39a08f6b77f7c81a23666e92ac9e0caf8b282815",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Zoledronic Acid Inhibits Lipopolysaccharide‐Induced Osteoclastogenesis by Suppressing Macrophage NLRP3‐Mediated Autophagy Pathway",
+          "authors": [
+            "Yu-Ting Cheng",
+            "Guan-Juan Liu",
+            "Xiaolin Huang",
+            "Yue Xiong",
+            "Na Song",
+            "Zhe-Qing An",
+            "Wei Hong",
+            "C. Leethanakul",
+            "B. Samruajbenjakun",
+            "J. Liao"
+          ],
+          "year": 2024,
+          "date": "2024-12-01",
+          "citations": 5,
+          "arxiv_id": null,
+          "paper_id": "c69f53fd7b757a848ba8150d89d389aec11caa23",
+          "url": "https://www.semanticscholar.org/paper/c69f53fd7b757a848ba8150d89d389aec11caa23",
+          "abstract": "Inflammatory factors leading to bone loss significantly increase the risk of tooth loosening or implantation failure. Zoledronic acid (ZOL) is a widely used medication for effectively inhibiting excessive bone destruction, but its effect on alleviating inflammatory bone loss remains to be elucidated. In this study, we investigated whether ZOL alleviates inflammatory bone resorption through immunomodulatory effect.",
+          "subjects": []
+        },
+        {
+          "title": "Comprehensive multi-omics analysis of fermented Chinese artichoke: Insights from Flavoromics, metagenomics, and untargeted metabolomics.",
+          "authors": [
+            "Qi Peng",
+            "Shuang-Qi Cheng",
+            "Xiaolin Huang",
+            "Yang Pu",
+            "Guang-Fa Xie"
+          ],
+          "year": 2024,
+          "date": "2024-11-01",
+          "citations": 16,
+          "arxiv_id": null,
+          "paper_id": "8a260b136b00f1d47352d1ed582d141e7f46c645",
+          "url": "https://www.semanticscholar.org/paper/8a260b136b00f1d47352d1ed582d141e7f46c645",
+          "abstract": "Fermented Chinese Artichoke, a traditional Chinese fermented vegetable, has a distinctive flavor profile shaped by its fermentation process. This study applied flavoromics, metagenomics, and untargeted metabolomics to comprehensively analyze flavor compounds, microbial communities, and metabolic transformations during fermentation. We identified 43 volatile organic compounds (VOCs), with Terpineol, 1-Hexanol, and Linalool as the predominant components. Metagenomic analysis highlighted Lactiplantibacillus plantarum, Priestia megaterium, and Pediococcus pentosaceus as the dominant species, while Lactiplantibacillus, Pediococcus, and Bacillus were key in flavor development. Untargeted metabolomics further revealed increases in organic acids, amino acids, and umami compounds, contributing to flavor enhancement. These findings offer valuable insights into flavor formation mechanisms in Fermented Chinese Artichoke and provide guidance for improving its industrial fermentation quality.",
+          "subjects": []
+        },
+        {
+          "title": "A 28-nm 36 Kb SRAM CIM Engine With 0.173 μm2 4T1T Cell and Self-Load-0 Weight Update for AI Inference and Training Applications",
+          "authors": [
+            "Chenyang Zhao",
+            "Jinbei Fang",
+            "Xiaolin Huang",
+            "Deyang Chen",
+            "Zhiwang Guo",
+            "Jingwen Jiang",
+            "Jia-Wei Wang",
+            "Jian-Guo Yang",
+            "Jun Han",
+            "P. Zhou",
+            "Xiao-Yong Xue",
+            "Xiaoyang Zeng"
+          ],
+          "year": 2024,
+          "date": "2024-10-01",
+          "citations": 14,
+          "arxiv_id": null,
+          "paper_id": "60b112e64b7ed840e2b32f6c119fd7efacca84ce",
+          "url": "https://www.semanticscholar.org/paper/60b112e64b7ed840e2b32f6c119fd7efacca84ce",
+          "abstract": "Computing-in-memory (CIM) promises high energy efficiency (EE) and performance in accelerating the feed-forward (FF) and back-propagation (BP) processes of deep neural networks (DNNs) with less data movement and high parallelism. However, challenges still lie in large memory cells, network mapping, and IR-drop variation to realize efficient CIM implementation. In this work, a 28-nm 36 Kb static random-access memory (SRAM) CIM engine with nondestructive-read (NDR) cell and weight update energy saving is used for multiply-accumulate (MAC) acceleration in artificial intelligence (AI) inference and train applications. A 4T1T SRAM bit-cell is proposed with NDR and records the smallest cell size of $0.173~\\mu $ m2. The power-ON self-load-0 feature of the 4T1T cell saves the weight update energy and latency for writing 0. The shared-path dual-mode read (SPDMR) brings fewer circuit overheads to support both FF and BP paths. The bit-interleaving weight mapping (BIWM) speeds up the BP path without slowing FF. IR-drop-aware adaptive clampers (IRDAA-Cs) with hierarchical read word-lines (RWLs) and read bit-lines (RBLs) apply possibly accurate voltages on near/far cells. The engine achieves an EE of 263.1/412.1 TOPS/W, as well as an area efficiency (AE) of 2.5/4.9 TOPS/mm2 for FF/BP process @1-bit weight/activation with 74.4%–78.3% reduction in weight update energy.",
+          "subjects": []
+        },
+        {
+          "title": "Phosphorus application under continuous wheat-cotton straw retention enhanced cotton root productivity and seedcotton yield by improving the carbohydrate metabolism of root",
+          "authors": [
+            "Qin Wang",
+            "Jia-Wei Wang",
+            "Xiaolin Huang",
+            "Zhi-Tao Liu",
+            "Wen Jin",
+            "Wei Hu",
+            "Ya-Li Meng",
+            "Zhi-Guo Zhou"
+          ],
+          "year": 2024,
+          "date": "2024-10-01",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "b77444bdb2290e3758e7bd69f62fadcc966d3e83",
+          "url": "https://www.semanticscholar.org/paper/b77444bdb2290e3758e7bd69f62fadcc966d3e83",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "The Abrupt Change in Potential Evapotranspiration and Its Climatic Attribution over the Past 50 Years in the Sichuan–Chongqing Region, China",
+          "authors": [
+            "Qing-Zhou Zheng",
+            "Xiaolin Huang",
+            "Tian-Xiong Zheng",
+            "Jun He",
+            "Ming Xiang",
+            "Mengsheng Qin",
+            "Kailun Jin"
+          ],
+          "year": 2024,
+          "date": "2024-07-10",
+          "citations": 3,
+          "arxiv_id": null,
+          "paper_id": "1f1a14de4cc35f60940c326acf89a86986e59f84",
+          "url": "https://www.semanticscholar.org/paper/1f1a14de4cc35f60940c326acf89a86986e59f84",
+          "abstract": "Potential evapotranspiration (PET), as an indicator of atmospheric evaporative demand, is a critical hydrological and meteorological factor to reflect regional and global hydrological cycles and environmental change. Understanding these nuanced responses of PET to environmental changes is important for agricultural production and water demand estimation. This study rigorously evaluated fluctuations in PET using the Penman–Monteith model over a 50-year span from 1970 to 2020 in the Sichuan–Chongqing region, an area notably susceptible to climate change. The changing characteristics of PET and local meteorological factors were detected by integrating the Mann–Kendall method and Pettitt test. Furthermore, the contribution and sensitivity of key meteorological variables to the observed variation in PET were also thoroughly investigated. Breakpoint analysis revealed that abrupt changes appeared in 1996 for annual PET. The detrending method indicated that substantial decreases in net radiation and wind speed (p < 0.01) were responsible for the decrease in annual PET from 1970 to 1996. Marked increases in minimum temperature and wind speed were the driving forces behind the uptick in annual PET in 1997–2020. At seasonal scales, wind speed and net radiation predominantly influenced PET in 1970–1996 in general. However, from 1997 to 2020, the factors controlling PET fluctuations displayed considerable seasonal variation. Sensitivity analysis showed that Ws and Tmin were the second-most sensitive factors. By exploring the impacts of PET changes and shifts, attention must be paid when allocating water resources reasonably under the background of ongoing climate change and likelihood of future drought.",
+          "subjects": []
+        },
+        {
+          "title": "Phosphorus-induced improvement of photosynthate synthesis and transport in the leaf subtending to cotton boll provided sufficient sucrose for fiber thickening during the crucial period and improved fiber bundle strength",
+          "authors": [
+            "Xiaolin Huang",
+            "Jia-Wei Wang",
+            "Qin Wang",
+            "Huijie Li",
+            "Wei Hu",
+            "Shanshan Wang",
+            "Zhi-Guo Zhou"
+          ],
+          "year": 2024,
+          "date": "2024-02-01",
+          "citations": 16,
+          "arxiv_id": null,
+          "paper_id": "e82f99aebb3c3696d819abd98083338619579873",
+          "url": "https://www.semanticscholar.org/paper/e82f99aebb3c3696d819abd98083338619579873",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Structural, functional properties, and in vitro digestibility of sunflower protein concentrate as affected by extraction method: Isoelectric precipitation vs ultrafiltration.",
+          "authors": [
+            "Xiaolin Huang",
+            "Yi Li",
+            "Chun Cui",
+            "D. Sun-waterhouse"
+          ],
+          "year": 2023,
+          "date": "2023-11-30",
+          "citations": 45,
+          "arxiv_id": null,
+          "paper_id": "70164a5c24d0723a9c242968687a512681d46bee",
+          "url": "https://www.semanticscholar.org/paper/70164a5c24d0723a9c242968687a512681d46bee",
+          "abstract": "This study was the first to compare the structural features, functional properties and in vitro digestibility of two protein concentrates produced from defatted sunflower meal via two different three-stage processes (chlorogenic acid removal-alkaline extraction-isoelectric precipitation versus chlorogenic acid removal-alkaline extraction-ultrafiltration; concentrates termed AI-SPC and AU-SPC, respectively). Compared with AI-SPC, AU-SPC with a darker brown color had much higher protein recovery yield and purity, much higher solubility at pH 4-7, higher oil-holding capacity, greater emulsifying and foaming capacities at pH 7 and 9, and slightly lower foaming capacity at pH 3. The bioavailability was higher for AU-SPC after oral-gastric-intestinal digestion. Moreover, AI-SPC occurred as clumps/lumps of particles, whilst AU-SPC appeared as flat blocks with continuous surfaces. AU-SPC was more negatively charged, and had a smaller particle size, less β-sheet, more β-turn, slightly more α-helix structure. These results confirmed the close relationship between protein production methods and its functional properties and digestibility.",
+          "subjects": []
+        },
+        {
+          "title": "Phosphate fertilization promotes fiber elongation by affecting sucrose inversion, K+ accumulation, and malate synthesis in cotton fiber",
+          "authors": [
+            "Huijie Li",
+            "Jia-Wei Wang",
+            "Xiaolin Huang",
+            "Zhi-Guo Zhou",
+            "Shanshan Wang",
+            "Wei Hu"
+          ],
+          "year": 2023,
+          "date": "2023-11-01",
+          "citations": 7,
+          "arxiv_id": null,
+          "paper_id": "de7cd3f378259d5e7de6e561c067dbdb9cf18e0e",
+          "url": "https://www.semanticscholar.org/paper/de7cd3f378259d5e7de6e561c067dbdb9cf18e0e",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Environmental Factors Affecting the Diversity and Composition of Environmental Microorganisms in the Shaoxing Rice Wine Producing Area",
+          "authors": [
+            "Qi Peng",
+            "Lili Zhang",
+            "Xiaolin Huang",
+            "Jianjiang Wu",
+            "Yu-Jun Cheng",
+            "Guang-Fa Xie",
+            "Xinxin Feng",
+            "Xue-Ping Chen"
+          ],
+          "year": 2023,
+          "date": "2023-09-26",
+          "citations": 14,
+          "arxiv_id": null,
+          "paper_id": "a09f6ce76ad189329038d1dff1d113f519239838",
+          "url": "https://www.semanticscholar.org/paper/a09f6ce76ad189329038d1dff1d113f519239838",
+          "abstract": "Shaoxing rice wine is a notable exemplar of Chinese rice wine. Its superior quality is strongly correlated with the indigenous natural environment. The results indicated that Firmicutes (75%), Actinobacteria (15%), Proteobacteria (5%), and Bacteroidetes (3%) comprised the prevailing bacterial groups. Among the main bacterial genera, Lactobacillus was the most abundant, accounting for 49.4%, followed by Lactococcus (11.9%), Saccharopolyspora (13.1%), Leuconostoc (4.1%), and Thermoactinomyces (1.1%). The dominant fungal phyla were Ascomycota and Zygomycota. Among the dominant genera, Saccharomyces (59.3%) prevailed as the most abundant, followed by Saccharomycopsis (10.7%), Aspergillus (7.1%), Thermomyces (6.2%), Rhizopus (4.9%), Rhizomucor (2.2%), and Mucor (1.3%). The findings demonstrate that the structure of the bacterial and fungal communities remains stable in the environment, with their diversity strongly influenced by climatic conditions. The continuous fluctuations in environmental factors, such as temperature, air pressure, humidity, rainfall, and light, significantly impact the composition and diversity of microbial populations, particularly the dominant bacterial community.",
+          "subjects": []
+        },
+        {
+          "title": "Urbanization alters atmospheric dryness through land evapotranspiration",
+          "authors": [
+            "L. Hao",
+            "Ge Sun",
+            "Xiaolin Huang",
+            "Run Tang",
+            "Kailun Jin",
+            "Yi-Han Lai",
+            "Dongxu Chen",
+            "Yao-Qi Zhang",
+            "De-Cheng Zhou",
+            "Zong-Liang Yang",
+            "Lang Wang",
+            "Gang Dong",
+            "Wenhong Li"
+          ],
+          "year": 2023,
+          "date": "2023-09-23",
+          "citations": 100,
+          "arxiv_id": null,
+          "paper_id": "be5f75de48f6c3c79bafc0e1ff9dfc9afcaed63d",
+          "url": "https://www.semanticscholar.org/paper/be5f75de48f6c3c79bafc0e1ff9dfc9afcaed63d",
+          "abstract": "‘Urban Dry (Wet) Islands’ (UDI/UWI) represents microclimate change that impacts ecosystems and human well-being. However, causes of the UDI (UWI) phenomena are not fully understood due to the lack of empirical data. Here, we quantify UDI (UWI) using global observations of atmospheric humidity, evapotranspiration (ET), and land surface characteristics across 25 large urban agglomerations. We show that UDI (17) and UWI (8) are closely tied to local ET, global warming, and ‘Urban Heat Islands’ through intertwined linkages with water and energy balances. UDI is most pronounced in humid vegetated regions where mean urban-rural annual ET differences are as high as 215 mm, whereas UWI is found in arid regions or in climates with dry summers. We conclude that ET can be used as a single variable to explain emerging urban environmental changes. Our study supports a concerted strategy of restoring nature’s ET power as effective ‘Nature-based Solutions’ to mitigate the negative environmental effects of urbanization.",
+          "subjects": []
+        }
+      ]
     ]
   ],
   "conferences": [
