@@ -109,7 +109,7 @@
       ],
       "year": 2022,
       "date": "2022-06-07",
-      "citations": 0,
+      "citations": 195,
       "arxiv_id": "2206.03568",
       "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
       "url": "https://arxiv.org/abs/2206.03568",
@@ -151,7 +151,7 @@
       ],
       "year": 2021,
       "date": "2021-09-25",
-      "citations": 130,
+      "citations": 0,
       "arxiv_id": "2109.12313",
       "paper_id": "d9a7ef6bb3c2a4bd8f7bb6b832a55c6bbf0039fc",
       "url": "https://arxiv.org/abs/2109.12313",
@@ -256,7 +256,7 @@
       ],
       "year": 2021,
       "date": "2021-05-21",
-      "citations": 0,
+      "citations": 122,
       "arxiv_id": "2105.10241",
       "paper_id": "d1f651bafb24c630533acb198b2b4c14c75f1c18",
       "url": "https://arxiv.org/abs/2105.10241",
@@ -366,7 +366,7 @@
       ],
       "year": 2019,
       "date": "2019-10-01",
-      "citations": 276,
+      "citations": 0,
       "arxiv_id": "1910.00555",
       "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
       "url": "https://arxiv.org/abs/1910.00555",
@@ -1485,7 +1485,7 @@
           ],
           "year": 2022,
           "date": "2022-06-07",
-          "citations": 0,
+          "citations": 195,
           "arxiv_id": "2206.03568",
           "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
           "url": "https://arxiv.org/abs/2206.03568",
@@ -1543,7 +1543,7 @@
           ],
           "year": 2019,
           "date": "2019-10-01",
-          "citations": 276,
+          "citations": 0,
           "arxiv_id": "1910.00555",
           "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
           "url": "https://arxiv.org/abs/1910.00555",
@@ -1645,7 +1645,7 @@
           ],
           "year": 2021,
           "date": "2021-09-25",
-          "citations": 130,
+          "citations": 0,
           "arxiv_id": "2109.12313",
           "paper_id": "d9a7ef6bb3c2a4bd8f7bb6b832a55c6bbf0039fc",
           "url": "https://arxiv.org/abs/2109.12313",
@@ -1845,23 +1845,6 @@
           "subjects": []
         },
         {
-          "title": "Robust Safety under Stochastic Uncertainty with Discrete-Time Control Barrier Functions",
-          "authors": [
-            "Ryan K. Cosner",
-            "Preston Culbertson",
-            "Andrew J. Taylor",
-            "A. Ames"
-          ],
-          "year": 2023,
-          "date": "2023-02-15",
-          "citations": 0,
-          "arxiv_id": "2302.07469",
-          "paper_id": "122e25396d02985614684e7a72a4776cb979d919",
-          "url": "https://arxiv.org/abs/2302.07469",
-          "abstract": "Robots deployed in unstructured, real-world environments operate under considerable uncertainty due to imperfect state estimates, model error, and disturbances. Given this real-world context, the goal of this paper is to develop controllers that are provably safe under uncertainties. To this end, we leverage Control Barrier Functions (CBFs) which guarantee that a robot remains in a ``safe set'' during its operation -- yet CBFs (and their associated guarantees) are traditionally studied in the context of continuous-time, deterministic systems with bounded uncertainties. In this work, we study the safety properties of discrete-time CBFs (DTCBFs) for systems with discrete-time dynamics and unbounded stochastic disturbances. Using tools from martingale theory, we develop probabilistic bounds for the safety (over a finite time horizon) of systems whose dynamics satisfy the discrete-time barrier function condition in expectation, and analyze the effect of Jensen's inequality on DTCBF-based controllers. Finally, we present several examples of our method synthesizing safe control inputs for systems subject to significant process noise, including an inverted pendulum, a double integrator, and a quadruped locomoting on a narrow path.",
-          "subjects": []
-        },
-        {
           "title": "Control Barrier Functions and Input-to-State Safety With Application to Automated Vehicles",
           "authors": [
             "Anil Alan",
@@ -1872,7 +1855,7 @@
           ],
           "year": 2022,
           "date": "2022-06-07",
-          "citations": 0,
+          "citations": 195,
           "arxiv_id": "2206.03568",
           "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
           "url": "https://arxiv.org/abs/2206.03568",
@@ -1881,101 +1864,6 @@
             "eess.SY",
             "cs.RO"
           ]
-        },
-        {
-          "title": "Safe Backstepping with Control Barrier Functions",
-          "authors": [
-            "Andrew J. Taylor",
-            "Pio Ong",
-            "T. Molnár",
-            "A. Ames"
-          ],
-          "year": 2022,
-          "date": "2022-04-01",
-          "citations": 87,
-          "arxiv_id": "2204.00653",
-          "paper_id": "a1fd6719b73581d3ed51d4c8ecf24705655dad34",
-          "url": "https://arxiv.org/abs/2204.00653",
-          "abstract": "Complex control systems are often described in a layered fashion, represented as higher-order systems where the inputs appear after a chain of integrators. While Control Barrier Functions (CBFs) have proven to be powerful tools for safety-critical controller design of nonlinear systems, their application to higher-order systems adds complexity to the controller synthesis process—it necessitates dynamically extending the CBF to include higher order terms, which consequently modifies the safe set in complex ways. We propose an alternative approach for addressing safety of higher-order systems through Control Barrier Function Backstepping. Drawing inspiration from the method of Lyapunov backstep-ping, we provide a constructive framework for synthesizing safety-critical controllers and CBFs for higher-order systems from a top-level dynamics safety specification and controller design. Furthermore, we integrate the proposed method with Lyapunov backstepping, allowing the tasks of stability and safety to be expressed individually but achieved jointly. We demonstrate the efficacy of this approach in simulation.",
-          "subjects": []
-        },
-        {
-          "title": "Safety of Sampled-Data Systems with Control Barrier Functions via Approximate Discrete Time Models",
-          "authors": [
-            "Andrew J. Taylor",
-            "Victor D. Dorobantu",
-            "Ryan K. Cosner",
-            "Yisong Yue",
-            "A. Ames"
-          ],
-          "year": 2022,
-          "date": "2022-03-22",
-          "citations": 0,
-          "arxiv_id": "2203.11470",
-          "paper_id": "2bc5c57c3298204587b7d7a7314c0823f9d4541b",
-          "url": "https://arxiv.org/abs/2203.11470",
-          "abstract": "Control Barrier Functions (CBFs) have been demonstrated to be powerful tools for safety-critical controller design for nonlinear systems. Existing CBF-based design paradigms do not address the gap between theory (controller design with continuous time models) and practice (the discrete time sampled implementation of the resulting controllers); this can lead to poor closed-loop behavior and violations of safety for hardware instantiations. We propose an approach to close this gap by synthesizing sampled-data counterparts to these CBF-based controllers using approximate discrete time models and Sampled-Data Control Barrier Functions (SD-CBFs). Using properties of a system’s continuous time model, we establish a relationship between SD-CBFs and a notion of practical safety for sampled-data systems. Furthermore, we construct convex optimization-based controllers that formally endow nonlinear systems with safety guarantees in practice. We demonstrate the efficacy of these controllers in simulation.",
-          "subjects": []
-        },
-        {
-          "title": "Safety-Aware Preference-Based Learning for Safety-Critical Control",
-          "authors": [
-            "Ryan K. Cosner",
-            "Maegan Tucker",
-            "Andrew J. Taylor",
-            "Kejun Li",
-            "T. Molnár",
-            "Wyatt Ubellacker",
-            "Anil Alan",
-            "G. Orosz",
-            "Yisong Yue",
-            "A. Ames"
-          ],
-          "year": 2021,
-          "date": "2021-12-15",
-          "citations": 0,
-          "arxiv_id": "2112.08516",
-          "paper_id": "e35eb765ea76c3a2b3d362edd42d9286acee1972",
-          "url": "https://arxiv.org/abs/2112.08516",
-          "abstract": "Bringing dynamic robots into the wild requires a tenuous balance between performance and safety. Yet controllers designed to provide robust safety guarantees often result in conservative behavior, and tuning these controllers to find the ideal trade-off between performance and safety typically requires domain expertise or a carefully constructed reward function. This work presents a design paradigm for systematically achieving behaviors that balance performance and robust safety by integrating safety-aware Preference-Based Learning (PBL) with Control Barrier Functions (CBFs). Fusing these concepts -- safety-aware learning and safety-critical control -- gives a robust means to achieve safe behaviors on complex robotic systems in practice. We demonstrate the capability of this design paradigm to achieve safe and performant perception-based autonomous operation of a quadrupedal robot both in simulation and experimentally on hardware.",
-          "subjects": []
-        },
-        {
-          "title": "Episodic Learning for Safe Bipedal Locomotion with Control Barrier Functions and Projection-to-State Safety",
-          "authors": [
-            "Noel Csomay-Shanklin",
-            "Ryan K. Cosner",
-            "Min Dai",
-            "Andrew J. Taylor",
-            "A. Ames"
-          ],
-          "year": 2021,
-          "date": "2021-05-04",
-          "citations": 0,
-          "arxiv_id": "2105.01697",
-          "paper_id": "2d02d63321c66a4de3078321c69c3f01e45768f8",
-          "url": "https://arxiv.org/abs/2105.01697",
-          "abstract": "This paper combines episodic learning and control barrier functions in the setting of bipedal locomotion. The safety guarantees that control barrier functions provide are only valid with perfect model knowledge; however, this assumption cannot be met on hardware platforms. To address this, we utilize the notion of projection-to-state safety paired with a machine learning framework in an attempt to learn the model uncertainty as it affects the barrier functions. The proposed approach is demonstrated both in simulation and on hardware for the AMBER-3M bipedal robot in the context of the stepping-stone problem, which requires precise foot placement while walking dynamically.",
-          "subjects": []
-        },
-        {
-          "title": "Measurement-Robust Control Barrier Functions: Certainty in Safety with Uncertainty in State",
-          "authors": [
-            "Ryan K. Cosner",
-            "Andrew W. Singletary",
-            "Andrew J. Taylor",
-            "T. Molnár",
-            "K. Bouman",
-            "A. Ames"
-          ],
-          "year": 2021,
-          "date": "2021-04-28",
-          "citations": 0,
-          "arxiv_id": "2104.14030",
-          "paper_id": "2c4fa6bd76d401e540d872d08c931b6ce188856a",
-          "url": "https://arxiv.org/abs/2104.14030",
-          "abstract": "The increasing complexity of modern robotic systems and the environments they operate in necessitates the formal consideration of safety in the presence of imperfect measurements. In this paper we propose a rigorous framework for safety-critical control of systems with erroneous state estimates. We develop this framework by leveraging Control Barrier Functions (CBFs) and unifying the method of Backup Sets for synthesizing control invariant sets with robustness requirements—the end result is the synthesis of Measurement-Robust Control Barrier Functions (MR-CBFs). This provides theoretical guarantees on safe behavior in the presence of imperfect measurements and improved robustness over standard CBF approaches. We demonstrate the efficacy of this framework both in simulation and experimentally on a Segway platform using an onboard stereo-vision camera for state estimation.",
-          "subjects": []
         },
         {
           "title": "Safe Controller Synthesis With Tunable Input-to-State Safe Control Barrier Functions",
@@ -1998,75 +1886,6 @@
           ]
         },
         {
-          "title": "Multi-Layered Safety for Legged Robots via Control Barrier Functions and Model Predictive Control",
-          "authors": [
-            "Ruben Grandia",
-            "Andrew J. Taylor",
-            "A. Ames",
-            "Marco Hutter"
-          ],
-          "year": 2020,
-          "date": "2020-10-30",
-          "citations": 0,
-          "arxiv_id": "2011.00032",
-          "paper_id": "710531789f6b5f2184f048ccaef439a1c4d08894",
-          "url": "https://arxiv.org/abs/2011.00032",
-          "abstract": "The problem of dynamic locomotion over rough terrain requires both accurate foot placement together with an emphasis on dynamic stability. Existing approaches to this problem prioritize immediate safe foot placement over longer term dynamic stability considerations, or relegate the coordination of foot placement and dynamic stability to heuristic methods. We propose a multi-layered locomotion framework that unifies Control Barrier Functions (CBFs) with Model Predictive Control (MPC) to simultaneously achieve safe foot placement and dynamic stability. Our approach incorporates CBF based safety constraints both in a low frequency kinodynamic MPC formulation and a high frequency inverse dynamics tracking controller. This ensures that safety-critical execution is considered when optimizing locomotion over a longer horizon. We validate the proposed method in a 3D stepping-stone scenario in simulation and experimentally on the ANYmal quadruped platform.",
-          "subjects": []
-        },
-        {
-          "title": "Guaranteeing Safety of Learned Perception Modules via Measurement-Robust Control Barrier Functions",
-          "authors": [
-            "Sarah Dean",
-            "Andrew J. Taylor",
-            "Ryan K. Cosner",
-            "B. Recht",
-            "A. Ames"
-          ],
-          "year": 2020,
-          "date": "2020-10-30",
-          "citations": 0,
-          "arxiv_id": "2010.16001",
-          "paper_id": "1c789f1082a8c52fef52575c3057bd8ea0663e30",
-          "url": "https://arxiv.org/abs/2010.16001",
-          "abstract": "Modern nonlinear control theory seeks to develop feedback controllers that endow systems with properties such as safety and stability. The guarantees ensured by these controllers often rely on accurate estimates of the system state for determining control actions. In practice, measurement model uncertainty can lead to error in state estimates that degrades these guarantees. In this paper, we seek to unify techniques from control theory and machine learning to synthesize controllers that achieve safety in the presence of measurement model uncertainty. We define the notion of a Measurement-Robust Control Barrier Function (MR-CBF) as a tool for determining safe control inputs when facing measurement model uncertainty. Furthermore, MR-CBFs are used to inform sampling methodologies for learning-based perception systems and quantify tolerable error in the resulting learned models. We demonstrate the efficacy of MR-CBFs in achieving safety with measurement model uncertainty on a simulated Segway system.",
-          "subjects": []
-        },
-        {
-          "title": "A Control Barrier Perspective on Episodic Learning via Projection-to-State Safety",
-          "authors": [
-            "Andrew J. Taylor",
-            "Andrew W. Singletary",
-            "Yisong Yue",
-            "A. Ames"
-          ],
-          "year": 2020,
-          "date": "2020-03-18",
-          "citations": 0,
-          "arxiv_id": "2003.08028",
-          "paper_id": "53c53b54e722b96fbb28487a3588a36944844ce2",
-          "url": "https://arxiv.org/abs/2003.08028",
-          "abstract": "In this letter we seek to quantify the ability of learning to improve safety guarantees endowed by Control Barrier Functions (CBFs). In particular, we investigate how model uncertainty in the time derivative of a CBF can be reduced via learning, and how this leads to stronger statements on the safe behavior of a system. To this end, we build upon the idea of Input-to-State Safety (ISSf) to define Projection-to-State Safety (PSSf), which characterizes degradation in safety in terms of a projected disturbance. This enables the direct quantification of both how learning can improve safety guarantees, and how bounds on learning error translate to bounds on degradation in safety. We demonstrate that a practical episodic learning approach can use PSSf to reduce uncertainty and improve safety guarantees in simulation and experimentally.",
-          "subjects": []
-        },
-        {
-          "title": "Learning for Safety-Critical Control with Control Barrier Functions",
-          "authors": [
-            "Andrew J. Taylor",
-            "Andrew W. Singletary",
-            "Yisong Yue",
-            "A. Ames"
-          ],
-          "year": 2019,
-          "date": "2019-12-20",
-          "citations": 0,
-          "arxiv_id": "1912.10099",
-          "paper_id": "13ba3b487ed129afe749cf5a12bb7759341ca776",
-          "url": "https://arxiv.org/abs/1912.10099",
-          "abstract": "Modern nonlinear control theory seeks to endow systems with properties of stability and safety, and have been deployed successfully in multiple domains. Despite this success, model uncertainty remains a significant challenge in synthesizing safe controllers, leading to degradation in the properties provided by the controllers. This paper develops a machine learning framework utilizing Control Barrier Functions (CBFs) to reduce model uncertainty as it impact the safe behavior of a system. This approach iteratively collects data and updates a controller, ultimately achieving safe behavior. We validate this method in simulation and experimentally on a Segway platform.",
-          "subjects": []
-        },
-        {
           "title": "Adaptive Safety with Control Barrier Functions",
           "authors": [
             "Andrew J. Taylor",
@@ -2074,7 +1893,7 @@
           ],
           "year": 2019,
           "date": "2019-10-01",
-          "citations": 276,
+          "citations": 0,
           "arxiv_id": "1910.00555",
           "paper_id": "d3314ec97502b5bc8e5565b92cc8d83e88ed2949",
           "url": "https://arxiv.org/abs/1910.00555",
@@ -2084,462 +1903,7 @@
           ]
         }
       ],
-      [
-        {
-          "title": "A halogen bonding BODIPY-appended aza-crown ether for selective optical sensing of inorganic and organic ion-pair species",
-          "authors": [
-            "Jamie T. Wilmore",
-            "Andrew J. Taylor",
-            "Igor Marques",
-            "V. Félix",
-            "P. Beer"
-          ],
-          "year": 2025,
-          "date": "2025-09-08",
-          "citations": 4,
-          "arxiv_id": null,
-          "paper_id": "f84d14b4f3565ad456812112b06865d7ad6db208",
-          "url": "https://www.semanticscholar.org/paper/f84d14b4f3565ad456812112b06865d7ad6db208",
-          "abstract": "A novel ion-pair receptor, consisting of a diaza-18-crown-6 cation binding motif and a BODIPY-appended halogen bonding optical anion-sensing motif, is prepared and shown to be a potent receptor for inorganic and organic ion-pairs. Comprehensive optical emission and 1H NMR spectroscopic titration studies, in combination with computational investigations, demonstrate that the receptor exhibits significant selectivity for the ion-pair guest species K+/Cl− over other alkali metal halide ion-pairs, and the neurotransmitter salt dopamine hydrochloride over other phenethylamine hydrochloride derivatives. Notably, the specific host–guest three-dimensional binding mode, resulting from the simultaneous participation of the heteroditopic receptor's multiple proximal convergent binding motifs, dictates the observed inorganic and organic ion-pair selectivity trends, representing a potent biomimetic strategy for the design of optical sensors for a range of biologically-relevant ion-pair analytes.",
-          "subjects": []
-        },
-        {
-          "title": "Including Indigenous knowledge in biomedical research: a co-autoethnography.",
-          "authors": [
-            "J. O'Brien",
-            "Toni Walker",
-            "S. Gutman",
-            "V. Wade",
-            "Andrew J. Taylor",
-            "Karen Adams"
-          ],
-          "year": 2025,
-          "date": "2025-07-01",
-          "citations": 2,
-          "arxiv_id": null,
-          "paper_id": "b6a25a28440bd1c4ca31ed6d70128b2b2cac5213",
-          "url": "https://www.semanticscholar.org/paper/b6a25a28440bd1c4ca31ed6d70128b2b2cac5213",
-          "abstract": "BACKGROUND\nThe need to improve biomedical research for the safe inclusion of Indigenous peoples is well documented. However, how one achieves this improvement, particularly in multisite, hospital-based research, is largely absent from the published literature. We aimed to conduct a reflexive dialogue to examine the challenges faced when adapting a hospital-based, biomedical acute rheumatic fever project in response to First Nations community feedback, thereby identifying possible areas for advancement in this type of research.\n\n\nMETHODS\nThis study used co-autoethnography, a qualitative methodology in which multiple researchers collaboratively reflect on and analyse their personal experiences related to a shared topic. We used this approach to reflect on the challenges of incorporating Indigenous knowledges into a biomedical acute rheumatic fever project, and to explore how the project itself evolved in response to feedback from First Nations stakeholders. Aboriginal coauthors used the First Nations' Yarning method to generate data for co-autoethnography until data saturation was reached (ie, once no new challenges were identified), at which point an all-author meeting led by an Aboriginal coauthor was held to present and further reflect on the tensions that had been encountered. Briefing and debriefing sessions between Aboriginal coauthors were held before and after the all-author meeting. The resulting data were additionally analysed through a collective writing process involving multiple revision cycles and further Yarning and discussions until every coauthor was satisfied that the findings were consistent with their ideas and experiences.\n\n\nFINDINGS\n18 Yarns and meetings involving six researchers as participants were held between March, 2023, and November, 2024. Seven key challenges were encountered in honouring First Nations knowledge: barriers to community engagement; poorly suited project design; complications with biomedical funding structures; inappropriate research ethics documents; poor engagement with other biomedical research groups; the impact of the hospital setting on cultural safety; and anticipated disagreements and top-down team dynamics within the biomedical research team. We identified four major aspects of the acute rheumatic fever project that underwent adaptation in response to local First Nations stakeholder feedback: community consultation, project design, consent processes, and research team structure.\n\n\nINTERPRETATION\nIn responding to First Nations knowledge and wisdoms, we were able to incorporate Indigenous ways of knowing, being, and doing into an acute rheumatic fever project while simultaneously retaining the biomedical conventions necessary for a robust scientific design. However, although we adapted the project (with difficulty), we do not recommend that researchers use the same process. Our adaptations to the ill-fitting biomedical research model placed unnecessary burden on First Nations stakeholders and created lengthy delays. Instead, we propose that biomedical research systems require remodelling and innovation to ensure fitness-for-purpose and safe expansion with First Nations peoples.\n\n\nFUNDING\nNational Health and Medical Research Council of Australia and National Heart Foundation of Australia.",
-          "subjects": []
-        },
-        {
-          "title": "Survival Outcomes After Multiple vs Single Arterial Grafting Among Patients With Reduced Ejection Fraction",
-          "authors": [
-            "Justin Ren",
-            "Jason E. Bloom",
-            "William Chan",
-            "Christopher M. Reid",
-            "J. Smith",
-            "Andrew J. Taylor",
-            "D. Kaye",
-            "C. Royse",
-            "David H. Tian",
-            "A. Bowyer",
-            "D. El-ansary",
-            "A. Royse"
-          ],
-          "year": 2025,
-          "date": "2025-04-01",
-          "citations": 8,
-          "arxiv_id": null,
-          "paper_id": "60fc55a747c375271365de7dd2b022bb7711c3fe",
-          "url": "https://www.semanticscholar.org/paper/60fc55a747c375271365de7dd2b022bb7711c3fe",
-          "abstract": "Key Points Question What is the association of left ventricular impairment with survival outcomes of multiple arterial grafting with or without vein vs single arterial grafting? Findings In this nationwide cohort study of 59 641 patients with a 5-year median follow-up, multiarterial grafting was significantly associated with improved long-term survival irrespective of preoperative left ventricular ejection fraction. Total arterial revascularization was associated with additional survival benefits compared with other multiarterial procedures. Meaning This study suggests that surgeons should prioritize multiple over single arterial grafting, regardless of left ventricular dysfunction, to improve long-term survival, with total arterial revascularization associated with the greatest benefit by eliminating saphenous vein grafts.",
-          "subjects": []
-        },
-        {
-          "title": "MANAGEMENT OF ASYMPTOMATIC SEVERE AORTIC STENOSIS: A CRITICAL REVIEW OF GUIDELINES AND CLINICAL OUTCOMES.",
-          "authors": [
-            "A. Grbac",
-            "M. G. Lee",
-            "D. Chye",
-            "Jennifer Y. Zhou",
-            "R. J",
-            "Maximilian L E Steinfort",
-            "Sinjini Biswas",
-            "R. Gurvitch",
-            "William Wilson",
-            "Andrew J. Taylor",
-            "J. Lefkovits",
-            "P. O'Gara",
-            "M. Borger",
-            "F. Praz",
-            "Gilbert H L Tang",
-            "A. Koshy"
-          ],
-          "year": 2025,
-          "date": "2025-04-01",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "c14c280427d48256ca2d1b1a0a943c2363b7ab21",
-          "url": "https://www.semanticscholar.org/paper/c14c280427d48256ca2d1b1a0a943c2363b7ab21",
-          "abstract": "BACKGROUND\nAsymptomatic severe aortic stenosis (AS) poses a clinical challenge with variations in recommendations for management.\n\n\nOBJECTIVES\nWe sought to compare contemporary guidelines focusing on asymptomatic AS management and present a summary of contemporary studies on early intervention in these patients.\n\n\nMETHODS\nSystematic search of electronic databases was conducted with guidelines analyzed using a comparative matrix. A pooled random-effects meta-analysis of randomized controlled trial (RCT) data comparing intervention versus clinical surveillance in asymptomatic severe AS was also performed.\n\n\nRESULTS\nFour guidelines from ACC/AHA, ESC/EACTS, JCS/JSCS/JATS/JSVS, and NICE were included encompassing 108 recommendations. Consensus was found for intervention thresholds including left ventricular dysfunction and very severe AS while discrepancies existed in the utility of biomarkers, myocardial fibrosis, exercise stress testing and choice of intervention. Despite variation in study inclusion criteria, current RCTs on the management of asymptomatic AS indicated a significant reduction in rates of major adverse cardiovascular events when comparing early intervention to clinical surveillance (hazard ratio [HR] 0.52 [0.42, 0.63]), driven primarily by reductions in unplanned hospitalizations (HR 0.41 [0.32, 0.52]).\n\n\nCONCLUSION\nWhile there is broad consensus on classic indicators of severity such as left ventricular dysfunction as indication for intervention, guidelines diverge on other high-risk features warranting intervention. Early studies indicate the overall safety of early intervention, although further work is needed to identify whether it can reduce the risk of hard clinical endpoints. This underscores the need for further research and updated guidelines to clarify the optimal thresholds for intervention and harmonize treatment pathways for the growing number of patients with asymptomatic AS.",
-          "subjects": []
-        },
-        {
-          "title": "Statistical shape modelling of the left ventricle for patients with HeartMate2 and HeartMate3 ventricular assist devices",
-          "authors": [
-            "M. Azimi",
-            "D. F. de Almeida",
-            "M. Khamooshi",
-            "Sam Liao",
-            "M. Šeman",
-            "Andrew J. Taylor",
-            "D. McGiffin",
-            "Shaun D. Gregory"
-          ],
-          "year": 2025,
-          "date": "2025-03-02",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "da20db4b5154e62ba37a8c79734dcd9902712213",
-          "url": "https://www.semanticscholar.org/paper/da20db4b5154e62ba37a8c79734dcd9902712213",
-          "abstract": "Left ventricular assist devices (LVADs) have demonstrated promising outcomes in the management of end-stage heart failure. However, the altered intraventricular flow dynamics following LVAD implantation can lead to non-physiological shear rates and stagnant or recirculating zones, which increase the risk of thrombosis around the inflow cannula. There are conflicting recommendations regarding the optimal inflow cannula design and its association with thrombosis risk, possibly due to anatomical variations among patients. To explore the sources of these discrepancies, statistical shape models (SSMs) of the left ventricle (LV) were utilized to numerically evaluate the impact of anatomical variations on thrombosis risk. Nineteen CT scans of LVAD patients, consisting of 5 HeartMate2 (HM2) and 14 HeartMate3 (HM3) devices, were manually segmented. The coherent point drift (CPD) algorithm was implemented to register the segmented LVs. Separate SSMs were developed for HM2 and HM3 cohorts using a principal component analysis (PCA). Multiple anatomical metrics such as LV volume, sphericity, and cross-sectional circularity were compared. A computational fluid dynamics (CFD) analysis was performed for an end-stage heart failure condition characterised by rigid LV walls, closed aortic valve and LVAD flow rate of 5 L/min. Thrombosis risk was assessed by wall shear stress (WSS), stasis volume, turbulent kinetic energy (TKE) and washout. The HM2 and HM3 cohorts exhibited differences in sphericity, apical circularity, and conicity, which may be attributed to device shape and implantation technique. For both SSMs, larger LV volume was the main anatomical feature contributing to increased stasis volume and slower blood clearance, leading to higher thrombosis risk. The second anatomical metric contributing to increased thrombosis risk was reduced LV sphericity (HM2 patients) and formation of an apical bulge (HM3 patients). This study highlighted the statistical differences in LV shape between HM2 and HM3 patients, demonstrating how specific geometrical features of the LV may predispose patients to thrombus formation after LVAD implantation.",
-          "subjects": []
-        },
-        {
-          "title": "Application and Performance of CT-Fractional Flow Reserve in Non-ST-Segment Elevation Myocardial Infarction.",
-          "authors": [
-            "Josephine Warren",
-            "L. Dawson",
-            "Tori McCollom",
-            "Lauren Hudson",
-            "M. Dagan",
-            "A. Zia",
-            "H. Kavnoudias",
-            "P. Lew",
-            "J. Shaw",
-            "D. Stub",
-            "Andrew J. Taylor"
-          ],
-          "year": 2025,
-          "date": "2025-03-01",
-          "citations": 2,
-          "arxiv_id": null,
-          "paper_id": "81ef2c82070c4675e26ad88e55927db53acfb778",
-          "url": "https://www.semanticscholar.org/paper/81ef2c82070c4675e26ad88e55927db53acfb778",
-          "abstract": "Only half of patients with non-ST-segment elevation myocardial infarction (NSTEMI) have obstructive coronary artery disease (CAD) on invasive coronary angiography (ICA). A non-invasive test that can safely rule out obstructive CAD therefore warrants investigation. Computed tomography fractional flow reserve (CT-FFR) enables hemodynamic interrogation of lesions identified on coronary computed tomography angiography (CCTA) but it has not been evaluated in NSTEMI. Inpatients with NSTEMI were recruited to undergo CCTA with CT-FFR prior to ICA. Blinded CT-FFR was performed using Siemens Frontiers cFFR, version 1.4. Invasive FFR was performed on all intermediate lesions with stenoses measuring >30% to <90%. The performance of CT-FFR and CTCA was compared to the gold-standard of ICA plus FFR. Forty patients (131 vessels) were included. The mean age was 61 ± 11 years and 75% were male. CT-FFR showed good correlation with invasive FFR (r = 0.78) and exhibited excellent diagnostic accuracy for obstructive CAD (defined as FFR<0.80 or angiographic stenosis >90%) on a per-vessel analysis, with a sensitivity of 87%, specificity 99%, positive predictive value (PPV) 97%, negative predictive value (NPV) 95% and area under the receiver operating curve (AUC) 0.93, which was superior to CCTA alone (sensitivity 82%, specificity 92%, PPV 82%, NPV 92%, AUC 0.87, p-value for AUC comparison = 0.04). On a per-patient analysis, CT-FFR had a diagnostic accuracy of 100%. In conclusion, CT-FFR provides additive diagnostic accuracy to CCTA in evaluating patients with NSTEMI and exhibits good correlation with invasive FFR.",
-          "subjects": []
-        },
-        {
-          "title": "Halogen bonding BODIPY-appended pillar[5]arene for the optical sensing of dicarboxylates and a chemical warfare agent simulant.",
-          "authors": [
-            "Andrew J. Taylor",
-            "Jamie T. Wilmore",
-            "P. Beer"
-          ],
-          "year": 2024,
-          "date": "2024-09-02",
-          "citations": 7,
-          "arxiv_id": null,
-          "paper_id": "37ff67b84dcbe5558d1a47d0b4bdfb7faecc3d3b",
-          "url": "https://www.semanticscholar.org/paper/37ff67b84dcbe5558d1a47d0b4bdfb7faecc3d3b",
-          "abstract": "A pillar[5]arene host, functionalised with halogen bonding (XB) recognition sites and BODIPY fluorophores, demonstrates strong binding and optical sensing of environmentally relevant dicarboxylates and a chemical warfare agent simulant, in organic and competitive aqueous-organic media - enabled by the unprecedented combination of fluorophore-conjugated XB interactions with the hydrophobic pillar[5]arene host cavity.",
-          "subjects": []
-        },
-        {
-          "title": "Comparison of Pressure vs Volume Overload Ventricular Wall Stress in Patients With Valvular Heart Disease.",
-          "authors": [
-            "S. Papapostolou",
-            "J. Kearns",
-            "B. Costello",
-            "J. O'brien",
-            "S. Gutman",
-            "Shane Nanayakarra",
-            "D. Kaye",
-            "A. Walton",
-            "James L. Hare",
-            "D. Stub",
-            "Andrew J. Taylor"
-          ],
-          "year": 2024,
-          "date": "2024-08-01",
-          "citations": 10,
-          "arxiv_id": null,
-          "paper_id": "8ab4df81b409ed6fa6ffc7f8465b7c818ce2d990",
-          "url": "https://www.semanticscholar.org/paper/8ab4df81b409ed6fa6ffc7f8465b7c818ce2d990",
-          "abstract": "BACKGROUND\nAortic stenosis (AS) and mitral regurgitation (MR) result in different patterns of left ventricular remodeling and hypertrophy.\n\n\nOBJECTIVES\nWe characterized left ventricular wall stress (LVWS) profiles in pressure and volume-overloaded systems, examined the relationship between baseline LVWS and cardiac remodeling, and assessed the acute effects of valve intervention on LVWS using invasive pressures combined with cardiac magnetic resonance (CMR) imaging measures of left ventricular volumes/mass.\n\n\nMETHODS\nA total of 47 patients with severe AS undergoing transcatheter aortic valve replacement (TAVR) and 15 patients with severe MR undergoing MitraClip (MC) underwent a 6-minute walk test (6MWT), transthoracic echocardiogram, and CMR before their procedures. Catheters in the left ventricle were used to record hemodynamic changes before and after valve/clip deployment. This was integrated with CMR data to calculate LVWS before and after intervention.\n\n\nRESULTS\nThe TAVR group demonstrated significant reductions in systolic LVWS post procedure (median 24.7 Pa [IQR: 14 Pa] pre vs median 17.3 Pa [IQR: 12 Pa] post; P < 0.001). The MC group demonstrated significant reductions in diastolic LVWS (median 6.4 Pa [IQR: 5 Pa] pre vs median 4.3 Pa [IQR: 4.1 Pa] post; P = 0.021) with no significant change in systolic LVWS (30.6 ±1.61 pre vs 33 ±2.47 Pa post; P = 0.16). There was an inverse correlation between baseline systolic LVWS and 6MWT in the TAVR group (r = -0.31; P = 0.04).\n\n\nCONCLUSIONS\nTAVR results in significant reductions in systolic LVWS acutely. MC results in significant reductions in diastolic LVWS. Higher baseline systolic LVWS in TAVR is associated with shorter 6MWT suggesting that in AS, LVWS may be a useful marker of early decompensation.",
-          "subjects": []
-        },
-        {
-          "title": "A Halogen-Bonding [2]Rotaxane Shuttle for Chloride-Selective Optical Sensing.",
-          "authors": [
-            "Min-Tay Hui",
-            "Andrew Docker",
-            "Andrew J. Taylor",
-            "P. Beer"
-          ],
-          "year": 2024,
-          "date": "2024-03-27",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "037f5d9468e8a867ba564a8090e00d1a114b1249",
-          "url": "https://www.semanticscholar.org/paper/037f5d9468e8a867ba564a8090e00d1a114b1249",
-          "abstract": "The first example of a [2]rotaxane shuttle capable of selective optical sensing of chloride anions over other halides is reported. The rotaxane was synthesised via a chloride ion template-directed cyclisation of an isophthalamide macrocycle around a multi-station axle containing peripheral naphthalene diimide (NDI) stations and a halogen bonding (XB) bis(iodotriazole) based station. Proton NMR studies indicate the macrocycle resides preferentially at the NDI stations in the free rotaxane, where it is stabilised by aromatic donor-acceptor charge transfer interactions between the axle NDI and macrocycle hydroquinone moieties. Addition of chloride ions in an aqueous-acetone solvent mixture induces macrocycle translocation to the XB anion binding station to facilitate the formation of convergent XB∙∙∙Cl─ and hydrogen bonding HB∙∙∙Cl─ interactions, which is accompanied by a reduction of the charge-transfer absorption band. Importantly, little to no optical response was induced by addition of bromide or iodide to the rotaxane, indicative of the size discriminative steric inaccessibility of the interlocked cavity to the larger halides, demonstrating the potential of using the mechanical bond effect as a potent strategy and tool in chloride-selective chemo-sensing applications in aqueous containing solvent environments.",
-          "subjects": []
-        },
-        {
-          "title": "No-Reflow Prediction in Acute Coronary Syndrome During Percutaneous Coronary Intervention: The NORPACS Risk Score",
-          "authors": [
-            "L. Dawson",
-            "M. Rashid",
-            "D. Dinh",
-            "A. Brennan",
-            "J. Bloom",
-            "S. Biswas",
-            "J. Lefkovits",
-            "J. Shaw",
-            "W. Chan",
-            "D. Clark",
-            "E. Oqueli",
-            "C. Hiew",
-            "M. Freeman",
-            "Andrew J. Taylor",
-            "Christopher M. Reid",
-            "A. Ajani",
-            "D. Kaye",
-            "M. Mamas",
-            "D. Stub"
-          ],
-          "year": 2024,
-          "date": "2024-03-15",
-          "citations": 26,
-          "arxiv_id": null,
-          "paper_id": "fc6b760fc3e086457898f17bc376ebbc89b25b00",
-          "url": "https://www.semanticscholar.org/paper/fc6b760fc3e086457898f17bc376ebbc89b25b00",
-          "abstract": "BACKGROUND: Suboptimal coronary reperfusion (no reflow) is common in acute coronary syndrome percutaneous coronary intervention (PCI) and is associated with poor outcomes. We aimed to develop and externally validate a clinical risk score for angiographic no reflow for use following angiography and before PCI. METHODS: We developed and externally validated a logistic regression model for prediction of no reflow among adult patients undergoing PCI for acute coronary syndrome using data from the Melbourne Interventional Group PCI registry (2005–2020; development cohort) and the British Cardiovascular Interventional Society PCI registry (2006–2020; external validation cohort). RESULTS: A total of 30 561 patients (mean age, 64.1 years; 24% women) were included in the Melbourne Interventional Group development cohort and 440 256 patients (mean age, 64.9 years; 27% women) in the British Cardiovascular Interventional Society external validation cohort. The primary outcome (no reflow) occurred in 4.1% (1249 patients) and 9.4% (41 222 patients) of the development and validation cohorts, respectively. From 33 candidate predictor variables, 6 final variables were selected by an adaptive least absolute shrinkage and selection operator regression model for inclusion (cardiogenic shock, ST-segment–elevation myocardial infarction with symptom onset >195 minutes pre-PCI, estimated stent length ≥20 mm, vessel diameter <2.5 mm, pre-PCI Thrombolysis in Myocardial Infarction flow <3, and lesion location). Model discrimination was very good (development C statistic, 0.808; validation C statistic, 0.741) with excellent calibration. Patients with a score of ≥8 points had a 22% and 27% risk of no reflow in the development and validation cohorts, respectively. CONCLUSIONS: The no-reflow prediction in acute coronary syndrome risk score is a simple count-based scoring system based on 6 parameters available before PCI to predict the risk of no reflow. This score could be useful in guiding preventative treatment and future trials.",
-          "subjects": []
-        },
-        {
-          "title": "HeartMate 3 implantation with an emphasis on the biventricular configuration.",
-          "authors": [
-            "S. Marasco",
-            "J. Mclean",
-            "C. Kure",
-            "J. Rix",
-            "T. Lake",
-            "Ashlee Linton",
-            "J. Farag",
-            "M. Z. Zhu",
-            "A. Doi",
-            "P. Bergin",
-            "A. Leet",
-            "Andrew J. Taylor",
-            "James L. Hare",
-            "Hitesh C. Patel",
-            "D. Kaye",
-            "D. McGiffin"
-          ],
-          "year": 2024,
-          "date": "2024-03-08",
-          "citations": 12,
-          "arxiv_id": null,
-          "paper_id": "96450b18ac1213ba2e2526349692d244966c126c",
-          "url": "https://www.semanticscholar.org/paper/96450b18ac1213ba2e2526349692d244966c126c",
-          "abstract": "OBJECTIVES\nRight ventricular failure following implantation of a durable left ventricular assist device (LVAD) is a major driver of mortality. Reported survival following biventricular (BiVAD) or total artificial heart (TAH) implantation remains substantially inferior to LVAD alone. We report our outcomes with LVAD and BiVAD HeartMate 3 (HM3).\n\n\nMETHODS\nConsecutive patients undergoing implantation of an HM3 LVAD between November 2014 and December 2021, at The Alfred, Australia were included in the study. Comparison was made between the BiVAD and LVAD alone groups.\n\n\nRESULTS\nA total of 86 patients, 65 patients with LVAD alone and 21 in a BiVAD configuration underwent implantation. The median age of the LVAD and BiVAD groups was 56 years (Interquartile range 46-62) and 49 years (Interquartile range 37-55), respectively. By 4 years after implantation, 54% of LVAD patients and 43% of BiVAD patients had undergone cardiac transplantation. The incidence of stroke in the entire experience was 3.5% and pump thrombosis 5% (all in the RVAD). There were 14 deaths in the LVAD group and 1 in the BiVAD group. The actuarial survival for LVAD patients at 1 year was 85% and BiVAD patients at 1 year was 95%.\n\n\nCONCLUSIONS\nThe application of HM 3 BiVAD support in selected patients appears to offer a satisfactory solution to patients requiring biventricular support.",
-          "subjects": []
-        },
-        {
-          "title": "Mixed plaque on coronary CT angiography predicts atherosclerotic events in asymptomatic intermediate-risk individuals",
-          "authors": [
-            "Josephine Warren",
-            "A. Ellims",
-            "J. Bloom",
-            "N. Sutherland",
-            "P. Lew",
-            "H. Kavnoudias",
-            "S. Paleri",
-            "D. Stub",
-            "Andrew J. Taylor"
-          ],
-          "year": 2024,
-          "date": "2024-03-01",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "b7f1ab49da89d7c76af810d34aca88af09956233",
-          "url": "https://www.semanticscholar.org/paper/b7f1ab49da89d7c76af810d34aca88af09956233",
-          "abstract": "Objective Coronary CT angiography (CCTA) permits both qualitative and quantitative analysis of atherosclerotic plaque and may be a suitable risk modifier in assessing patients at intermediate risk of atherosclerotic cardiovascular disease. We sought to determine the association of plaque components with long-term major adverse cardiovascular events (MACEs) in asymptomatic intermediate-risk patients, compared with conventional coronary artery calcium (CAC) score. Methods 100 intermediate-risk patients underwent double-blinded CCTA. Follow-up was conducted at 10 years and data were cross-referenced with the National Death Index. The primary outcome was MACE, which was a composite of death, acute coronary syndrome (ACS), revascularisation and stroke. Results The median time from CCTA to follow-up was 9.5 years. 83 patients completed follow-up interview and mortality data were available on all 100 patients. MACE occurred in 17 (20.5%) patients, which included 2 (2%) deaths, 8 (10%) ACS, 3 (4%) strokes and 5 (6%) revascularisation procedures. 47 (57%) patients had mixed plaque, which was predictive of MACE (OR 4.68 (95% CI 1.19 to 18.5) p=0.028). The burden of non-calcified and mixed plaque, defined by non-calcified plaque segment stenosis score, was also a predictor of long-term MACE (OR 1.59 (95% CI 1.18 to 2.13) p=0.002). Neither calcified plaque (OR 3.92 (95% CI 0.80 to 19.3)) nor CAC score (OR 1.01 (95% CI 0.999 to 1.02)) was associated with long-term MACE. Conclusion The presence and burden of mixed plaque on CCTA is associated with an increased risk of long-term MACE among asymptomatic intermediate-risk patients and is a superior predictor to CAC score.",
-          "subjects": []
-        },
-        {
-          "title": "Anion Sensing through Redox‐Modulated Fluorescent Halogen Bonding and Hydrogen Bonding Hosts",
-          "authors": [
-            "Andrew J. Taylor",
-            "Robert Hein",
-            "Sophie C. Patrick",
-            "Jason J. Davis",
-            "P. Beer"
-          ],
-          "year": 2023,
-          "date": "2023-12-08",
-          "citations": 20,
-          "arxiv_id": null,
-          "paper_id": "f8e42a231fa6d3473b34e8b192bcd923cc478c88",
-          "url": "https://www.semanticscholar.org/paper/f8e42a231fa6d3473b34e8b192bcd923cc478c88",
-          "abstract": "Abstract Anion sensing via either optical or electrochemical readouts has separately received enormous attention, however, a judicious combination of the advantages of both modalities remains unexplored. Toward this goal, we herein disclose a series of novel, redox‐active, fluorescent, halogen bonding (XB) and hydrogen bonding (HB) BODIPY‐based anion sensors, wherein the introduction of a ferrocene motif induces remarkable changes in the fluorescence response. Extensive fluorescence anion titration, lifetime and electrochemical studies reveal anion binding‐induced emission modulation through intramolecular photoinduced electron transfer (PET), the magnitude of which is dependent on the nature of both the XB/HB donor and anion. Impressively, the XB sensor outperformed its HB congener in terms of anion binding strength and fluorescence switching magnitude, displaying significant fluorescence turn‐OFF upon anion binding. In contrast, redox‐inactive control receptors display a turn‐ON response, highlighting the pronounced impact of the introduction of the redox‐active ferrocene on the optical sensing performance. Additionally, the redox‐active ferrocene motif also serves as an electrochemical reporter group, enabling voltammetric anion sensing in competitive solvents. The combined advantages of both sensing modalities were further exploited in a novel, proof‐of‐principle, fluorescence spectroelectrochemical anion sensing approach, enabling simultaneous and sensitive read out of optical and electrochemical responses in multiple oxidation states and at very low receptor concentration.",
-          "subjects": []
-        },
-        {
-          "title": "Estimating age-specific mortality using calibrated splines",
-          "authors": [
-            "S. Dyrting",
-            "Andrew J. Taylor"
-          ],
-          "year": 2023,
-          "date": "2023-07-26",
-          "citations": 6,
-          "arxiv_id": null,
-          "paper_id": "a8f7a70a453573b0eb7353d26f945d5f996f0187",
-          "url": "https://www.semanticscholar.org/paper/a8f7a70a453573b0eb7353d26f945d5f996f0187",
-          "abstract": "Demographers have developed a number of methods for expanding abridged mortality data into a complete schedule; however, these can be usefully applied only under certain conditions, and the presence or absence of one or more additional sources of incompleteness can degrade their relative accuracy, lead to implausible profiles, or even cause the methods to fail. We develop a new method for expanding an abridged schedule based on calibrated splines; this method is accurate and robust in the presence of errors in mortality rates, missing values, and truncation. We compare its performance with the performance of existing methods for expanding abridged data and find that it is superior to current methods at producing accurate and plausible complete schedules over a broad range of data-quality conditions. The method when applied is a valuable addition to existing tools for estimating mortality, especially for small nations, countries with incomplete vital statistics, and subnational populations.",
-          "subjects": []
-        },
-        {
-          "title": "Assessing atrial myopathy with cardiac magnetic resonance imaging in embolic stroke of undetermined source.",
-          "authors": [
-            "S. Papapostolou",
-            "J. Kearns",
-            "B. Costello",
-            "J. O'Brien",
-            "M. Rudman",
-            "M. Thompson",
-            "G. Cloud",
-            "D. Stub",
-            "Andrew J. Taylor"
-          ],
-          "year": 2023,
-          "date": "2023-07-01",
-          "citations": 7,
-          "arxiv_id": null,
-          "paper_id": "87b7fbd59f91a55193a743192c2be825978e1be2",
-          "url": "https://www.semanticscholar.org/paper/87b7fbd59f91a55193a743192c2be825978e1be2",
-          "abstract": "BACKGROUND\nLeft atrial myopathy has been implicated in atrial fibrillation (AF)-related stroke and embolic stroke of undetermined source (ESUS).\n\n\nOBJECTIVE\nTo use advanced cardiac magnetic resonance (CMR) imaging techniques, including left atrial (LA) strain and 4D flow CMR, to identify atrial myopathy in patients with ESUS.\n\n\nMETHODS\n20 patients with ESUS and no AF or other cause for stroke, and 20 age and sex-matched controls underwent CMR with 4D flow analysis. Markers of LA myopathy were assessed including LA size, volume, ejection fraction, and strain. 4D flow CMR was performed to measure novel markers of LA stasis such as LA velocities and the LA residence time distribution time constant (RTDtc). These markers of LA myopathy were compared between the two groups.\n\n\nRESULTS\nThere was no significant difference in: CMR-calculated LA velocities or LA total, passive or active ejection fractions between the groups. There was no significant difference in CMR-derived reservoir, conduit or contractile average longitudinal strain between the ESUS and control groups (22.9 vs 22.6%, p=0.379, 11.2 ± 3.5 vs 12.4 ± 2.6% p=0.224, 10.8 ± 3.2 vs 10.4 ± 2.3%, p=0.625 respectively). Similarly, RTDtc was not significantly longer in ESUS patients compared to controls (1.3 ± 0.2 vs 1.2 ± 0.2, p=0.1).\n\n\nCONCLUSIONS\nThere were no significant differences in any CMR marker of atrial myopathy in ESUS patients compared to healthy controls, likely reflecting the multiple possible aetiologies of ESUS suggesting that the role LA myopathy plays in ESUS is smaller than previously thought.",
-          "subjects": []
-        },
-        {
-          "title": "Diastolic Function and Fibrosis Burden: Improving Prognostication in Heart Failure.",
-          "authors": [
-            "Andrew J. Taylor",
-            "J. Warren"
-          ],
-          "year": 2023,
-          "date": "2023-03-16",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "45b9c78ed1a1a5b9ab459fb12ecd9c33a03cb587",
-          "url": "https://www.semanticscholar.org/paper/45b9c78ed1a1a5b9ab459fb12ecd9c33a03cb587",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Healthcare cost burden of acute chest pain presentations",
-          "authors": [
-            "L. Dawson",
-            "E. Nehme",
-            "Z. Nehme",
-            "E. Zomer",
-            "J. Bloom",
-            "S. Cox",
-            "D. Anderson",
-            "M. Stephenson",
-            "J. Lefkovits",
-            "Andrew J. Taylor",
-            "D. Kaye",
-            "L. Cullen",
-            "Karen Smith",
-            "D. Stub"
-          ],
-          "year": 2023,
-          "date": "2023-03-14",
-          "citations": 15,
-          "arxiv_id": null,
-          "paper_id": "b58096cf4f3a41a5b7c1b62409147d137350acd2",
-          "url": "https://www.semanticscholar.org/paper/b58096cf4f3a41a5b7c1b62409147d137350acd2",
-          "abstract": "Background This study aimed to estimate the direct healthcare cost burden of acute chest pain attendances presenting to ambulance in Victoria, Australia, and to identify key cost drivers especially among low-risk patients. Methods State-wide population-based cohort study of consecutive adult patients attended by ambulance for acute chest pain with individual linkage to emergency and hospital admission data in Victoria, Australia (1 January 2015–30 June 2019). Direct healthcare costs, adjusted for inflation to 2020–2021 ($A), were estimated for each component of care using a casemix funding method. Results From 241 627 ambulance attendances for chest pain during the study period, mean chest pain episode cost was $6284, and total annual costs were estimated at $337.4 million ($68 per capita per annum). Total annual costs increased across the period ($310.5 million in 2015 vs $384.5 million in 2019), while mean episode costs remained stable. Cardiovascular conditions (25% of presentations) were the most expensive (mean $11 523, total annual $148.7 million), while a non-specific pain diagnosis (49% of presentations) was the least expensive (mean $3836, total annual $93.4 million). Patients classified as being at low risk of myocardial infarction, mortality or hospital admission (Early Chest pain Admission, Myocardial infarction, and Mortality (ECAMM) score) represented 31%–57% of the cohort, with total annual costs estimated at $60.6 million–$135.4 million, depending on the score cut-off used. Conclusions Total annual costs for acute chest pain presentations are increasing, and a significant proportion of the cost burden relates to low-risk patients and non-specific pain. These data highlight the need to improve the cost-efficiency of chest pain care pathways.",
-          "subjects": []
-        },
-        {
-          "title": "Sex Differences in Epidemiology, Care, and Outcomes in Patients With Acute Chest Pain.",
-          "authors": [
-            "L. Dawson",
-            "E. Nehme",
-            "Z. Nehme",
-            "E. Davis",
-            "J. Bloom",
-            "S. Cox",
-            "A. Nelson",
-            "D. Okyere",
-            "D. Anderson",
-            "M. Stephenson",
-            "J. Lefkovits",
-            "Andrew J. Taylor",
-            "S. Nicholls",
-            "L. Cullen",
-            "D. Kaye",
-            "Karen Smith",
-            "D. Stub"
-          ],
-          "year": 2023,
-          "date": "2023-03-01",
-          "citations": 43,
-          "arxiv_id": null,
-          "paper_id": "936074f66cab0aa9037ae48a6b0b0122fa6ab2c0",
-          "url": "https://www.semanticscholar.org/paper/936074f66cab0aa9037ae48a6b0b0122fa6ab2c0",
-          "abstract": "BACKGROUND\nDiscrepancies in cardiovascular care for women are well described, but few data assess the entire patient journey for chest pain care.\n\n\nOBJECTIVES\nThis study aimed to assess sex differences in epidemiology and care pathways from emergency medical services (EMS) contact through to clinical outcomes following discharge.\n\n\nMETHODS\nThis is a state-wide population-based cohort study including consecutive adult patients attended by EMS for acute undifferentiated chest pain in Victoria, Australia (January 1, 2015, to June 30, 2019). EMS clinical data were individually linked to emergency and hospital administrative datasets, and mortality data and differences in care quality and outcomes were assessed using multivariable analyses.\n\n\nRESULTS\nIn 256,901 EMS attendances for chest pain, 129,096 attendances (50.3%) were women, and mean age was 61.6 years. Age-standardized incidence rates were marginally higher for women compared with men (1,191 vs 1,135 per 100,000 person-years). In multivariable models, women were less likely to receive guideline-directed care across most care measures including transport to hospital, prehospital aspirin or analgesia administration, 12-lead electrocardiogram, intravenous cannula insertion, and off-load from EMS or review by emergency department clinicians within target times. Similarly, women with acute coronary syndrome were less likely to undergo angiography or be admitted to a cardiac or intensive care unit. Thirty-day and long-term mortality was higher for women diagnosed with ST-segment elevation myocardial infarction, but lower overall.\n\n\nCONCLUSIONS\nSubstantial differences in care are present across the spectrum of acute chest pain management from first contact through to hospital discharge. Women have higher mortality for STEMI, but better outcomes for other etiologies of chest pain compared with men.",
-          "subjects": []
-        },
-        {
-          "title": "Chest Pain Management Using Prehospital Point-of-Care Troponin and Paramedic Risk Assessment.",
-          "authors": [
-            "L. Dawson",
-            "E. Nehme",
-            "Z. Nehme",
-            "E. Zomer",
-            "J. Bloom",
-            "S. Cox",
-            "D. Anderson",
-            "M. Stephenson",
-            "J. Ball",
-            "Jennifer Y. Zhou",
-            "J. Lefkovits",
-            "Andrew J. Taylor",
-            "M. Horrigan",
-            "D. Chew",
-            "D. Kaye",
-            "L. Cullen",
-            "C. Mihalopoulos",
-            "Karen Smith",
-            "D. Stub"
-          ],
-          "year": 2023,
-          "date": "2023-01-30",
-          "citations": 33,
-          "arxiv_id": null,
-          "paper_id": "e32c9478e27948d9fc484945bcd950398ce57f14",
-          "url": "https://www.semanticscholar.org/paper/e32c9478e27948d9fc484945bcd950398ce57f14",
-          "abstract": "Importance\nPrehospital point-of-care troponin testing and paramedic risk stratification might improve the efficiency of chest pain care pathways compared with existing processes with equivalent health outcomes, but the association with health care costs is unclear.\n\n\nObjective\nTo analyze whether prehospital point-of-care troponin testing and paramedic risk stratification could result in cost savings compared with existing chest pain care pathways.\n\n\nDesign, Setting, and Participants\nIn this economic evaluation of adults with acute chest pain without ST-segment elevation, cost-minimization analysis was used to assess linked ambulance, emergency, and hospital attendance in the state of Victoria, Australia, between January 1, 2015, and June 30, 2019.\n\n\nInterventions\nParamedic risk stratification and point-of-care troponin testing.\n\n\nMain Outcomes and Measures\nThe outcome was estimated mean annualized statewide costs for acute chest pain. Between May 17 and June 25, 2022, decision tree models were developed to estimate costs under 3 pathways: (1) existing care, (2) paramedic risk stratification and point-of-care troponin testing without prehospital discharge, or (3) prehospital discharge and referral to a virtual emergency department (ED) for low-risk patients. Probabilities for the prehospital pathways were derived from a review of the literature. Multivariable probabilistic sensitivity analysis with 50 000 Monte Carlo iterations was used to estimate mean costs and cost differences among pathways.\n\n\nResults\nA total of 188 551 patients attended by ambulance for chest pain (mean [SD] age, 61.9 [18.3] years; 50.5% female; 49.5% male; Indigenous Australian, 2.0%) were included in the model. Estimated annualized infrastructure and staffing costs for the point-of-care troponin pathways, assuming a 5-year device life span, was $2.27 million for the pathway without prehospital discharge and $4.60 million for the pathway with prehospital discharge (incorporating virtual ED costs). In the decision tree model, total annual cost using prehospital point-of-care troponin and paramedic risk stratification was lower compared with existing care both without prehospital discharge (cost savings, $6.45 million; 95% uncertainty interval [UI], $0.59-$16.52 million; lower in 94.1% of iterations) and with prehospital discharge (cost savings, $42.84 million; 95% UI, $19.35-$72.26 million; lower in 100% of iterations).\n\n\nConclusions and Relevance\nPrehospital point-of-care troponin and paramedic risk stratification for patients with acute chest pain could result in substantial cost savings. These findings should be considered by policy makers in decisions surrounding the potential utility of prehospital chest pain risk stratification and point-of-care troponin models provided that safety is confirmed in prospective studies.",
-          "subjects": []
-        },
-        {
-          "title": "Anti‐Hofmeister Anion Selectivity via a Mechanical Bond Effect in Neutral Halogen‐Bonding [2]Rotaxanes",
-          "authors": [
-            "Andrew Docker",
-            "Yuen Cheong Tse",
-            "Hui-Min Tay",
-            "Andrew J. Taylor",
-            "Zong-Yao Zhang",
-            "P. Beer"
-          ],
-          "year": 2022,
-          "date": "2022-10-20",
-          "citations": 17,
-          "arxiv_id": null,
-          "paper_id": "f894494b7dfa68b9b6b6b42de2ab053e328d4a01",
-          "url": "https://www.semanticscholar.org/paper/f894494b7dfa68b9b6b6b42de2ab053e328d4a01",
-          "abstract": "Abstract Exceptionally strong halogen bonding (XB) donor‐chloride interactions are exploited for the chloride anion template synthesis of neutral XB [2]rotaxane host systems which contain perfluoroaryl‐functionalised axle components, including a remarkably potent novel 4,6‐dinitro‐1,3‐bis‐iodotriazole motif. Halide anion recognition properties in aqueous‐organic media, determined via extensive 1H NMR halide anion titration experiments, reveal the rotaxane host systems exhibit dramatically enhanced affinities for hydrophilic Cl− and Br−, but conversely diminished affinities for hydrophobic I−, relative to their non‐interlocked axle counterparts. Crucially, this mechanical bond effect induces a binding selectivity which directly opposes Hofmeister bias. Free‐energy analysis of this mechanical bond enhancement demonstrates anion recognition by neutral XB interlocked host systems as a rare and general strategy to engineer anti‐Hofmeister bias anion selectivity in synthetic receptor design.",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Calin A. Belta",
@@ -2708,7 +2072,7 @@
           ],
           "year": 2022,
           "date": "2022-06-07",
-          "citations": 0,
+          "citations": 195,
           "arxiv_id": "2206.03568",
           "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
           "url": "https://arxiv.org/abs/2206.03568",
@@ -2826,174 +2190,7 @@
           ]
         }
       ],
-      [
-        {
-          "title": "Abstract A138: Emergency department visits within 90 days prior to colon cancer diagnosis and survival: A single-center study in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Jorge Cortes",
-            "Parmida Jamshidi",
-            "R. Salloum",
-            "Justin X. Moore",
-            "S. Gearhart",
-            "P. Gravitt"
-          ],
-          "year": 2026,
-          "date": "2026-10-18",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "ea66d283b1fbc16e282796e34f37f2482b4bd1e9",
-          "url": "https://www.semanticscholar.org/paper/ea66d283b1fbc16e282796e34f37f2482b4bd1e9",
-          "abstract": "\n \n \n Colon cancer is one of the leading causes of cancer-related death in the southeastern US, including in the Central Savannah River Area (CSRA, eastern Georgia/western South Carolina), with a disproportionate burden among underserved populations. Pre-diagnostic emergency department (ED) utilization has been identified as an important indicator of cancer outcomes; however, prior ED use has not been evaluated in this CSRA population with unique demographic/geographic characteristics. Therefore, we examined overall survival (OS) at 1-, 3-, and 5-years following colon cancer diagnosis across ED use patterns: ≤90 days pre-diagnosis, >90 days pre-diagnosis, post-diagnosis, and no ED visits, using a classification established in a prior Canadian study.\n \n \n \n We conducted a retrospective cohort analysis of colon cancer patients diagnosed from 2014–2024 using the Georgia Cancer Center registry, linked to medical records, all-payer ED billing data, and the Social Vulnerability Index. The primary outcome was OS after colon cancer diagnosis, with patients censored at last follow-up. ED use was categorized into four patterns; participants with both >90-day and ≤90-day ED visits were classified into the ≤90-day group based on their most recent ED utilization. Cox proportional hazards models with piecewise Cox models evaluating time-specific effects. All models were adjusted for demographics, health behaviors, stage, colon-related symptoms, receipt of treatment, and diagnosis year.\n \n \n \n Among 592 adults with colon cancer, 29.9% had an ED visit within 90 days before diagnosis, with higher prevalence among uninsured patients (42.2%), those living in highly socially vulnerable areas (37.5%), those diagnosed at a late stage (33.3%), and those who did not receive treatment (55.1%). Notably, pre-diagnostic ED visits were more common among patients with colon-related symptoms (e.g., GI bleeding, abdominal pain, bowel habit change) than among those without symptoms (55.1% vs. 26.6%). Survival was lowest among those with ≤90-day pre-diagnostic ED visits than those without ED visit history (5-year: 49.2% vs. 68.5%; 3-year: 52.0% vs. 70.8%; 1-year: 65.5% vs. 84.9%; all p<0.001). Adjusted analyses showed patients with pre-diagnostic ED visits ≤90 days had higher mortality at 1 year (HR, 1.94; 95% CI, 1.18-3.17), 3 years (HR, 1.62; 95% CI, 1.11-2.37), and 5 years (HR, 1.67; 95% CI, 1.16-2.41). Further, patients with ED visits ≤90 days prior to diagnosis had a 2.10 higher risk of death within the 1-year post-diagnosis (HR, 2.10; 95% CI, 1.26-3.50).\n \n \n \n Colon cancer patients with ED visits ≤90 days before diagnosis had higher mortality at all follow-up periods, with the greatest risk within 1 year; most presented with colon-related symptoms. These findings highlight healthcare access disparities and suggest that some pre-diagnostic ED visits may represent barriers to routine care and missed opportunities for earlier diagnosis, potentially contributing to early mortality. More studies are needed to better understand missed diagnostic opportunities.\n \n \n \n Meng-Han Tsai, Jorge Cortes, Parmida Jamshidi, Ramzi G. Salloum, Justin X. Moore, Susan Gearhart, Patti E. Gravitt. Emergency department visits within 90 days prior to colon cancer diagnosis and survival: A single-center study in Georgia [abstract]. In: Proceedings of the 19th AACR Conference on the Science of Cancer Health Disparities; 2026 Oct 18-21; Atlanta, GA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2026;35(10 Suppl):Abstract nr A138.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract B119: Social vulnerability and early-onset colorectal cancer outcomes in Kentucky and Georgia",
-          "authors": [
-            "Justin X. Moore",
-            "Tristan Ntego",
-            "Sydney P. Howard",
-            "J. Burris",
-            "Caitlyn Grunert",
-            "Kshitij Thakur",
-            "A. Bhakta",
-            "Li Chen",
-            "Jorge Cortes",
-            "Erin M. Wolf Horrell",
-            "Meng-Han Tsai"
-          ],
-          "year": 2026,
-          "date": "2026-10-18",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "6998b5faabb3a75405f944055de3f03e0166b528",
-          "url": "https://www.semanticscholar.org/paper/6998b5faabb3a75405f944055de3f03e0166b528",
-          "abstract": "\n \n \n Colorectal cancer (CRC) remains a leading cause of cancer incidence and mortality in the U.S., with rising rates of early-onset CRC (EOCRC; diagnosis before age 50). Marked socioeconomic and geographic disparities in CRC outcomes indicate neighborhood-level social vulnerability may play an important role in shaping access to care and survival, particularly among individuals diagnosed at younger ages. We hypothesized that living in more social disadvantaged areas would be associated with delayed CRC treatment and increased CRC-specific mortality, particularly among patients diagnosed before age 50.\n \n \n \n We conducted analyses using data from 2011-2022 Kentucky and Georgia cancer registries to examine associations between overall area-level 2022 Social Vulnerability Index (SVI) and its four domains (Socioeconomic Status, Household Composition, Minority Status, and Housing and Transportation) with time to treatment initiation and five-year EOCRC survival. Analyses were stratified by age at diagnosis, defined as early-onset (<50 years) or average-onset (≥50 years). Primary outcomes were delayed treatment initiation (>30 days) and five-year CRC-specific survival. Associations were evaluated using Cox proportional hazards models with age-stratified, interaction, and competing risk analyses, adjusting for sociodemographic and clinical covariates (e.g., age, SVI domains, sex, race, marital status, insurance status, geographic location, stage at diagnosis [only in survival model], year of diagnosis).\n \n \n \n Among 68,789 CRC patients (31.2% from Kentucky and 68.8% from Georgia), 13.6% were diagnosed with EOCRC. Patients living in overall socially disadvantaged areas were 4% (aHR: 0.96, 95% CI: 0.94-0.98) less likely to initiate treatment within 30 days of diagnosis, while EOCRC patients were more likely overall to receive timely treatment. EOCRC patients had better five-year CRC-specific survival than average-onset patients; however, living in disadvantaged areas was associated with an 18% higher overall hazard of CRC-specific mortality (adjusted HR: 1.18, 95% CI: 1.12-1.22). Patients diagnosed with EOCRC had a 27% lower rate of five-year CRC mortality than average onset patients (aHR: 0.73, 95% CI: 0.69-0.76). However, among all EOCRC cases, residing in disadvantaged areas was associated with a 30% increased risk of five-year CRC-death (aHR: 1.30, 95% CI: 1.18-1.44), nearly double the 16% increased risk seen among older patients in similarly disadvantaged areas (aHR: 1.16, 95% CI: 1.12-1.21). Disadvantage in the socioeconomic status (aHR: 1.14, 95% CI: 1.09-1.18) and housing/transportation (aHR: 1.08, 95% CI: 1.04-1.12) domains was significantly associated with increased five-year CRC-specific mortality.\n \n \n \n Area-level socioeconomic and housing/transportation disadvantages are key, potentially modifiable drivers of EOCRC mortality, with strong adverse effects on survival but not on treatment timeliness among patients diagnosed before age 50.\n \n \n \n Justin X. Moore, Tristan Ntego, Sydney Howard, Jessica L. Burris, Caitlyn Grunert, Kshitij Thakur, Avinash Bhakta, Li Chen, Jorge Cortes, Erin Wolf Horrell, Meng-Han Tsai. Social vulnerability and early-onset colorectal cancer outcomes in Kentucky and Georgia [abstract]. In: Proceedings of the 19th AACR Conference on the Science of Cancer Health Disparities; 2026 Oct 18-21; Atlanta, GA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2026;35(10 Suppl):Abstract nr B119.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract B035: Multilevel Insights into Obesity, Race/Ethnicity, and Survival in Early-Onset Colorectal Cancer in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "M. Vernon",
-            "Malcolm S. Bevel",
-            "H. Sifuentes",
-            "Jorge Cortes",
-            "Rebecca L. Siegel"
-          ],
-          "year": 2025,
-          "date": "2025-12-10",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "449fe42b1a347214e0dabef41dfca338f1a9c239",
-          "url": "https://www.semanticscholar.org/paper/449fe42b1a347214e0dabef41dfca338f1a9c239",
-          "abstract": "\n \n \n Early-onset colorectal cancer (EOCRC) is rising among adults aged 18–49, with Georgia showing particularly high mortality rates. Racial minorities (e.g., Black or Hispanic adults) in the state are more likely to face higher obesity rates and live in areas with limited access to healthy food and safe spaces for physical activity- factors that may hinder healthy lifestyle adoption and worsen cancer outcomes. However, most research on obesity and EOCRC mortality relies on either ecological or individual-level data and rarely examines changes in survival over time. By integrating county-level obesity rates into individual-level data, we evaluated how structural barriers affect cause-specific EOCRC survival across racial groups and time intervals in Georgia.\n \n \n \n We conducted a retrospective cohort study using data from the 2010-2020 Georgia Cancer Registry, linked with County Health Rankings. The primary exposures were race/ethnicity (White, Black, Hispanic/Other) and log-transformed county-level obesity rates (body mass index, [BMI] ≥ 30), categorized as low vs. high based on the median value. Outcome was survival time from diagnosis to 12, 36, and 60 months, censored at death from other causes or at the date of last contact. Traditional and piecewise Cox regression models were used, adjusting for sociodemographic characteristics (sex, age at diagnosis, marital status, insurance status, county-level rurality, and poverty), stage at diagnosis, and diagnosis year.\n \n \n \n Among 6,291 EOCRC patients, 63.4% lived in high-obesity areas, and 53.3% were White patients. White patients living in high-obesity areas had significantly lower 3-year (76.6% vs. 81.1%; p=0.002) and 5-year (71.3% vs. 75.7%; p =0.001) survival rates compared to those in low-obesity areas. Survival differences were not observed for Black and Hispanic/Other patients. Adjusted analysis showed that patients living in high-obesity areas were 14% more likely to die from CRC than those living in low-obesity areas at both 3- (HR,1.14; 95% CI, 1.02-1.28) and 5-year (HR,1.14; 95% CI, 1.03-1.27) intervals, whereas White patients specifically were 32% (HR,1.32; 95% CI, 1.11-1.54) and 33% (HR,1.33; 95% CI, 1.13-1.50) more likely to die from CRC, respectively. Piecewise models revealed a 29% increased risk of CRC mortality within 1–3 years (HR,1.29; 95% CI, 1.11–1.50), with subgroup analysis showing an even higher 51% risk for White patients during the same interval (HR,1.51; 95% CI, 1.21–1.89).\n \n \n \n Distinct results between traditional and piecewise models suggest that mortality risk varies over time, with elevated risk in the first 1–3 years for White patients in high-obesity areas. These findings support targeted efforts to promote healthy lifestyles and invest in infrastructure that fosters healthier living to reduce early mortality. Finally, our study did not observe similar disparities among racial minorities due to limited sample size that could reduce the power to detect survival differences. Future research incorporating more diverse datasets is warranted.\n \n \n \n Meng-Han Tsai, Marlo Vernon, Malcolm Bevel, Humberto Sifuentes, Jorge Cortes, Rebecca L. Siegel. Multilevel Insights into Obesity, Race/Ethnicity, and Survival in Early-Onset Colorectal Cancer in Georgia [abstract]. In: Proceedings of the AACR Special Conference in Cancer Research: The Rise in Early-Onset Cancers—Knowledge Gaps and Research Opportunities; 2025 Dec 10-13; Montreal, QC, Canada. Philadelphia (PA): AACR; Clin Cancer Res 2025;31(23_Suppl):Abstract nr B035.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A131: Time tells a different story: Sex and age-related differences in 1-, 3-, and 5-year survival for early-onset CRC in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Yue Guan",
-            "Justin X. Moore",
-            "H. Sifuentes",
-            "Jorge Cortes"
-          ],
-          "year": 2025,
-          "date": "2025-09-18",
-          "citations": 1,
-          "arxiv_id": null,
-          "paper_id": "f4635d036f6a007401be5aed478e0c36c838074c",
-          "url": "https://www.semanticscholar.org/paper/f4635d036f6a007401be5aed478e0c36c838074c",
-          "abstract": "\n \n \n Early-onset colorectal cancer (EOCRC) is increasing rapidly among adults aged 18–49 in the United States (U.S.), with Georgia showing disproportionately high mortality rates, especially in medically underserved communities. Sex and age significantly impact outcomes, with males experience higher mortality and survival rates varying by age group. However, limited studies have assessed cause-specific survival across different time interval while accounting for both sex and age simultaneously. Thus, we examined the relationships of sex and age specific groups with cause-specific survival for EOCRC. This regionally focused approach may offer broader implications for other states and regions across the U.S., particularly in the Southeast.\n \n \n \n We conducted a retrospective cohort analysis utilizing data from the 2000-2020 Georgia Cancer Registry. Sex (male or female) and age at diagnosis (18-29, 30-39, or 40-49 years) were exposures of interest. Causes-specific survival for CRC at 1-, 3, and 5-year intervals were our primary outcomes of interest. Patients’ survival time was measured in months from the date of diagnosis up to 12, 36, and 60 months of follow-up, censored at last known contact date or death due to other causes. Traditional Cox proportional hazards regression and Piecewise Cox regression models were performed to examine the mentioned association, adjusting for sociodemographic characteristics, geographic factors, and tumor features.\n \n \n \n Among 11,935 EOCRC patients, males had lower 1- (89.4% vs. 91.9%), 3- (75.7% vs. 79.2%), and 5-year (69.7% vs. 74.3%) survival rates than female patients (all p-value <0.001). In adjusted analysis, regardless of survival intervals, male patients aged 30-39 years were more likely to die from CRC at 1-year (HR, 1.40; 95% CI, 1.08-1.82), 3-year (HR, 1.26; 95% CI, 1.06-1.49), 5-year (HR, 1.27; 95% CI, 1.09-1.48) than female aged 30-39 years, respectively. Our piecewise models also confirmed male patients aged 30-39 years were 33% more likely to die from CRC within 1 year interval. Similarly, male patients aged 40-49 years were more likely to die from CRC at 1-year (HR, 1.33; 95% CI, 1.16-1.53), 3-year (HR, 1.20; 95% CI, 1.10-1.32), and 5-year (HR, 1.22; 95% CI, 1.13-1.33) intervals than female patients aged 40-49 years, respectively.\n \n \n \n Age related disparities in EOCRC mortality were observed among male patients. Male patients aged 30-49 years demonstrated the greater risk of EOCRC death at 1-, 3- and 5- year intervals. In particular, the greater risk of EOCRC mortality at 1-year interval was observed among males aged 30-39 years. Prioritizing prevention and treatment strategies may reduce the risk of 1-year EOCRC mortality for males and 30-39 age group. Improving awareness of CRC risk and promoting healthy lifestyle for these groups may also be beneficial. Future research should evaluate multifaceted factors and identify/address specific barriers among young males to reduce disparities in EOCRC mortality in Georgia.\n \n \n \n Meng-Han Tsai, Yue Guan, Justin X. Moore, Humberto Sifuentes, Jorge Cortes. Time tells a different story: Sex and age-related differences in 1-, 3-, and 5-year survival for early-onset CRC in Georgia [abstract]. In: Proceedings of the 18th AACR Conference on the Science of Cancer Health Disparities; 2025 Sep 18-21; Baltimore, MD. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2025;34(9 Suppl):Abstract nr A131.\n",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A157: Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia",
-          "authors": [
-            "Meng-Han Tsai",
-            "Jorge Cortes",
-            "M. Vernon",
-            "Elinita Pollard",
-            "S. Coughlin",
-            "Yan-Bin Dong",
-            "K. Vega"
-          ],
-          "year": 2024,
-          "date": "2024-09-21",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "url": "https://www.semanticscholar.org/paper/bfea4b22eb5be8c08280ba5d575e67c944ec2738",
-          "abstract": "\n Background: Significantly higher colorectal cancer (CRC) mortality exists in Augusta-Richmond County of Georgia, an area with a large proportion of underserved African Americans. Although age is one of the most important prognostic factors in cancer survival, age disparities in survival following CRC diagnosis have been understudied within geographic areas of Georgia. Thus, we examined overall survival (OS) rates following CRC diagnosis between 18-49, 50-59, 60-69, and 70+ age groups. We also determined whether age-specific differences were associated with OS and examined factors contributing to OS across these four age groups in a cancer center population in Augusta-Richmond County. Methods: A retrospective cohort analysis was performed using 2012-2022 data from the Georgia Cancer Center cancer registry linked with electronic medical records and billing data. OS following CRC diagnosis was the outcome of interest; those who survived until 2023 were censored. Cox proportional hazard regression was used to examine the mentioned associations in different age groups adjusted for sociodemographic characteristics (gender, race, marital status, insurance, county-level poverty), health-related factors (body mass index, smoking status, alcohol use, chronic disease conditions, family history of CRC/cancer), tumor characteristics (tumor grade, stage at diagnosis, primary site), and diagnosis year. Results: Among 839 CRC patients, OS rates were lowest among patients aged 70+ years (52.8%) followed by 60-69 (61.2%), 18-49 (63.7%), and 50-59 (65.2%) years (p <0.001). In the adjusted analysis, CRC patients aged 70+ years had a 2.1-fold increased risk of death due to all causes compared to those aged 18-49 years (HR, 2.1; 95% CI, 1.2-3.7). Regardless of age groups, CRC patients with a late stage at diagnosis were associated with increased risk of all causes of death by 2.0-5.7 times (18-49 year: HR, 4.9; 95% CI,2.7-8.8; 50-59 year: HR, 5.7; 95% CI,3.6-9.0; 60-69 year: HR, 5.3; 95% CI, 3.5-8.0; 70+ year: HR,2.0; 95% CI,1.3-3.0). Among patients aged 60-69 years, those living in poverty areas had an increased risk of all causes of death by 1.8-times (HR, 1.8; 95% CI, 1.2-2.7). However, having private insurance (HR, 0.3; 95% CI,0.2-0.5) was associated with lower risk of mortality by 69% for 50- 59 age group. Conclusion: Patients aged 70+ years reported lower OS rates. Late stage at diagnosis was strongly associated with increased risk of death regardless of age; significantly greater risk was observed at 50-59 age group followed by 60-69, 18-49, and 70+ age groups. In particular, poverty had an negative impact on the risk of death following CRC diagnosis for the 60-69 age group. The high mortality among patients aged 50 and older emphasizes the need for developing strategies for increasing the screening uptake and starting at earlier ages, particularly among the most vulnerable populations. Equally important are strategies to improve access to screening and treatment resources for patients with limited access to healthcare.\n Citation Format: Meng-Han Tsai, Jorge Cortes, Marlo Vernon, Elinita Pollard, Steven S. Coughlin, Yanbin Dong, Kenneth J. Vega. Age-related disparities in survival following colorectal cancer diagnosis in an underserved community in Georgia [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A157.",
-          "subjects": []
-        },
-        {
-          "title": "Abstract A015: Small area-estimation for low mammography screening: Geographic and racial disparities in mammography screening, 2015 – 2022",
-          "authors": [
-            "Sydney P. Howard",
-            "Justin X. Moore",
-            "Elinita Pollard",
-            "Ryan C. Johnson",
-            "Lovoria B. Williams",
-            "A. Adegboyega",
-            "Jie Chen",
-            "Jorge Cortes",
-            "Aimee James"
-          ],
-          "year": 2024,
-          "date": "2024-09-21",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "bbc6d555aff8b1256549b9f4505ce844759467fe",
-          "url": "https://www.semanticscholar.org/paper/bbc6d555aff8b1256549b9f4505ce844759467fe",
-          "abstract": "\n Background: Mammography screening is associated with at least a 20% reduction in breast cancer mortality. However, there are racial/ethnic differences in breast cancer mortality. For example, non-Hispanic Black (NHB) women are significantly more likely to die of breast cancer than non-Hispanic White (NHW) women. Few studies have reported small-area estimates for mammography screening among the entire US population; differences by race were either not examined or resulted in mixed findings. The American Cancer Society (ACS) and the United States Preventive Services Taskforce (USPSTF) recommend regular mammography screening from age 40 through 74 years. The current study aims to identify areas of up-to-date mammography screening and to elucidate whether mammography screening varied by geographical location, race, or ethnicity. Methods: Mammography screening within the past 12 months was retrieved from the 2015-2022 Behavioral Risk Factor Surveillance System data. The study population consisted of adult women aged 40 and older residing within the United States. 2020 US census tract population estimates were used to generate gender (all women), race/ethnicity (NHB, NHW, non-Hispanic Asian, and Hispanic/Latina), income, and age group weights for each US census tract. Synthetic estimates of mammography screening uptake at the census tract were conducted using our novel PARIS model (Probability of mammography screening within the past year, given age, race/ethnicity, income, and state) using a multilevel logistic regression model. Regional differences in mammography screening by US Census Bureau regions and divisions were examined. Results: Up-to-date mammography among all women in the sample was 55.98% (SD = 2.07; F (3, 72429) = 2886.81, p < .0001). Mammography screening examined by race indicated the greatest screening rates among non-Hispanic Black women (M = 60.78, SD = 3.11) and least among Asian women (M = 48.68, SD = 3.15). Among four US Census Bureau regions, the West region had the lowest rates of mammography screening among women (M = 54.74, SD = 1.85) while the South region had the highest rates (M = 56.55, SD = 2.18; F(3, 72429) = 2886.81, p < .0001). After further parsing geographical units, the West Pacific region, among the 9 US Census Bureau divisions, had the lowest mammography screening (M = 54.53, SD = 1.81) while the East South Central division had the highest rates of mammography screening (M = 56.94, SD = 2.10; F(8, 72429) = 1360.60, p < .0001).Conclusion: Using novel geospatial methods, the current study elucidated significant differences in mammography screening by race and place. These results suggest that Black women and women living in the South have higher up-to-date mammography screening compared to other women. Thus, the existing inequities in breast cancer outcomes may be explained by differences in the cancer care continuum (delays in follow-up care, treatment, and breast cancer survival). Further examination of the interplay between screening uptake, late-stage diagnosis, and death is needed.\n Citation Format: Sydney P. Howard, Justin X. Moore, Elinita Pollard, Ryan Johnson, Lovoria Williams, Adebola Adegboyega, Jie Chen, Jorge Cortes, Aimee James. Small area-estimation for low mammography screening: Geographic and racial disparities in mammography screening, 2015 – 2022 [abstract]. In: Proceedings of the 17th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved; 2024 Sep 21-24; Los Angeles, CA. Philadelphia (PA): AACR; Cancer Epidemiol Biomarkers Prev 2024;33(9 Suppl):Abstract nr A015.",
-          "subjects": []
-        },
-        {
-          "title": "The impact of COVID-19 on cancer care and oncology clinical research: an experts’ perspective",
-          "authors": [
-            "C. Sessa",
-            "Jorge Cortes",
-            "P. Conte",
-            "Fatima Cardoso",
-            "T. Choueiri",
-            "R. Dummer",
-            "P. Lorusso",
-            "O. Ottmann",
-            "B. Ryll",
-            "Tony S. K. Mok",
-            "M. Tempero",
-            "S. Comis",
-            "C. Oliva",
-            "S. Peters",
-            "J. Tabernero"
-          ],
-          "year": 2021,
-          "date": "2021-11-01",
-          "citations": 36,
-          "arxiv_id": null,
-          "paper_id": "73f9432f192d06e573789f1887d5dcfeb50e8ea1",
-          "url": "https://www.semanticscholar.org/paper/73f9432f192d06e573789f1887d5dcfeb50e8ea1",
-          "abstract": "The coronavirus disease-19 (COVID-19) pandemic promises to have lasting impacts on cancer clinical trials that could lead to faster patient access to new treatments. In this article, an international panel of oncology experts discusses the lasting impacts of the pandemic on oncology clinical trials and proposes solutions for clinical trial stakeholders, with the support of recent data on worldwide clinical trials collected by IQVIA. These lasting impacts and proposed solutions encompass three topic areas. Firstly, acceleration and implementation of new operational approaches to oncology trials with patient-centric, fully decentralized virtual approaches that include remote assessments via telemedicine and remote devices. Geographical differences in the uptake of remote technology, including telemedicine, are discussed in the article, focusing on the impact of the local adoption of new operational approaches. Secondly, innovative clinical trials. The pandemic has highlighted the need for new trial designs that accelerate research and limit risks and burden for patients while driving optimization of clinical trial objectives and endpoints, while testing is being minimized. Areas of considerations for clinical trial stakeholders are discussed in detail. In addition, the COVID-19 pandemic has exposed the underrepresentation of minority groups in clinical trials; the approach for oncology clinical trials to improve generalizability of efficacy and outcomes data is discussed. Thirdly, a new problem-focused collaborative framework between oncology trial stakeholders, including decision makers, to leverage and further accelerate the innovative approaches in clinical research developed during the COVID-19 pandemic. This could shorten timelines for patient access to new treatments by addressing the cultural and technological barriers to adopting new operational approaches and innovative clinical trials. The role of the different stakeholders is described, with the aim of making COVID-19 a catalyst for positive change in oncology clinical research and eventually in cancer care.",
-          "subjects": []
-        },
-        {
-          "title": "On the detectability of transiting planets orbiting white dwarfs using LSST",
-          "authors": [
-            "Jorge Cortes",
-            "D. Kipping"
-          ],
-          "year": 2018,
-          "date": "2018-10-01",
-          "citations": 0,
-          "arxiv_id": "1810.00776",
-          "paper_id": "462936d39c9708cdc13488a7f7ce9f39f7d0814c",
-          "url": "https://arxiv.org/abs/1810.00776",
-          "abstract": "\n White dwarfs are one of the few types of stellar object for which we have yet to confirm the existence of companion planets. Recent evidence for metal contaminated atmospheres, circumstellar debris discs, and transiting planetary debris all indicates that planets may be likely. However, white dwarf transit surveys are challenging due to the intrinsic faintness of such objects, the short time-scale of the transits, and the low transit probabilities due to their compact radii. The Large Synoptic Survey Telescope (LSST) offers a remedy to these problems as a deep, half-sky survey with fast exposures encompassing approximately 10 million white dwarfs with r < 24.5 apparent magnitude (mr). We simulate LSST photometric observations of 3.5 million white dwarfs over a 10 yr period and calculate the detectability of companion planets with P < 10 d via transits. We find typical detection rates in the range of 5 × 10−6 to 4 × 10−4 for Ceres-sized bodies to Earth-sized worlds, yielding ∼50–$4000$ detections for a 100 per cent occurrence rate of each. For terrestrial planets in the continuously habitable zone, we find detection rates of ∼10−3 indicating that LSST would reveal hundreds of such worlds for occurrence rates in the range of 1–10 per cent.",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Soeren Hohmann",
@@ -3060,6 +2257,23 @@
           ]
         },
         {
+          "title": "SOC-Net: Second-Order-Cone-Constrained Neural Networks",
+          "authors": [
+            "Seungseok Oh",
+            "Youngjae Min",
+            "Navid Azizan",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-25",
+          "citations": 0,
+          "arxiv_id": "2611.34136",
+          "paper_id": "126ea249c9728f894fbd9277981abbc0b31d2a0d",
+          "url": "https://arxiv.org/abs/2611.34136",
+          "abstract": "In many applications, neural networks must learn input-output maps that respect prior knowledge such as physical laws, safety requirements, and operating limits. These requirements constrain which outputs are admissible for a given input and often admit second-order cone (SOC) representations, including norm bounds and robust linear inequalities. Examples in control include friction cones, thrust bounds, and input-robust control barrier function (CBF) conditions. However, existing approaches to enforcing general input-dependent SOC constraints require a conic solver, an iterative scheme whose feasibility depends on convergence, or an interior feasible point for each input. We propose SOC-Net, a neural network architecture that enforces input-dependent SOC constraints by construction for every input, even outside the training distribution. SOC-Net projects an affine lifting of the backbone output onto the reachable slice of a fixed product of Lorentz cones and maps the correction back to the output space. For separable constraints, this projection splits into one projection per cone, and each is available in closed form or reduces to a single scalar equation, regardless of the cone dimension. We prove that SOC-Net retains the expressive power of the backbone network under regularity conditions and accommodates end-to-end training by standard backpropagation with an explicit Jacobian. Experiments on contact force allocation with friction constraints and 3-D obstacle avoidance with an input-robust CBF demonstrate that SOC-Net satisfies the constraints at every evaluated input, with lower evaluation latency than the tested solver-based and iterative baselines.",
+          "subjects": []
+        },
+        {
           "title": "Non-Myopic Safety Filtering with Learned Intervention Cost-to-Go",
           "authors": [
             "Johannes Autenrieb",
@@ -3077,9 +2291,394 @@
             "eess.SY",
             "cs.LG"
           ]
+        },
+        {
+          "title": "Non-Myopic Safety Filtering with Learned Intervention Cost-to-Go",
+          "authors": [
+            "J. Autenrieb",
+            "Mark Spiller",
+            "D. Silvestre",
+            "Namhoon Cho",
+            "J. Choi"
+          ],
+          "year": 2026,
+          "date": "2026-11-16",
+          "citations": 0,
+          "arxiv_id": "2611.21036",
+          "paper_id": "a9854302b91f4d558bd0e18b08fc9370b808f543",
+          "url": "https://arxiv.org/abs/2611.21036",
+          "abstract": "Control barrier function (CBF) safety filters minimize instantaneous deviation from a nominal control command, but a sequence of pointwise-minimal interventions need not minimize cumulative intervention effort. This paper proposes a discrete-time non-myopic safety filter using a learned approximation of the optimal intervention cost-to-go over CBF-admissible policies. The approximation enters through a relaxed Bellman-residual constraint, while the original barrier condition remains hard. Feasibility is equivalent to that of the conventional CBF filter, and forward invariance remains independent of approximation accuracy under the stated assumptions. We derive a trajectory-wise performance certificate that requires neither the optimal value function nor an approximation-error bound. Under additional approximation and horizon assumptions, a suboptimality bound contains an explicit endpoint approximation-error term together with accumulated tolerance and relaxation terms. Numerical results for a collision-avoidance problem show an approximately 50% reduction in mean cumulative intervention effort relative to conventional CBF filtering over 100 initial conditions not used during training or parameter selection. The improvement is consistent across three independently trained networks, while maintaining the prescribed safety constraints and requiring less online computation than the tested predictive filter.",
+          "subjects": []
+        },
+        {
+          "title": "Combinatorial Safety-Critical Coordination of Multi-Agent Systems via Mixed-Integer Responsibility Allocation and Control Barrier Functions",
+          "authors": [
+            "J. Autenrieb",
+            "Mark Spiller",
+            "Hyo-Sang Shin",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-03-05",
+          "citations": 0,
+          "arxiv_id": "2603.05762",
+          "paper_id": "f95a699e5cfa88bb1a89b4f455b2f3126a465063",
+          "url": "https://arxiv.org/abs/2603.05762",
+          "abstract": "This paper presents a hybrid safety-critical coordination architecture for multi-agent systems operating in dense environments. While control barrier functions (CBFs) provide formal safety guarantees, decentralized implementations typically rely on ego-centric safety filtering and may lead to redundant constraint enforcement and conservative collective behavior. To address this limitation, we introduce a combinatorial coordination layer formulated as a mixed-integer linear program (MILP) that assigns collision-avoidance responsibilities among agents. By explicitly distributing enforcement tasks, redundant reactions are eliminated and computational complexity is reduced. Each agent subsequently solves a reduced local quadratic program enforcing only its assigned constraints.",
+          "subjects": []
         }
       ],
-      []
+      [
+        {
+          "title": "APPROXIMATE THREE-DIMENSIONAL PATH GENERATION FOR UAV PATH-FOLLOWING",
+          "authors": [
+            "Namhoon Cho",
+            "Youdan Kim"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "8896eb801a987b9ee36cf322124fc1a7d5715dbb",
+          "url": "https://www.semanticscholar.org/paper/8896eb801a987b9ee36cf322124fc1a7d5715dbb",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Guidance of Gliding Vehicles with Energy Management Based on Approximate Prediction of Speed",
+          "authors": [
+            "Namhoon Cho",
+            "Youngil Kim",
+            "Hyo-Sang Shin",
+            "Youdan Kim"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "96a907983649a6e8cc7f0225687a6edab34c44ad",
+          "url": "https://www.semanticscholar.org/paper/96a907983649a6e8cc7f0225687a6edab34c44ad",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Learning Feasibility from Failure Data in Vision–Language–Action Models",
+          "authors": [
+            "Jeongeun Park",
+            "Jihwan Yoon",
+            "Byungwoo Jeon",
+            "Juhan Park",
+            "Namhoon Cho",
+            "Kyungjae Lee",
+            "Sangdoo Yun",
+            "Sungjoon Choi"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "48eb30388ff561952b3b82c331fe1ba366e125e6",
+          "url": "https://www.semanticscholar.org/paper/48eb30388ff561952b3b82c331fe1ba366e125e6",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Gaussian Process Data-Driven Hamiltonian for Probabilistic Safe Set Construction",
+          "authors": [
+            "Seungseok Oh",
+            "Junho Kim",
+            "J. Choi",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-24",
+          "citations": 0,
+          "arxiv_id": "2611.31764",
+          "paper_id": "bc80d5054e24ce03bdbd23dc96f7e77037c60ff0",
+          "url": "https://arxiv.org/abs/2611.31764",
+          "abstract": "Hamilton-Jacobi (HJ) reachability is a general framework for verifying the safety of nonlinear systems, but it relies on an accurate dynamics model. The data-driven Hamiltonian (DDH) framework avoids system identification by lower-bounding the Hamiltonian directly from state-control-velocity data. However, it requires a Lipschitz bound on the unknown dynamics which is hard to certify from finite data, and as a single global constant this bound makes the computed safe sets conservative. We propose the Gaussian process data-driven Hamiltonian (GP-DDH), a fully data-driven framework that constructs safe sets with probabilistic guarantees under a GP prior on the dynamics. Furthermore, we suggest two methods to choose the confidence parameter $\\beta$, both mathematically guaranteed to underbound the Hamiltonian. The computed safe set lies inside the true one with posterior probability at least $1-\\Delta$ for any $\\Delta\\in(0,1)$. Numerical experiments show that GP-DDH recovers a bigger volume of the true safe set than DDH while still correctly providing a conservative approximation, even when DDH is given a Lipschitz constant computed from the true dynamics.",
+          "subjects": []
+        },
+        {
+          "title": "Contract2Reach: Discretization-Induced Contractive Dynamic Programming for High-Dimensional Hamilton-Jacobi Reachability",
+          "authors": [
+            "Jaeyoung Lee",
+            "Dong-Gun Lee",
+            "J. Choi",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-24",
+          "citations": 0,
+          "arxiv_id": "2611.32774",
+          "paper_id": "1f88c974c9aeda27546ca61a0ff275342e3d4129",
+          "url": "https://arxiv.org/abs/2611.32774",
+          "abstract": "Physics-informed neural networks (PINNs) enable undiscounted Hamilton-Jacobi (HJ) reachability analysis for high-dimensional systems, but their performance can be sensitive to hyperparameter choices and the underlying system dynamics. We introduce Contract2Reach, which recasts undiscounted finite-horizon reachability as a sequence of contractive fixed-point problems solved by backward time marching. Our formulation combines discretized temporal and spatial derivatives to construct a contractive mapping without introducing a discount factor. Under standard assumptions, we prove that the exact scheme converges to the unique viscosity solution as both the temporal and spatial step sizes tend to zero. Unlike PINNs, our training fits rollout-based value targets via a single regression, without backpropagating through spatial value gradients. In the neural implementation, adaptive zero-level-set sampling and conservative target combination address high-dimensional sample sparsity and false positives, respectively. Experiments on a parameterized vertical drone, a 13D quadrotor, and a 40D publisher-subscriber system show competitive performance against PINNs-based baselines. Boundary evaluations on the vertical drone and publisher-subscriber systems demonstrate improved fidelity and reduced learning-rate sensitivity, revealing errors that volume-based metrics can miss.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian Under Parametric Uncertainty",
+          "authors": [
+            "Zach Liu",
+            "Namhoon Cho",
+            "J. Choi"
+          ],
+          "year": 2026,
+          "date": "2026-11-19",
+          "citations": 0,
+          "arxiv_id": "2611.25356",
+          "paper_id": "0bd3fd6dd5e30285e8a74720754ecf2f5cd26e8a",
+          "url": "https://arxiv.org/abs/2611.25356",
+          "abstract": "Hamilton--Jacobi (HJ) reachability computes the states from which a system can be kept out of an unsafe region, but it requires knowledge of dynamics. The data-driven Hamiltonian (DDH), under a black-box dynamics setting, lower bounds the Hamiltonian directly from trajectory data, which produces a guaranteed conservative safe set. However, it needs a Lipschitz constant of the dynamics, and its bound loosens with the distance from the data. We consider dynamics that are linear in unknown parameters through a known feature vector, with a Gaussian prior on the parameters, and use this structure to construct a parametric DDH. From a few short trajectories with noisy velocity measurements, the parametric DDH lower-bounds the Hamiltonian at all states and costates with a probability of at least $1-\\delta$. The safe set obtained by replacing the Hamiltonian with this bound is then contained in the true safe set with the same probability. For control-affine systems, evaluating the bound amounts to a second-order cone program, so it can be solved efficiently within existing grid-based and neural PDE solvers. We demonstrate the approach on a two-state system and a six-state lunar lander.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian for Neural Optimal Control",
+          "authors": [
+            "Christopher A. Strong",
+            "Aswin Surya",
+            "Namhoon Cho",
+            "J. Choi",
+            "C. Tomlin"
+          ],
+          "year": 2026,
+          "date": "2026-10-26",
+          "citations": 0,
+          "arxiv_id": "2610.36378",
+          "paper_id": "bcd0e485c4b6057e7c0918162c5515590eb08ed4",
+          "url": "https://arxiv.org/abs/2610.36378",
+          "abstract": "Reinforcement learning (RL) has emerged as a prominent data-driven approach to optimal control, but suffers from sample inefficiency and sensitivity to the data distribution. In this paper, we propose an alternative approach grounded in the well-established Hamilton-Jacobi framework in optimal control theory. Rather than requiring an explicit analytical model of the system dynamics to evaluate the Hamiltonian, we replace this with a Data-Driven Hamiltonian (DDH) that can be applied to a broad class of optimal control problems. In contrast to standard RL approaches, the DDH provides a principled mechanism for quantifying and accounting for uncertainty in regions not covered by the data, requiring only minimal prior system information such as a Lipschitz constant. Additional prior system knowledge, when available, can be readily incorporated to improve performance. For higher-dimensional systems, we further introduce a physics-informed neural approximation of the value function, trained using a novel procedure that generates worst-case fictitious rollouts from the DDH. On an LQR problem, the DDH reaches near-optimal cost on every dataset we test, including random data on which offline RL methods remain far from optimal, and needs far fewer samples than online RL. On a nonlinear lunar lander benchmark, the DDH achieves an optimality gap relative to a trajectory-optimization reference that is less than one-third of those achieved by CQL and FQL, while matching SAC's performance with approximately $37\\times$ fewer samples.",
+          "subjects": []
+        },
+        {
+          "title": "Reachability-Guided Sequential Quadratic Programming-Guarded Model Predictive Path Integral for Safe Nonlinear Predictive Control",
+          "authors": [
+            "A. Didier",
+            "J. Choi",
+            "Namhoon Cho",
+            "C. Tomlin",
+            "M. Zeilinger"
+          ],
+          "year": 2026,
+          "date": "2026-10-03",
+          "citations": 0,
+          "arxiv_id": "2610.04406",
+          "paper_id": "ad2b93190944a1a3117154ee8dd1377251d45a66",
+          "url": "https://arxiv.org/abs/2610.04406",
+          "abstract": "Safe robot control often requires combining long-horizon performance optimization with hard state and input constraints, but existing approaches tend to address this tradeoff partially. Sampling-based model predictive control (MPC) methods such as model predictive path integral (MPPI) are effective in handling nonlinear and nonconvex environments, yet their finite-sample rollouts and unconstrained weighted-average update can return an unsafe control. Deterministic nonlinear MPC can explicitly incorporate constraints, but its real-time safety and performance depends strongly on warm starts and local convergence. Hamilton--Jacobi reachability (HJR) provides rigorous safety certificates, but offline value-function computation remains practical only for reduced-order models. We propose ReSQ-MPPI, a reachability-informed generation--refinement architecture that combines these complementary strengths. An HJR value function computed offline for a reduced-order model guides online MPPI sampling toward safe, promising trajectory candidates. The MPPI solution is then refined by a small number of sequential quadratic programming (SQP) iterations in a full-order MPC problem. A key observation is that the standard MPPI inference step is an unconstrained weighted least-squares problem; ReSQ-MPPI replaces it with a constrained MPC refinement that recovers the MPPI update when it is feasible and minimally modifies it otherwise. Simulations in cluttered navigation and autonomous racing environments demonstrate that ReSQ-MPPI improves safety and performance over standalone MPPI, MPC, and reachability-filtered sampling-based control baselines.",
+          "subjects": []
+        },
+        {
+          "title": "HJ-Gauss: A Monte-Carlo HJ Reachability Scheme",
+          "authors": [
+            "Lekan P. Molu",
+            "Venkatraman Renganathan",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-05-18",
+          "citations": 0,
+          "arxiv_id": "2605.18566",
+          "paper_id": "40867d3474c9574111bff859a90e479da52fda41",
+          "url": "https://arxiv.org/abs/2605.18566",
+          "abstract": "Backward reachable sets or tubes (BRS/Ts), evaluated with grid-based level-set methods over viscous Hamilton-Jacobi (HJ) equations, furnish principled reachability certificates for learning-enabled control. However, these methods incur an $O(M^n)$ memory cost, where $M$ is the number of grid points for every $n$-state dimension, which has precluded their applications in high-dimensional physical phenomena. Towards scalable reachability analysis, we propose a frozen-coefficient Picard iterative Gaussian sampling scheme: with a Cole-Hopf-type transformation, the HJ PDE effectively reduces to a sequence of linear heat equations, whose values are then iteratively recovered via Gaussian heat-kernel expectations. In this sentiment, Monte Carlo roll-outs over Gaussian densities ultimately recover the (approximate) HJ value and its spatial gradient. Ours is a storage- and discretization-free algorithm whose memory footprint scales (for \\textit{i.i.d} samples, $N$) as $N\\cdot n$; we show that sampling is a polynomial power law in $N$ and provide a conditional linear convergence analysis to the \\textit{consistent} viscosity solution. Furthermore, we provide a quasilinearization defect per iteration between frozen coefficient samples to make our HJ sampling scheme tight. Our theoretical machinery is rigorously benchmarked on rocket launch and Dubins pursuit-evasion (P-E) games over Holm-Bonferroni-informed experiments: for a $45D$-multi-rocket launch P-E game, we find an \\textit{almost zero} Picard residual floor. Certifying the safety of \\textbf{$100,000$} European starlings (\\textit{sturnus vulgaris}) in murmurations over their collective value functions reveals vacuole nucleation, cordon formation, and flock splitting on the resulting BRT zero-levelset phase topology as predator attacks evolve , demonstrating the scalability of our approach to large-scale multi-agent systems.",
+          "subjects": []
+        },
+        {
+          "title": "Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection",
+          "authors": [
+            "Soo Won Seo",
+            "K. Lee",
+            "Hyung-Hoon Cho",
+            "Taein Son",
+            "Namhoon Cho",
+            "J. Choi"
+          ],
+          "year": 2026,
+          "date": "2026-04-02",
+          "citations": 2,
+          "arxiv_id": "2604.02071",
+          "paper_id": "08b5eb3ca9ba4f4d9e461025ceb9d335610313cc",
+          "url": "https://arxiv.org/abs/2604.02071",
+          "abstract": "Human-Object Interaction (HOI) detection aims to localize human-object pairs and classify their interactions from a single image, a task that demands strong visual understanding and nuanced contextual reasoning. Recent approaches have leveraged Vision-Language Models (VLMs) to introduce semantic priors, significantly improving HOI detection performance. However, existing methods often fail to fully capitalize on the diverse contextual cues distributed across the entire scene. To overcome these limitations, we propose the Instance-centric Context Mining Network (InCoM-Net)-a novel framework that effectively integrates rich semantic knowledge extracted from VLMs with instance-specific features produced by an object detector. This design enables deeper interaction reasoning by modeling relationships not only within each detected instance but also across instances and their surrounding scene context. InCoM-Net comprises two core components: Instancecentric Context Refinement (ICR), which separately extracts intra-instance, inter-instance, and global contextual cues from VLM-derived features, and Progressive Context Aggregation (ProCA), which iteratively fuses these multicontext features with instance-level detector features to support high-level HOI reasoning. Extensive experiments on the HICO-DET and V-COCO benchmarks show that InCoM-Net achieves state-of-the-art performance, surpassing previous HOI detection methods. Code is available at https://github.com/nowuss/InCoM-Net.",
+          "subjects": []
+        },
+        {
+          "title": "Time-to-Go Inversion Guidance for Field-of-View Limited Impact Angle and Time Control",
+          "authors": [
+            "Qiu-Ya Li",
+            "Peng-Yu Wang",
+            "Yan-Ning Guo",
+            "Namhoon Cho",
+            "Chang-Hun Lee"
+          ],
+          "year": 2026,
+          "date": "2026",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "e7d2dcb9e638c1378d68f0fc49afbc2261fba5e3",
+          "url": "https://www.semanticscholar.org/paper/e7d2dcb9e638c1378d68f0fc49afbc2261fba5e3",
+          "abstract": "This article presents a time-to-go inversion guidance approach that achieves the simultaneous control of impact time and angle under field-of-view (FOV) constraints. First, a 2-D FOV-limited impact angle control guidance (IACG) law is inversely derived from an explicit time-to-go function. Next, the proposed 2-D FOV-limited IACG law is extended to the 3-D scenario by decoupling the engagement geometry into flight and impact planes. The unique advantage of the 2-D and 3-D FOV-limited IACG laws is that they can offer exact time-to-go predictions in closed-form. Using this property, FOV-limited impact time and angle control guidance (ITACG) laws can be easily developed for both 2-D and 3-D scenarios. Compared with similar studies, the proposed ITACG laws based on the time-to-go inversion guidance approach do not require any linearized approximations or numerical iterations, and thus possess less control effort, reduced computational complexity, and improved stability under large impact-angle errors. Finally, the effectiveness and superiority of the proposed guidance laws are validated through extensive numerical simulations.",
+          "subjects": []
+        },
+        {
+          "title": "Dual-stage risk-aware predictive control system for terrain following using unmanned aircraft with rangefinders",
+          "authors": [
+            "Pol Padilla",
+            "Namhoon Cho",
+            "A. Tsourdos"
+          ],
+          "year": 2026,
+          "date": "2026",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "13ecb472127088f522ea9a2b5fb652ba00dfe8cf",
+          "url": "https://www.semanticscholar.org/paper/13ecb472127088f522ea9a2b5fb652ba00dfe8cf",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Hierarchical Vision Language Action Model Using Success and Failure Demonstrations",
+          "authors": [
+            "Jeongeun Park",
+            "Jihwan Yoon",
+            "Byungwoo Jeon",
+            "Juhan Park",
+            "Jin-Woo Shin",
+            "Namhoon Cho",
+            "Kyungjae Lee",
+            "Sangdoo Yun",
+            "Sungjoon Choi"
+          ],
+          "year": 2025,
+          "date": "2025-12-03",
+          "citations": 0,
+          "arxiv_id": "2512.03913",
+          "paper_id": "d9c628227a7d39fd6efbd8f762de50e8f38713cc",
+          "url": "https://arxiv.org/abs/2512.03913",
+          "abstract": "Prior Vision-Language-Action (VLA) models are typically trained on teleoperated successful demonstrations, while discarding numerous failed attempts that occur naturally during data collection. However, these failures encode where and how policies can be fragile, information that can be exploited to improve robustness. We address this problem by leveraging mixed-quality datasets to learn failure-aware reasoning at planning time. We introduce VINE, a hierarchical vision-language-action model that separates high-level reasoning (System 2) from low-level control (System 1) under a hierarchical reinforcement learning formalism, making failures usable as a structured learning signal rather than noisy supervision. System 2 performs feasibility-guided tree search over a 2D scene-graph abstraction: it proposes subgoal transitions, predicts success probabilities from both successes and failures, and prunes brittle branches before execution, effectively casting plan evaluation as feasibility scoring. The selected subgoal sequence is then passed to System 1, which executes low-level actions without modifying the agent's core skills. Trained entirely from offline teleoperation data, VINE integrates negative experience directly into the decision loop. Across challenging manipulation tasks, this approach consistently improves success rates and robustness, demonstrating that failure data is an essential resource for converting the broad competence of VLAs into robust execution.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian for Direct Construction of Safe Set from Trajectory Data",
+          "authors": [
+            "J. Choi",
+            "Christopher A. Strong",
+            "Koushil Sreenath",
+            "Namhoon Cho",
+            "C. Tomlin"
+          ],
+          "year": 2025,
+          "date": "2025-04-04",
+          "citations": 0,
+          "arxiv_id": "2504.03233",
+          "paper_id": "78e4fb9fb90edd1a9d15154491e7f2bb542d3c81",
+          "url": "https://arxiv.org/abs/2504.03233",
+          "abstract": "In continuous-time optimal control, evaluating the Hamiltonian requires solving a constrained optimization problem using the system’s dynamics model. Hamilton-Jacobi reachability analysis for safety verification has demonstrated practical utility only when efficient evaluation of the Hamiltonian over a large state-time grid is possible. In this study, we introduce the concept of a data-driven Hamiltonian (DDH), which circumvents the need for an explicit dynamics model by relying only on mild prior knowledge (e.g., Lipschitz constants), thus enabling the construction of reachable sets directly from trajectory data. Recognizing that the Hamiltonian is the optimal inner product between a given costate and realizable state velocities, the DDH estimates the Hamiltonian using the worstcase realization of the velocity field based on the observed state trajectory data. This formulation ensures a conservative approximation of the true Hamiltonian for uncertain dynamics. The reachable set computed based on the DDH is also ensured to be a conservative approximation of the true reachable set. Next, we propose a data-efficient safe experiment framework for gradual expansion of safe sets using the DDH. This is achieved by iteratively conducting experiments within the computed data-driven safe set and updating the set using newly collected trajectory data. To demonstrate the capabilities of our approach, we showcase its effectiveness in safe flight envelope expansion for a tiltrotor vehicle transitioning from near-hover to forward flight.",
+          "subjects": []
+        },
+        {
+          "title": "Command governor for impact-angle guidance to fast targets under field-of-view constraint",
+          "authors": [
+            "Seokwon Lee",
+            "Namhoon Cho",
+            "Youdan Kim"
+          ],
+          "year": 2025,
+          "date": "2025",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "9245daac994ea6e09c0e0d1f14a2a58e6df743db",
+          "url": "https://www.semanticscholar.org/paper/9245daac994ea6e09c0e0d1f14a2a58e6df743db",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Coverage Path Planning for Structural Inspections with UAV",
+          "authors": [
+            "Clément Laguerre",
+            "Hae-In Lee",
+            "Namhoon Cho",
+            "A. Tsourdos"
+          ],
+          "year": 2025,
+          "date": "2025",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "7875e70f638700cd9103234ce92d07a6acbf3ac0",
+          "url": "https://www.semanticscholar.org/paper/7875e70f638700cd9103234ce92d07a6acbf3ac0",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Generalized Time-to-Go Inversion Guidance with Impact Time and Angle Constraints",
+          "authors": [
+            "Peng-Yu Wang",
+            "Chang-Hun Lee",
+            "Namhoon Cho",
+            "B. Wie"
+          ],
+          "year": 2024,
+          "date": "2024-11-25",
+          "citations": 38,
+          "arxiv_id": null,
+          "paper_id": "0bfe5b4e61a91b57330161ccdf280043e400d17c",
+          "url": "https://www.semanticscholar.org/paper/0bfe5b4e61a91b57330161ccdf280043e400d17c",
+          "abstract": "A major challenge in homing guidance is that accurately predicting the time to go for missiles is generally difficult, which limits the practical application of a certain class of guidance laws with impact-time constraints or cooperative capabilities. To address this issue, a generalized method referred to as the time-to-go inversion guidance is presented, where the time to go is first specified as an explicit function and then the corresponding guidance law is inversely derived. By employing this new method, a variety of guidance laws and their globally accurate time-to-go solutions can be developed, regardless of whether the impact-angle constraint is considered or not. Different from all existing studies, the proposed method addresses the problem of time-to-go estimation without relying on any linearizing approximations or numerical iterations. To enhance the practicality of the proposed method, it is augmented with bias commands to result in either the impact time control guidance law or the impact time and angle control guidance law. Numerical simulation results demonstrate the higher accuracy, larger feasible solution region, and lower computational demand of the proposed guidance laws even for the missiles with nonconstant speeds.",
+          "subjects": []
+        },
+        {
+          "title": "Generalized Gaussian Temporal Difference Error For Uncertainty-aware Reinforcement Learning",
+          "authors": [
+            "Seyeon Kim",
+            "Joonhun Lee",
+            "Namhoon Cho",
+            "Sung-Jun Han",
+            "Seungeon Baek"
+          ],
+          "year": 2024,
+          "date": "2024-08-05",
+          "citations": 0,
+          "arxiv_id": "2408.02295",
+          "paper_id": "b144e242dd66405368838f04d3b3bed9c5f0f6b1",
+          "url": "https://arxiv.org/abs/2408.02295",
+          "abstract": "Conventional uncertainty-aware temporal difference (TD) learning often models TD errors as zero-mean Gaussian. This assumption can miss the heavy-tailed and heteroscedastic residuals induced by bootstrapping and exploration. We introduce a state-conditioned shape head based on the Generalized Gaussian Distribution (GGD) and use a numerically modified GGD loss as an online surrogate for nonstationary TD residuals. We distinguish two mathematical facts that are sometimes conflated: the exact GGD likelihood is normalized for every $\\beta>0$, whereas its exponential density kernel is positive definite for $\\beta\\in(0,2]$. We use the learned shape to construct a simple monotone weighting heuristic and propose Batch Inverse Error Variance (BIEV) regularization from the variance and sample excess kurtosis of ensemble TD errors. Across continuous and discrete control benchmarks, the shape-aware variants improve over Gaussian-based variants in several settings, although the gains are task- and regime-dependent.",
+          "subjects": []
+        },
+        {
+          "title": "Π-ORFit: One-Pass Learning with Bregman Projection",
+          "authors": [
+            "Namhoon Cho",
+            "Youngjae Min",
+            "Hyo-Sang Shin",
+            "Navid Azizan"
+          ],
+          "year": 2024,
+          "date": "2024-07-10",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "cf34af6c203d177a9f78f61f5bccb6bb14116bbf",
+          "url": "https://www.semanticscholar.org/paper/cf34af6c203d177a9f78f61f5bccb6bb14116bbf",
+          "abstract": "This paper delves into the problem of one-pass learning, where the objective is to train a model on each datapoint in a stream while maintaining performance on past data without retraining on them. An existing approach to this problem in the context of overparameterized (underdetermined) models is Orthogonal Recursive Fitting (ORFit), which fits every new data point while maintaining predictions on previous datapoints by ensuring that parameter updates are orthogonal to the directions that are critical for past data (i.e., the direction of gradient of the model output with respect to the parameters, for those data). For overparameterized linear models, when initialized at zero, ORFit obtains the parameter vector that perfectly fits the data and has the minimum $\\ell^{2}$ -norm, among the infinitely many perfectly fitting parameter vectors. To generalize this and gain control over the selection of desired parameters, in this paper, we introduce Projected Orthogonal Recursive Fitting (Π-ORFit). We begin by characterizing all parameters that can precisely fit data in general vector-output linear models, employing a formalism based on nullspace projector matrices. This framework yields an alternative derivation of ORFit. Building on this, we further extend ORFit to learn a desired parameter by incorporating a Bregman projection into the update rule. Importantly, we show that the resulting parameter minimizes the potential function that defines the Bregman projection at each update step, enabling the selection of a desired parameter among the (infinitely many) candidates consistent with the data. We provide numerical experiments that validate our analytical findings and underscore the practical significance of this generalized approach.",
+          "subjects": []
+        },
+        {
+          "title": "Recursive Least Squares with Log-Determinant Divergence Regularisation for Online Inertia Identification",
+          "authors": [
+            "Namhoon Cho",
+            "T. Lee",
+            "Hyo-Sang Shin"
+          ],
+          "year": 2024,
+          "date": "2024-05-13",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "2f3ba95fae8d27b7c87092ebead326c59f15714d",
+          "url": "https://www.semanticscholar.org/paper/2f3ba95fae8d27b7c87092ebead326c59f15714d",
+          "abstract": "This study presents a recursive algorithm for solving the regularised least squares problem for online identification of rigid body dynamic model parameters with emphasis on the physical consistency of estimated inertial parameters. One of the geometric approaches is to use a regulariser that represents how close the pseudo-inertia matrix is to a given reference on the feasible manifold in the regression problem. The proposed extension enables memory-efficient online learning in addition to the benefits of geometry-aware convex regularisation using the log-determinant divergence of the pseudo-inertia matrix. Also, the recursive version endows the estimator with the capability to deal with time-variation of parameters by introducing an optional forgetting mechanism. The characteristics of the recursive regularised least squares algorithm is demonstrated using the MIT Cheetah 3 leg swinging experiment dataset and compared to the existing batch optimisation method.",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Johannes Autenrieb",
@@ -3240,7 +2839,7 @@
           ],
           "year": 2021,
           "date": "2021-05-21",
-          "citations": 0,
+          "citations": 122,
           "arxiv_id": "2105.10241",
           "paper_id": "d1f651bafb24c630533acb198b2b4c14c75f1c18",
           "url": "https://arxiv.org/abs/2105.10241",
@@ -3283,7 +2882,7 @@
           ],
           "year": 2021,
           "date": "2021-05-21",
-          "citations": 0,
+          "citations": 122,
           "arxiv_id": "2105.10241",
           "paper_id": "d1f651bafb24c630533acb198b2b4c14c75f1c18",
           "url": "https://arxiv.org/abs/2105.10241",
@@ -3309,7 +2908,7 @@
           ],
           "year": 2022,
           "date": "2022-06-07",
-          "citations": 0,
+          "citations": 195,
           "arxiv_id": "2206.03568",
           "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
           "url": "https://arxiv.org/abs/2206.03568",
@@ -3356,7 +2955,7 @@
           ],
           "year": 2022,
           "date": "2022-06-07",
-          "citations": 0,
+          "citations": 195,
           "arxiv_id": "2206.03568",
           "paper_id": "21bcf99de4e99324375ba6a1b7dba3da64842146",
           "url": "https://arxiv.org/abs/2206.03568",
@@ -3487,7 +3086,360 @@
           ]
         }
       ],
-      []
+      [
+        {
+          "title": "Symbolic Planning and Control of Robot Motion Finding the Missing Pieces of Current Methods and Ideas",
+          "authors": [
+            "A. Bicchi",
+            "M. Egerstedt",
+            "Emilio Frazzoli",
+            "E. Klavins",
+            "George Pappas"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 15,
+          "arxiv_id": null,
+          "paper_id": "b279b8ef3728f9216a7a9515682189e288473a2d",
+          "url": "https://www.semanticscholar.org/paper/b279b8ef3728f9216a7a9515682189e288473a2d",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Controls as a Force for Good [President’s Message]",
+          "authors": [
+            "M. Egerstedt",
+            "A. Annaswamy"
+          ],
+          "year": 2023,
+          "date": "2023-10-01",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "092d32d0a7763ac2e705a8f3129326e665d74e30",
+          "url": "https://www.semanticscholar.org/paper/092d32d0a7763ac2e705a8f3129326e665d74e30",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Dr. Radhakishan Sohanlal Baheti, 1945–2021",
+          "authors": [
+            "A. Chakrabortty",
+            "A. Annaswamy",
+            "P. Khargonekar",
+            "S. Sastry",
+            "M. Egerstedt"
+          ],
+          "year": 2021,
+          "date": "2021-08-01",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "3c5ad5108b0a62560697e7236c1ff3d184e78491",
+          "url": "https://www.semanticscholar.org/paper/3c5ad5108b0a62560697e7236c1ff3d184e78491",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "A Resilient and Energy-Aware Task Allocation Framework for Heterogeneous Multirobot Systems",
+          "authors": [
+            "Gennaro Notomista",
+            "Siddharth Mayya",
+            "Yousef Emam",
+            "C. Kroninger",
+            "Addison W. Bohannon",
+            "S. Hutchinson",
+            "M. Egerstedt"
+          ],
+          "year": 2021,
+          "date": "2021-05-12",
+          "citations": 0,
+          "arxiv_id": "2105.05586",
+          "paper_id": "a233483862ea34bd1a5f10829c3a92b920587ef3",
+          "url": "https://arxiv.org/abs/2105.05586",
+          "abstract": "In the context of heterogeneous multirobot teams deployed for executing multiple tasks, this article develops an energy-aware framework for allocating tasks to robots in an online fashion. With a primary focus on long-duration autonomy applications, we opt for a survivability-focused approach. Toward this end, the task prioritization and execution—through which the allocation of tasks to robots is effectively realized—are encoded as constraints within an optimization problem aimed at minimizing the energy consumed by the robots at each point in time. In this context, an allocation is interpreted as a prioritization of a task over all others by each of the robots. Furthermore, we present a novel framework to represent the heterogeneous capabilities of the robots, by distinguishing between the features available on the robots and the capabilities enabled by these features. By embedding these descriptions within the optimization problem, we make the framework resilient to situations, where environmental conditions make certain features unsuitable to support a capability and when component failures on the robots occur. We demonstrate the efficacy and resilience of the proposed approach in a variety of use-case scenarios, consisting of simulations and real robot experiments.",
+          "subjects": []
+        },
+        {
+          "title": "Collision-Inclusive Trajectory Optimization for Free-Flying Spacecraft",
+          "authors": [
+            "Mark L. Mote",
+            "M. Egerstedt",
+            "E. Feron",
+            "Andrew Bylard",
+            "M. Pavone"
+          ],
+          "year": 2020,
+          "date": "2020-03-14",
+          "citations": 26,
+          "arxiv_id": null,
+          "paper_id": "283aaea60a629bbc411ca36be8a7db93135b2ae1",
+          "url": "https://www.semanticscholar.org/paper/283aaea60a629bbc411ca36be8a7db93135b2ae1",
+          "abstract": "Collisions may be harnessed as a way to improve the overall safety and navigational effectiveness of some spacecraft. However, leveraging this capability in autonomous platforms requires the abilit...",
+          "subjects": []
+        },
+        {
+          "title": "Adaptive Task Allocation for Heterogeneous Multi-Robot Teams with Evolving and Unknown Robot Capabilities",
+          "authors": [
+            "Yousef Emam",
+            "Siddharth Mayya",
+            "Gennaro Notomista",
+            "Addison W. Bohannon",
+            "M. Egerstedt"
+          ],
+          "year": 2020,
+          "date": "2020-03-06",
+          "citations": 60,
+          "arxiv_id": "2003.03344",
+          "paper_id": "98fdbddd32679a5fdb5624dfd869f951ee84e894",
+          "url": "https://arxiv.org/abs/2003.03344",
+          "abstract": "For multi-robot teams with heterogeneous capabilities, typical task allocation methods assign tasks to robots based on the suitability of the robots to perform certain tasks as well as the requirements of the task itself. However, in real-world deployments of robot teams, the suitability of a robot might be unknown prior to deployment, or might vary due to changing environmental conditions. This paper presents an adaptive task allocation and task execution framework which allows individual robots to prioritize among tasks while explicitly taking into account their efficacy at performing the tasks—the parameters of which might be unknown before deployment and/or might vary over time. Such a specialization parameter—encoding the effectiveness of a given robot towards a task—is updated on-the-fly, allowing our algorithm to reassign tasks among robots with the aim of executing them. The developed framework requires no explicit model of the changing environment or of the unknown robot capabilities—it only takes into account the progress made by the robots at completing the tasks. Simulations and experiments demonstrate the efficacy of the proposed approach during variations in environmental conditions and when robot capabilities are unknown before deployment.",
+          "subjects": []
+        },
+        {
+          "title": "The Robotarium: Globally Impactful Opportunities, Challenges, and Lessons Learned in Remote-Access, Distributed Control of Multirobot Systems",
+          "authors": [
+            "Sean Wilson",
+            "Paul Glotfelter",
+            "Li Wang",
+            "Siddharth Mayya",
+            "Gennaro Notomista",
+            "Mark L. Mote",
+            "M. Egerstedt"
+          ],
+          "year": 2020,
+          "date": "2020-01-15",
+          "citations": 260,
+          "arxiv_id": null,
+          "paper_id": "afc5defb20f310d9a0b5ec880a5ddc0f2b55644f",
+          "url": "https://www.semanticscholar.org/paper/afc5defb20f310d9a0b5ec880a5ddc0f2b55644f",
+          "abstract": "Distributed control has emerged as a major focus in the systems and controls area, with multiagent robotics playing a prominent role both as a canonical instantiation of a system, where control decisions must be made by individual nodes across an information-exchange network, and as a rich source of applications [1]-[5]. These applications include environmental monitoring [6], collective materials handling [7], construction [8], disaster response [9], and precision agriculture [10].",
+          "subjects": []
+        },
+        {
+          "title": "Correction",
+          "authors": [
+            "A. Chakrabortty",
+            "A. Annaswamy",
+            "P. Khargonekar",
+            "S. Sastry",
+            "M. Egerstedt"
+          ],
+          "year": 2019,
+          "date": "2019-01-02",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "2747c2c2d4e659ba742fb6594c9ef1b57926284c",
+          "url": "https://www.semanticscholar.org/paper/2747c2c2d4e659ba742fb6594c9ef1b57926284c",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Guest Editorial: Special section on “Foundations of resilience for networked robotic systems”",
+          "authors": [
+            "A. Prorok",
+            "Brian M. Sadler",
+            "M. Egerstedt",
+            "Vijay R. Kumar"
+          ],
+          "year": 2018,
+          "date": "2018-11-28",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "ed4be22d0b546f2d3f3ada23e133e6124dd94dc0",
+          "url": "https://www.semanticscholar.org/paper/ed4be22d0b546f2d3f3ada23e133e6124dd94dc0",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Multirobot Mixing via Braid Groups",
+          "authors": [
+            "Y. Díaz-Mercado",
+            "M. Egerstedt"
+          ],
+          "year": 2017,
+          "date": "2017-08-30",
+          "citations": 17,
+          "arxiv_id": null,
+          "paper_id": "0b8ff01ed2a4ac933b5b5add80267ff4c96c54d4",
+          "url": "https://www.semanticscholar.org/paper/0b8ff01ed2a4ac933b5b5add80267ff4c96c54d4",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "A Distributed Version of the Hungarian Method for Multirobot Assignment",
+          "authors": [
+            "Smriti Chopra",
+            "G. Notarstefano",
+            "Matthew Rice",
+            "M. Egerstedt"
+          ],
+          "year": 2017,
+          "date": "2017-05-23",
+          "citations": 0,
+          "arxiv_id": "1805.08712",
+          "paper_id": "8337b8fced87305b2858759692ab775739d4afb8",
+          "url": "https://arxiv.org/abs/1805.08712",
+          "abstract": "In this paper, we propose a distributed version of the Hungarian method to solve the well-known assignment problem. In the context of multirobot applications, all robots cooperatively compute a common assignment that optimizes a given global criterion (e.g., the total distance traveled) within a finite set of local computations and communications over a peer-to-peer network. As a motivating application, we consider a class of multirobot routing problems with “spatiotemporal” constraints, i.e., spatial targets that require servicing at particular time instants. As a means of demonstrating the theory developed in this paper, the robots cooperatively find online suboptimal routes by applying an iterative version of the proposed algorithm in a distributed and dynamic setting. As a concrete experimental test bed, we provide an interactive “multirobot orchestral” framework, in which a team of robots cooperatively plays a piece of music on a so-called orchestral floor.",
+          "subjects": []
+        },
+        {
+          "title": "Safety Barrier Certificates for Collisions-Free Multirobot Systems",
+          "authors": [
+            "Li Wang",
+            "A. Ames",
+            "M. Egerstedt"
+          ],
+          "year": 2017,
+          "date": "2017-02-15",
+          "citations": 946,
+          "arxiv_id": null,
+          "paper_id": "052d232a33bb5efade235f8b1b06a3db83eddf4e",
+          "url": "https://www.semanticscholar.org/paper/052d232a33bb5efade235f8b1b06a3db83eddf4e",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "The Robotarium: A remotely accessible swarm robotics research testbed",
+          "authors": [
+            "Daniel Pickem",
+            "Paul Glotfelter",
+            "Li Wang",
+            "Mark L. Mote",
+            "A. Ames",
+            "E. Feron",
+            "M. Egerstedt"
+          ],
+          "year": 2016,
+          "date": "2016-09-15",
+          "citations": 0,
+          "arxiv_id": "1609.04730",
+          "paper_id": "b8495ed03a0163f056fa372f55a52ec491cb2869",
+          "url": "https://arxiv.org/abs/1609.04730",
+          "abstract": "This paper describes the Robotarium — a remotely accessible, multi-robot research facility. The impetus behind the Robotarium is that multi-robot testbeds constitute an integral and essential part of the multi-robot research cycle, yet they are expensive, complex, and time-consuming to develop, operate, and maintain. These resource constraints, in turn, limit access for large groups of researchers and students, which is what the Robotarium is remedying by providing users with remote access to a state-of-the-art multi-robot test facility. This paper details the design and operation of the Robotarium and discusses the considerations one must take when making complex hardware remotely accessible. In particular, safety must be built into the system already at the design phase without overly constraining what coordinated control programs users can upload and execute, which calls for minimally invasive safety routines with provable performance guarantees.",
+          "subjects": []
+        },
+        {
+          "title": "Optimal Pesticide Scheduling in Precision Agriculture",
+          "authors": [
+            "Austin M. Jones",
+            "Usman Ali",
+            "M. Egerstedt"
+          ],
+          "year": 2016,
+          "date": "2016-04-11",
+          "citations": 14,
+          "arxiv_id": null,
+          "paper_id": "de7b26d4ca5668eb26fd7064089b62c1230efce6",
+          "url": "https://www.semanticscholar.org/paper/de7b26d4ca5668eb26fd7064089b62c1230efce6",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Safe, Remote-Access Swarm Robotics Research on the Robotarium",
+          "authors": [
+            "Daniel Pickem",
+            "Li Wang",
+            "Paul Glotfelter",
+            "Y. Díaz-Mercado",
+            "Mark L. Mote",
+            "A. Ames",
+            "E. Feron",
+            "M. Egerstedt"
+          ],
+          "year": 2016,
+          "date": "2016-04-03",
+          "citations": 36,
+          "arxiv_id": "1604.00640",
+          "paper_id": "c074edb70c8cf9814a56d231e1d3ee9ce4a797d7",
+          "url": "https://arxiv.org/abs/1604.00640",
+          "abstract": "This paper describes the development of the Robotarium -- a remotely accessible, multi-robot research facility. The impetus behind the Robotarium is that multi-robot testbeds constitute an integral and essential part of the multi-agent research cycle, yet they are expensive, complex, and time-consuming to develop, operate, and maintain. These resource constraints, in turn, limit access for large groups of researchers and students, which is what the Robotarium is remedying by providing users with remote access to a state-of-the-art multi-robot test facility. This paper details the design and operation of the Robotarium as well as connects these to the particular considerations one must take when making complex hardware remotely accessible. In particular, safety must be built in already at the design phase without overly constraining which coordinated control programs the users can upload and execute, which calls for minimally invasive safety routines with provable performance guarantees.",
+          "subjects": []
+        },
+        {
+          "title": "Correct-by-construction control synthesis for multi-robot mixing",
+          "authors": [
+            "Y. Díaz-Mercado",
+            "Austin M. Jones",
+            "Calin A. Belta",
+            "M. Egerstedt"
+          ],
+          "year": 2015,
+          "date": "2015-12-01",
+          "citations": 18,
+          "arxiv_id": null,
+          "paper_id": "a13c9e2edc501a2e631a13328b9eb36a641417ea",
+          "url": "https://www.semanticscholar.org/paper/a13c9e2edc501a2e631a13328b9eb36a641417ea",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Formation of Robust Multi-Agent Networks through Self-Organizing Random Regular Graphs",
+          "authors": [
+            "A. Y. Yazicioglu",
+            "M. Egerstedt",
+            "J. Shamma"
+          ],
+          "year": 2015,
+          "date": "2015-03-27",
+          "citations": 0,
+          "arxiv_id": "1503.08131",
+          "paper_id": "3ca21fb05a8db84a0d67628a8fb7773a11e5e50a",
+          "url": "https://arxiv.org/abs/1503.08131",
+          "abstract": "Multi-agent networks are often modeled as interaction graphs, where the nodes represent the agents and the edges denote some direct interactions. The robustness of a multi-agent network to perturbations such as failures, noise, or malicious attacks largely depends on the corresponding graph. In many applications, networks are desired to have well-connected interaction graphs with relatively small number of links. One family of such graphs is the random regular graphs. In this paper, we present a decentralized scheme for transforming any connected interaction graph with a possibly non-integer average degree of k into a connected random m-regular graph for some m E [k; k + 2]. Accordingly, the agents improve the robustness of the network while maintaining a similar number of links as the initial configuration by locally adding or removing some edges.",
+          "subjects": []
+        },
+        {
+          "title": "Set-valued protocols for almost consensus of multiagent systems with uncertain interagent communication",
+          "authors": [
+            "Teymur Sadikhov",
+            "W. Haddad",
+            "Rafal K. Goebel",
+            "M. Egerstedt"
+          ],
+          "year": 2014,
+          "date": "2014-06-04",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "350ca8db8e1a67f5b9a10d775f71a7ef3d53672f",
+          "url": "https://www.semanticscholar.org/paper/350ca8db8e1a67f5b9a10d775f71a7ef3d53672f",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "A separation signal for heterogeneous networks",
+          "authors": [
+            "J. de la Croix",
+            "M. Egerstedt"
+          ],
+          "year": 2013,
+          "date": "2013-10-01",
+          "citations": 5,
+          "arxiv_id": null,
+          "paper_id": "9def697824cc9d2b3811eea7c873cf5ca377d611",
+          "url": "https://www.semanticscholar.org/paper/9def697824cc9d2b3811eea7c873cf5ca377d611",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Multi-process control software for HUBO2 Plus robot",
+          "authors": [
+            "Michael X. Grey",
+            "Neil T. Dantam",
+            "Daniel M. Lofaro",
+            "Aaron F. Bobick",
+            "M. Egerstedt",
+            "P. Oh",
+            "Mike Stilman"
+          ],
+          "year": 2013,
+          "date": "2013-04-01",
+          "citations": 15,
+          "arxiv_id": null,
+          "paper_id": "8e521369ba5eca0911692a2f57b680b072c61e21",
+          "url": "https://www.semanticscholar.org/paper/8e521369ba5eca0911692a2f57b680b072c61e21",
+          "abstract": "Humanoid robots require greater software reliability than traditional mechatronic systems if they are to perform useful tasks in typical human-oriented environments. This paper covers a software architecture which distributes the load of computation and control tasks over multiple processes, enabling fail-safes within the software. These fail-safes ensure that unexpected crashes or latency do not produce damaging behavior in the robot. The distribution also offers benefits for future software development by making the architecture modular and extensible. Utilizing a low-latency inter-process communication protocol (Ach), processes are able to communicate with high control frequencies. The key motivation of this software architecture is to provide a practical framework for safe and reliable humanoid robot software development. The authors test and verify this framework on a HUBO2 Plus humanoid robot.",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Jun Zeng",
@@ -3501,7 +3453,7 @@
           ],
           "year": 2021,
           "date": "2021-09-25",
-          "citations": 130,
+          "citations": 0,
           "arxiv_id": "2109.12313",
           "paper_id": "d9a7ef6bb3c2a4bd8f7bb6b832a55c6bbf0039fc",
           "url": "https://arxiv.org/abs/2109.12313",
@@ -3538,41 +3490,6 @@
     [
       "J. Breeden",
       [
-        {
-          "title": "Advances in the Theory of Control Barrier Functions: Addressing practical challenges in safe control synthesis for autonomous and robotic systems",
-          "authors": [
-            "Kunal Garg",
-            "James Usevitch",
-            "J. Breeden",
-            "Mitchell Black",
-            "Devansh R. Agrawal",
-            "Hardik Parwana",
-            "Dimitra Panagou"
-          ],
-          "year": 2024,
-          "date": "2024",
-          "citations": 65,
-          "arxiv_id": null,
-          "paper_id": "a534a8d98fc64732fe0d52a021cb23e2276079be",
-          "url": "https://www.semanticscholar.org/paper/a534a8d98fc64732fe0d52a021cb23e2276079be",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Compositions of Multiple Control Barrier Functions Under Input Constraints",
-          "authors": [
-            "J. Breeden",
-            "Dimitra Panagou"
-          ],
-          "year": 2022,
-          "date": "2022-10-04",
-          "citations": 0,
-          "arxiv_id": "2210.01354",
-          "paper_id": "1e9c3bd10fd7eb7d93335471850c764b42752702",
-          "url": "https://arxiv.org/abs/2210.01354",
-          "abstract": "This paper presents a methodology for ensuring that the composition of multiple Control Barrier Functions (CBFs) always leads to feasible conditions on the control input, even in the presence of input constraints. In the case of a system subject to a single constraint function, there exist many methods to generate a CBF that ensures constraint satisfaction. However, when there are multiple constraint functions, the problem of finding and tuning one or more CBFs becomes more challenging, especially in the presence of input constraints. This paper addresses this challenge by providing tools to 1) decouple the design of multiple CBFs, so that a CBF can be designed for each constraint function independently of other constraints, and 2) ensure that the set composed from all the CBFs together is a viability domain. Thus, a quadratic program subject to all the CBFs simultaneously is always feasible. The utility of this methodology is then demonstrated in simulation for a nonlinear orientation control system.",
-          "subjects": []
-        },
         {
           "title": "Robust Control Barrier Functions under High Relative Degree and Input Constraints for Satellite Trajectories",
           "authors": [
@@ -3611,319 +3528,7 @@
           ]
         }
       ],
-      [
-        {
-          "title": "The evolution of goals in AI agents",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2025,
-          "date": "2025-03-05",
-          "citations": 2,
-          "arxiv_id": null,
-          "paper_id": "3fffb571f663152ac7b5754d65c5b5710c4fa681",
-          "url": "https://www.semanticscholar.org/paper/3fffb571f663152ac7b5754d65c5b5710c4fa681",
-          "abstract": "Forced evolution has been proposed as a possible path to developing artificial general intelligence. For practical reasons, self-replicating robots are being proposed for missions where direct manufacture could be prohibitive or as a cost-effective means to maintain a stable working population of robots. If self-replication occurs in a harsh (i.e. selective) environment, the forces of evolution may distort the originally programmed objectives. Via millions of simulations of AI agents with nematode-level neural networks, this research explores the consequences of allowing replication in a hostile and competitive environment. As the selection pressures are tuned, the evolution of their neural networks and corresponding behavioral changes are tracked. As a consequence of these simulations, agents with multi-layer neural networks trained simply to retrieve resources, consume needed resources, and evade obstacles evolve behaviors that look like evasion of hostile overseers, the intended murder of enemies, and cannibalism of other agents. These simulations are intended to directly address safety concerns around creating self-replicating AI agents or robots. As designers, if we allow replication under selection pressure, regardless of initial designs, we risk allowing the emergence of unintended strategies. One solution to preventing evolution could be to enable AI agents with continuous backup– immortality.",
-          "subjects": []
-        },
-        {
-          "title": "An Age–Period–Cohort Framework for Profit and Profit Volatility Modeling",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2024,
-          "date": "2024-05-07",
-          "citations": 1,
-          "arxiv_id": null,
-          "paper_id": "8c80957d7e8412876c289e7d0e56b828448ead8f",
-          "url": "https://www.semanticscholar.org/paper/8c80957d7e8412876c289e7d0e56b828448ead8f",
-          "abstract": "The greatest source of failure in portfolio analytics is not individual models that perform poorly, but rather an inability to integrate models quantitatively across management functions. The separable components of age–period–cohort models provide a framework for integrated credit risk modeling across an organization. Using a panel data structure, credit risk scores can be integrated with an APC framework using either logistic regression or machine learning. Such APC scores for default, payoff, and other key rates fit naturally into forward-looking cash flow estimates. Given an economic scenario, every applicant at the time of origination can be assigned profit and profit volatility estimates so that underwriting can truly be account-level. This process optimizes the most fallible part of underwriting, which is setting cutoff scores and assigning loan pricing and terms. This article provides a summary of applications of APC models across portfolio management roles, with a description of how to create the models to be directly integrated. As a consequence, cash flow calculations are available for each account, and cutoff scores can be set directly from portfolio financial targets.",
-          "subjects": []
-        },
-        {
-          "title": "How heterogeneous wine lots result in a price discount relative to homogeneous lots",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2023,
-          "date": "2023-08-08",
-          "citations": 3,
-          "arxiv_id": null,
-          "paper_id": "ca6b154071c71c23d40372a9bed4f38ebab2adb8",
-          "url": "https://www.semanticscholar.org/paper/ca6b154071c71c23d40372a9bed4f38ebab2adb8",
-          "abstract": "\nPurpose\nThe purpose of this study is to determine whether the fine wine market is efficient between homogeneous lots and heterogeneous lots.\n\n\nDesign/methodology/approach\nAuction price data for homogeneous (or solid) lots of fine wines was analyzed to create price prediction models. Those models were used to predict the expected auction price for the bottles within heterogeneous lots. Lastly, models were created to explain and predict the differences between expected and realized prices for heterogenous wine lots.\n\n\nFindings\nThe results show that large inefficiencies exist. The more complex and expensive the heterogeneous lot, the greater the discount relative to what would have been realized if the bottles had been sold individually. This discount can exceed 50% of the expected auction price.\n\n\nPractical implications\nHeterogeneous lots may arise as a practical requirement from the auction house. Restaurant buyers probably have little interest in such lots because of the inclusion of wines the restaurant will be unable to sell. Collectors may be uniquely positioned to benefit from this price discount.\n\n\nOriginality/value\nThese results are unique in the literature, because the price dynamics of heterogeneous (or mixed) lots of fine wines have not previously been studied.\n",
-          "subjects": []
-        },
-        {
-          "title": "Macroeconomic Adverse Selection in Machine Learning Models of Credit Risk †",
-          "authors": [
-            "J. Breeden",
-            "Yevgeniya Leonova"
-          ],
-          "year": 2023,
-          "date": "2023-07-24",
-          "citations": 3,
-          "arxiv_id": null,
-          "paper_id": "5b296988b913211b7e72c3b85920c468315a157e",
-          "url": "https://www.semanticscholar.org/paper/5b296988b913211b7e72c3b85920c468315a157e",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Stabilizing machine learning models with Age-Period-Cohort inputs for scoring and stress testing",
-          "authors": [
-            "J. Breeden",
-            "Yevgeniya Leonova"
-          ],
-          "year": 2023,
-          "date": "2023-06-08",
-          "citations": 6,
-          "arxiv_id": null,
-          "paper_id": "59cf5dafd83c788ab2f74b7eabcf1e642908b5f5",
-          "url": "https://www.semanticscholar.org/paper/59cf5dafd83c788ab2f74b7eabcf1e642908b5f5",
-          "abstract": "Machine learning models have been used extensively for credit scoring, but the architectures employed suffer from a significant loss in accuracy out-of-sample and out-of-time. Further, the most common architectures do not effectively integrate economic scenarios to enable stress testing, cash flow, or yield estimation. The present research demonstrates that providing lifecycle and environment functions from Age-Period-Cohort analysis can significantly improve out-of-sample and out-of-time performance as well as enabling the model's use in both scoring and stress testing applications. This method is demonstrated for behavior scoring where account delinquency is one of the provided inputs, because behavior scoring has historically presented the most difficulties for combining credit scoring and stress testing. Our method works well in both origination and behavior scoring. The results are also compared to multihorizon survival models, which share the same architectural design with Age-Period-Cohort inputs and coefficients that vary with forecast horizon, but using a logistic regression estimation of the model. The analysis was performed on 30-year prime conforming US mortgage data. Nonlinear problems involving large amounts of alternate data are best at highlighting the advantages of machine learning. Data from Fannie Mae and Freddie Mac is not such a test case, but it serves the purpose of comparing these methods with and without Age-Period-Cohort inputs. In order to make a fair comparison, all models are given a panel structure where each account is observed monthly to determine default or non-default.",
-          "subjects": []
-        },
-        {
-          "title": "A survey of machine learning in credit risk",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2021,
-          "date": "2021",
-          "citations": 7,
-          "arxiv_id": null,
-          "paper_id": "39b5a521094045750ad6db588279650d4a145bc2",
-          "url": "https://www.semanticscholar.org/paper/39b5a521094045750ad6db588279650d4a145bc2",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Multihorizon discrete time survival models",
-          "authors": [
-            "J. Breeden",
-            "J. Crook"
-          ],
-          "year": 2020,
-          "date": "2020-08-07",
-          "citations": 15,
-          "arxiv_id": null,
-          "paper_id": "535e02ef9cc1eb0fce57688e93cba9158cd03e36",
-          "url": "https://www.semanticscholar.org/paper/535e02ef9cc1eb0fce57688e93cba9158cd03e36",
-          "abstract": "Abstract The new accounting standards of CECL for the US and IFRS 9 elsewhere require predictions of lifetime losses for loans. The use of roll rates, state transition and “vintage” models has been proposed and indeed are used by practitioners. The first two methods are relatively more accurate for predictions of up to one year, because they include lagged delinquency as a predictor, whereas “vintage” models are more accurate for predictions for longer periods, but not short periods because they omit delinquency as a predictor variable. In this paper we propose the use of survival models that include lagged delinquency as a covariate and show, using a large sample of 30 year mortgages, that the proposed method is more accurate than any of the other three methods for both short-term and long-term predictions of the probability of delinquency. We experiment extensively to find the appropriate lagging structure for the delinquency term. The results provide a new method to make lifetime loss predictions, as required by CECL and IFRS 9 Stage 2.",
-          "subjects": []
-        },
-        {
-          "title": "Survey of Machine Learning in Credit Risk",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2020,
-          "date": "2020-05-30",
-          "citations": 48,
-          "arxiv_id": null,
-          "paper_id": "0e856cb67f8d9558d83bb353b3fd5a0be3efecb7",
-          "url": "https://www.semanticscholar.org/paper/0e856cb67f8d9558d83bb353b3fd5a0be3efecb7",
-          "abstract": "Machine learning algorithms have come to dominate some industries. After decades of resistance from examiners and auditors, machine learning is now moving from the research desk to the application stack for credit scoring and a range of other applications in credit risk. This migration is not without novel risks and challenges. Much of the research is now shifting from how best to make the models to how best to use the models in a regulatory-compliant business context. \n \nThis article seeks to survey the impressively broad range of machine learning methods and application areas for credit risk. In the process of that survey, we create a taxonomy to think about how different machine learning components are matched to create specific algorithms. The reasons for where machine learning succeeds over simple linear methods is explored through a specific lending example. Throughout, we highlight open questions, ideas for improvements, and a framework for thinking about how to choose the best machine learning method for a specific problem.",
-          "subjects": []
-        },
-        {
-          "title": "The Lunar IceCube EM-1 Mission: Prospecting the Moon for Water Ice",
-          "authors": [
-            "B. Malphrus",
-            "K. Brown",
-            "Jose M. Garcia",
-            "Charles D. Conner",
-            "J. Kruth",
-            "M. Combs",
-            "N. Fite",
-            "Sean McNeil",
-            "Sarah Wilczweski",
-            "Kennedy Haught",
-            "A. Zucherman",
-            "P. Clark",
-            "K. Angkasa",
-            "Nathaniel Richard",
-            "T. Hurford",
-            "D. Folta",
-            "C. Brambora",
-            "R. Macdowall",
-            "P. Mason",
-            "S. Hur-Diaz",
-            "J. Breeden",
-            "Robert Nakamura",
-            "Andres Martinez",
-            "M. Tsay"
-          ],
-          "year": 2019,
-          "date": "2019-04-01",
-          "citations": 34,
-          "arxiv_id": null,
-          "paper_id": "8e68c6700514a49abe7a6c71deb8ba49f052c349",
-          "url": "https://www.semanticscholar.org/paper/8e68c6700514a49abe7a6c71deb8ba49f052c349",
-          "abstract": "Lunar IceCube is a NASA nanosatellite mission designed to prospect, locate, and measure volumes and composition of water ice deposits and other volatiles on the Moon in support of future exploitation by robots and human explorers. Lunar IceCube is one of several public -private partnerships selected under NASA's Next Space Technologies for Exploration Partnerships Broad Agency Announcement for the development of advanced exploration systems. Among the first small satellites planned to explore deep space, Lunar IceCube, along with the 12 other Exploration Mission One (EM -1) missions will help lay a foundation for future small-scale planetary missions. In addition to providing useful scientific data, Lunar IceCube will help inform NASA's strategy for sending humans farther into the solar system.",
-          "subjects": []
-        },
-        {
-          "title": "Catching a ride: using hypervelocity stars for interstellar and intergalactic travel",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2018,
-          "date": "2018-05-16",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "46095ead3bf92713a30a644a5fe1943418d20658",
-          "url": "https://www.semanticscholar.org/paper/46095ead3bf92713a30a644a5fe1943418d20658",
-          "abstract": "Traveling to another star always involves accelerating enough mass to provide habitat, energy, and resources for those who would make the journey. Previous work1,2 looked at how chaotic orbits of a binary asteroid passing near our sun might in very rare occasions provide all of this “for free”. A similar process may be operating continuously in the galactic core and around other black holes whereby binary stars interact with the central black hole. Via a chaotic trajectory, one of those stars may be accelerated to extreme velocity. As a massive, high velocity energy source, might these hypervelocity stars (HVS) serve as a galactic transport system? Most research into hypervelocity stars (HVSs) focuses on studying their properties in order to learn more about the properties of the galactic core. However, these objects should be very interesting to those interested in the search for extraterrestrial intelligence (SETI). No known HVS are near our solar system, gravitationally speaking, which is a very good thing for the stability of our system. Consequently, we also cannot consider them as a useful means of interstellar or intergalactic travel until we have achieved the ability to travel hundreds of light-years from our home system. Nevertheless, other more advanced species may have the ability to use HSVs as a means of travel. In the following sections we will discuss the properties of HVSs, their suitability for interstellar or intergalactic travel, and their feasibility as planetary and SETI search targets. Hypervelocity stars (HVS) were first predicted by Hills3 and then discovered by Brown et al.4 The pace of discovery of HVS candidates has increased in recent years.5‒11 Their name comes from the fact that these stars are traveling at or near galactic escape velocity with the most extreme cases exceeding 1000km/s. Recent surveys have shown a surplus of such stars with velocities greater than 350km/s in the stellar velocity distribution for our galaxy,12 suggesting a different mechanism for attaining velocity from the rest of the stellar distribution.",
-          "subjects": []
-        },
-        {
-          "title": "Solutions to specification errors in stress testing models",
-          "authors": [
-            "J. Breeden",
-            "L. Thomas"
-          ],
-          "year": 2016,
-          "date": "2016-01-13",
-          "citations": 9,
-          "arxiv_id": null,
-          "paper_id": "de08b95cbb2aba67fc7e3c1c30cc94cf90985e05",
-          "url": "https://www.semanticscholar.org/paper/de08b95cbb2aba67fc7e3c1c30cc94cf90985e05",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Monte Carlo scenario generation for retail loan portfolios",
-          "authors": [
-            "J. Breeden",
-            "David T. Ingram"
-          ],
-          "year": 2010,
-          "date": "2010-03-01",
-          "citations": 12,
-          "arxiv_id": null,
-          "paper_id": "a68ada9ec5f2c167a7913150acce9b34bc7c3720",
-          "url": "https://www.semanticscholar.org/paper/a68ada9ec5f2c167a7913150acce9b34bc7c3720",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Stress-testing retail loan portfolios with dual-time dynamics",
-          "authors": [
-            "J. Breeden",
-            "L. Thomas",
-            "John J. McDonald"
-          ],
-          "year": 2008,
-          "date": "2008-06-22",
-          "citations": 19,
-          "arxiv_id": null,
-          "paper_id": "f0af110da65f587748988ec567765b69fe9baffb",
-          "url": "https://www.semanticscholar.org/paper/f0af110da65f587748988ec567765b69fe9baffb",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Validation of stress testing models",
-          "authors": [
-            "J. Breeden"
-          ],
-          "year": 2008,
-          "date": "2008",
-          "citations": 5,
-          "arxiv_id": null,
-          "paper_id": "a569c52e4e6db82e47dd29123fcc846f742cccb3",
-          "url": "https://www.semanticscholar.org/paper/a569c52e4e6db82e47dd29123fcc846f742cccb3",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Mars Global Surveyor and Mars Odyssey - Relay Satellites for the Mars Exploration Rover Mission",
-          "authors": [
-            "P. Esposito",
-            "R. Bhat",
-            "S. Demcak",
-            "S. Ardalan",
-            "J. Breeden",
-            "C. Helfrich",
-            "D. Jefferson",
-            "J. Stauch"
-          ],
-          "year": 2004,
-          "date": "2004-08-16",
-          "citations": 4,
-          "arxiv_id": null,
-          "paper_id": "2a45a3978d80de993cd38ea19ed7dfe5de504e52",
-          "url": "https://www.semanticscholar.org/paper/2a45a3978d80de993cd38ea19ed7dfe5de504e52",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Rendezvous options and dynamics for Mars sample return mission",
-          "authors": [
-            "C. Ocampo",
-            "J. Guinn",
-            "J. Breeden"
-          ],
-          "year": 2002,
-          "date": "2002",
-          "citations": 8,
-          "arxiv_id": null,
-          "paper_id": "c25c0e8370d16980ba0f5fd7fcc1f9706c9f8aa5",
-          "url": "https://www.semanticscholar.org/paper/c25c0e8370d16980ba0f5fd7fcc1f9706c9f8aa5",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Reconstructing equations of motion from experimental data with unobserved variables.",
-          "authors": [
-            "J. Breeden",
-            "A. Hubler"
-          ],
-          "year": 1990,
-          "date": "1990-11-15",
-          "citations": 88,
-          "arxiv_id": null,
-          "paper_id": "5391895677ce8e91b0c6c173e4fd986d71a49754",
-          "url": "https://www.semanticscholar.org/paper/5391895677ce8e91b0c6c173e4fd986d71a49754",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Thermal conductivity measurements and predictions for biological fluids and tissues",
-          "authors": [
-            "H. Poppendiek",
-            "R. Randall",
-            "J. Breeden",
-            "J. E. Chambers",
-            "J. Murphy"
-          ],
-          "year": 1967,
-          "date": "1967",
-          "citations": 132,
-          "arxiv_id": null,
-          "paper_id": "dad569513b3509e94e4bd1a69581503986b7542d",
-          "url": "https://www.semanticscholar.org/paper/dad569513b3509e94e4bd1a69581503986b7542d",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Improving the accuracy of a rapid technique of plasma hemoglobin measurement.",
-          "authors": [
-            "G. Hody",
-            "J. Breeden"
-          ],
-          "year": 1965,
-          "date": "1965",
-          "citations": 3,
-          "arxiv_id": null,
-          "paper_id": "195438d22998e38f0f4b7c547f7a7082cf002c80",
-          "url": "https://www.semanticscholar.org/paper/195438d22998e38f0f4b7c547f7a7082cf002c80",
-          "abstract": "",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Dimitra Panagou",
