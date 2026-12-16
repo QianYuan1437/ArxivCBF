@@ -26,7 +26,7 @@
       ],
       "year": 2024,
       "date": "2024-01-25",
-      "citations": 122,
+      "citations": 0,
       "arxiv_id": "2401.14554",
       "paper_id": "8f4857384e0573e45e74154704fc89468ab17988",
       "url": "https://arxiv.org/abs/2401.14554",
@@ -108,7 +108,7 @@
       ],
       "year": 2022,
       "date": "2022-09-18",
-      "citations": 0,
+      "citations": 184,
       "arxiv_id": "2209.08539",
       "paper_id": "c75841c3223bac648fbf347072e38aa3373278b8",
       "url": "https://arxiv.org/abs/2209.08539",
@@ -329,6 +329,23 @@
     }
   ],
   "latest": [
+    {
+      "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+      "authors": [
+        "Xiaoyu Luo",
+        "Berrydal Moshe",
+        "Ricardo de Castro"
+      ],
+      "date": "2026-12-15",
+      "citations": 0,
+      "arxiv_id": "2612.25131v1",
+      "url": "https://arxiv.org/abs/2612.25131v1",
+      "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+      "subjects": [
+        "eess.SY",
+        "math.OC"
+      ]
+    },
     {
       "title": "Amortized Nonlinear Model Predictive Control with High-Order Control Barrier Function Safety",
       "authors": [
@@ -1037,7 +1054,7 @@
         "Seung-Hyun Kong"
       ],
       "date": "2026-11-17",
-      "citations": 1,
+      "citations": 0,
       "arxiv_id": "2611.22927v1",
       "url": "https://arxiv.org/abs/2611.22927v1",
       "abstract": "Drifting, the deliberate control of a vehicle at large sideslip angles, is relevant to both motorsport and recovery from unexpected oversteer. Existing autonomous drifting methods typically determine drift intensity through predefined reference trajectories, optimization objectives, or learned policy rewards, rather than accepting a desired sideslip angle as an explicit input. We propose, to the best of our knowledge, the first generative drift trajectory planner explicitly conditioned on a requested peak sideslip angle. A conditional flow matching model is trained on demonstrated drift laps with hindsight-derived sideslip labels and refined through reinforcement fine-tuning. A control barrier function (CBF) correction is then applied to satisfy model-based road, tire friction, and actuator constraints at the planning waypoints. In closed-loop experiments in the racing simulator Assetto Corsa, a nonlinear model predictive controller tracks the generated plans for six requested sideslip angles from 20 deg to 45 deg, with 30 laps (approximately 75 km) per request. The median peak sideslip angle measured across drift-corner passes follows the requested angle, with a mean absolute error of 1.2 deg across the six conditions. Ablation experiments show that reinforcement fine-tuning improves conditioning accuracy, while CBF correction substantially reduces off-road and spin events.",
@@ -1179,22 +1196,6 @@
       "subjects": [
         "eess.SY",
         "cs.RO"
-      ]
-    },
-    {
-      "title": "Successive Convexification in Learned World Models for Safe Offline Planning",
-      "authors": [
-        "Samuel Younger"
-      ],
-      "date": "2026-11-14",
-      "citations": 0,
-      "arxiv_id": "2611.19466v1",
-      "url": "https://arxiv.org/abs/2611.19466v1",
-      "abstract": "World models learned from offline data allow an agent to plan without further interaction with the environment, but the sampling-based planners used with them handle safety constraints only by scoring or rejecting sampled action sequences. We instead pose safe planning in the latent space of a learned world model as a successive convex program (SCP), in which a learned discrete-time control barrier function is imposed as a constraint at every step of the horizon. SCP requires smooth dynamics, so we build the networks from smoothed MaxMin activations and spectrally normalised layers, and bound the resulting linearisation error in terms of the Lipschitz bound and the smoothing width. As SCP is a local method, we start it from a sampled plan. On two Safety-Gymnasium navigation tasks with offline data, this planner has fewer violations than MPPI and CEM drawing 128 times as many samples at equal wall-clock time in our main comparison, though not significantly, and earns greater return at longer horizons, and is much safer than SCP without a sampled start. SCP converged more often on Lipschitz-bounded models. Unlike sampling, it also reports at each step whether its plan is a feasible, first-order optimal KKT point of the planning problem in the model, or that no feasible plan was found nearby. Our implementation is publicly available at https://github.com/youngers2006/scwm.",
-      "subjects": [
-        "cs.LG",
-        "cs.RO",
-        "eess.SY"
       ]
     }
   ],
@@ -1358,6 +1359,45 @@
           ]
         },
         {
+          "title": "BarrierNet: Differentiable Control Barrier Functions for Learning of Safe Robot Control",
+          "authors": [
+            "Wei Xiao",
+            "Tsun-Hsuan Wang",
+            "Ramin M. Hasani",
+            "Makram Chahine",
+            "Alexander Amini",
+            "Xiao Li",
+            "D. Rus"
+          ],
+          "year": 2023,
+          "date": "2023-06-01",
+          "citations": 220,
+          "arxiv_id": null,
+          "paper_id": "cf3dce880144b2a9cb827317420a308be9b5625f",
+          "url": "https://www.semanticscholar.org/paper/cf3dce880144b2a9cb827317420a308be9b5625f",
+          "abstract": "Many safety-critical applications of neural networks, such as robotic control, require safety guarantees. This article introduces a method for ensuring the safety of learned models for control using differentiable control barrier functions (dCBFs). dCBFs are end-to-end trainable and guarantee safety. They improve over classical control barrier functions (CBFs), which are usually overly conservative. Our dCBF solution relaxes the CBF definitions by: 1) using environmental dependencies; 2) embedding them into differentiable quadratic programs. These novel safety layers are called a BarrierNet. They can be used in conjunction with any neural network-based controller. They are trained by gradient descent. With BarrierNet, the safety constraints of a neural controller become adaptable to changing environments. We evaluate BarrierNet on the following several problems: 1) robot traffic merging; 2) robot navigation in 2-D and 3-D spaces; 3) end-to-end vision-based autonomous driving in a sim-to-real environment and in physical experiments; 4) demonstrate their effectiveness compared to state-of-the-art approaches.",
+          "subjects": []
+        },
+        {
+          "title": "SafeDiffuser: Safe Planning with Diffusion Probabilistic Models",
+          "authors": [
+            "Wei Xiao",
+            "Tsun-Hsuan Wang",
+            "Chuang Gan",
+            "Ramin M. Hasani",
+            "Mathias Lechner",
+            "D. Rus"
+          ],
+          "year": 2023,
+          "date": "2023-05-31",
+          "citations": 0,
+          "arxiv_id": "2306.00148",
+          "paper_id": "0b6eea72dcbe3257cac62afb0db9ec28505ede0b",
+          "url": "https://arxiv.org/abs/2306.00148",
+          "abstract": "Diffusion model-based approaches have shown promise in data-driven planning, but there are no safety guarantees, thus making it hard to be applied for safety-critical applications. To address these challenges, we propose a new method, called SafeDiffuser, to ensure diffusion probabilistic models satisfy specifications by using a class of control barrier functions. The key idea of our approach is to embed the proposed finite-time diffusion invariance into the denoising diffusion procedure, which enables trustworthy diffusion data generation. Moreover, we demonstrate that our finite-time diffusion invariance method through generative models not only maintains generalization performance but also creates robustness in safe data generation. We test our method on a series of safe planning tasks, including maze path generation, legged robot locomotion, and 3D space manipulation, with results showing the advantages of robustness and guarantees over vanilla diffusion models.",
+          "subjects": []
+        },
+        {
           "title": "High-Order Control Barrier Functions",
           "authors": [
             "Wei Xiao",
@@ -1371,9 +1411,622 @@
           "url": "https://www.semanticscholar.org/paper/5cd269d0aa2fad218d39dacdd380ebb9244b88c5",
           "abstract": "We approach the problem of stabilizing a dynamical system while optimizing a cost and satisfying safety constraints and control limitations. For (nonlinear) affine control systems and quadratic costs, it has been shown that control barrier functions (CBFs) guaranteeing safety and control Lyapunov functions (CLFs) enforcing convergence can be used to (conservatively) reduce the optimal control problem to a sequence of quadratic programs (QPs). Existing works in this category have two main limitations. First, with one exception, they are based on the assumption that the relative degree of the system with respect to a function enforcing a safety constraint is one. Second, the QPs can easily become infeasible, in particular for problems with many safety constraints and tight control limitations. We propose high-order CBFs (HOCBFs), which can accommodate systems of arbitrary relative degrees. For each safety constraint, by using Lyapunov-like conditions, we construct a set of controls that renders the intersection of a set of sets forward invariant, which implies the satisfaction of the original constraint. We formulate optimal control problems with constraints given by HOCBF and CLF, and propose two methods—the penalty method and the parameterization method—to address the feasibility problem. Finally, we show how our methodology can be extended for safe navigation in unknown environments with long-term feasibility. We illustrate the proposed framework on adaptive cruise control and robot control problems.",
           "subjects": []
+        },
+        {
+          "title": "Adaptive Control Barrier Functions",
+          "authors": [
+            "Wei Xiao",
+            "Calin A. Belta",
+            "C. Cassandras"
+          ],
+          "year": 2021,
+          "date": "2021-04-21",
+          "citations": 224,
+          "arxiv_id": null,
+          "paper_id": "41a6c164d9dce17fa308c89370531803132d34e7",
+          "url": "https://www.semanticscholar.org/paper/41a6c164d9dce17fa308c89370531803132d34e7",
+          "abstract": "It has been shown that optimizing quadratic costs while stabilizing affine control systems to desired (sets of) states subject to state and control constraints can be reduced to a sequence of quadratic programs (QPs) by using control barrier functions (CBFs) and control Lyapunov functions (CLFs). In this article, we introduce adaptive CBFs (aCBFs) that can accommodate time-varying control bounds and noise in the system dynamics while also guaranteeing the feasibility of the QPs if the original quadratic cost optimization problem itself is feasible, which is a challenging problem in current approaches. We propose two different types of aCBFs: parameter-adaptive CBF (PACBF) and relaxation-adaptive CBF (RACBF). Central to aCBFs is the introduction of appropriate time-varying functions to modify the definition of a common CBF. These time-varying functions are treated as high-order CBFs with their own auxiliary dynamics, which are stabilized by CLFs. We demonstrate the advantages of using aCBFs over the existing CBF techniques by applying both the PACBF-based method and the RACBF-based method to a cruise control problem with time-varying road conditions and noise in the system dynamics, and compare their relative performance.",
+          "subjects": []
+        },
+        {
+          "title": "Rule-based optimal control for autonomous driving",
+          "authors": [
+            "Wei Xiao",
+            "Noushin Mehdipour",
+            "Anne Collin",
+            "A. Bin-Nun",
+            "Emilio Frazzoli",
+            "Radboud Duintjer Tebbens",
+            "Calin A. Belta"
+          ],
+          "year": 2021,
+          "date": "2021-01-14",
+          "citations": 0,
+          "arxiv_id": "2101.05709",
+          "paper_id": "dd01f665fd7a4d09bf821e5075ac0b9e2c404e8e",
+          "url": "https://arxiv.org/abs/2101.05709",
+          "abstract": "We develop optimal control strategies for Autonomous Vehicles (AVs) that are required to meet complex specifications imposed by traffic laws and cultural expectations of reasonable driving behavior. We formulate these specifications as rules, and specify their priorities by constructing a priority structure, called Total ORder over eQuivalence classes (TORQ). We propose a recursive framework, in which the satisfaction of the rules in the priority structure are iteratively relaxed based on their priorities. Central to this framework is an optimal control problem, where convergence to desired states is achieved using Control Lyapunov Functions (CLFs), and safety is enforced through Control Barrier Functions (CBFs). We also show how the proposed framework can be used for after-the-fact, pass/fail evaluation of trajectories - a given trajectory is rejected if we can find a controller producing a trajectory that leads to less violation of the rule priority structure. We present case studies with multiple driving scenarios to demonstrate the effectiveness of the proposed framework.",
+          "subjects": []
+        },
+        {
+          "title": "Sufficient Conditions for Feasibility of Optimal Control Problems Using Control Barrier Functions",
+          "authors": [
+            "Wei Xiao",
+            "Calin A. Belta",
+            "C. Cassandras"
+          ],
+          "year": 2020,
+          "date": "2020-11-16",
+          "citations": 0,
+          "arxiv_id": "2011.08248",
+          "paper_id": "d7e9d6f35b974576885e2ea9b4616f3364812e0d",
+          "url": "https://arxiv.org/abs/2011.08248",
+          "abstract": "It has been shown that satisfying state and control constraints while optimizing quadratic costs subject to desired (sets of) state convergence for affine control systems can be reduced to a sequence of quadratic programs (QPs) by using Control Barrier Functions (CBFs) and Control Lyapunov Functions (CLFs). One of the main challenges in this approach is ensuring the feasibility of these QPs, especially under tight control bounds and safety constraints of high relative degree. In this paper, we provide sufficient conditions for guranteed feasibility. The sufficient conditions are captured by a single constraint that is enforced by a CBF, which is added to the QPs such that their feasibility is always guaranteed. The additional constraint is designed to be always compatible with the existing constraints, therefore, it cannot make a feasible set of constraints infeasible - it can only increase the overall feasibility. We illustrate the effectiveness of the proposed approach on an adaptive cruise control problem.",
+          "subjects": []
+        },
+        {
+          "title": "Bridging the Gap between Optimal Trajectory Planning and Safety-Critical Control with Applications to Autonomous Vehicles",
+          "authors": [
+            "Wei Xiao",
+            "C. Cassandras",
+            "Calin A. Belta"
+          ],
+          "year": 2020,
+          "date": "2020-08-17",
+          "citations": 0,
+          "arxiv_id": "2008.07632",
+          "paper_id": "0c13840172cc23c7de650bd50f39954ae3fb8d3e",
+          "url": "https://arxiv.org/abs/2008.07632",
+          "abstract": "We address the problem of optimizing the performance of a dynamic system while satisfying hard safety constraints at all times. Implementing an optimal control solution is limited by the computational cost required to derive it in real time, especially when constraints become active, as well as the need to rely on simple linear dynamics, simple objective functions, and ignoring noise. The recently proposed Control Barrier Function (CBF) method may be used for safety-critical control at the expense of sub-optimal performance. In this paper, we develop a real-time control framework that combines optimal trajectories generated through optimal control with the computationally efficient CBF method providing safety guarantees. We use Hamiltonian analysis to obtain a tractable optimal solution for a linear or linearized system, then employ High Order CBFs (HOCBFs) and Control Lyapunov Functions (CLFs) to account for constraints with arbitrary relative degrees and to track the optimal state, respectively. We further show how to deal with noise in arbitrary relative degree systems. The proposed framework is then applied to the optimal traffic merging problem for Connected and Automated Vehicles (CAVs) where the objective is to jointly minimize the travel time and energy consumption of each CAV subject to speed, acceleration, and speed-dependent safety constraints. In addition, when considering more complex objective functions, nonlinear dynamics and passenger comfort requirements for which analytical optimal control solutions are unavailable, we adapt the HOCBF method to such problems. Simulation examples are included to compare the performance of the proposed framework to optimal solutions (when available) and to a baseline provided by human-driven vehicles with results showing significant improvements in all metrics.",
+          "subjects": []
+        },
+        {
+          "title": "Decentralized merging control in traffic networks: a control barrier function approach",
+          "authors": [
+            "Wei Xiao",
+            "Calin A. Belta",
+            "C. Cassandras"
+          ],
+          "year": 2019,
+          "date": "2019-04-16",
+          "citations": 47,
+          "arxiv_id": null,
+          "paper_id": "be27815994fcb50a4dc8c027f38e1eb03d2c80b8",
+          "url": "https://www.semanticscholar.org/paper/be27815994fcb50a4dc8c027f38e1eb03d2c80b8",
+          "abstract": "In this paper, we aim to optimize the process of Connected and Automated Vehicles (CAVs) merging at a traffic intersection while guaranteeing the state, control and safety constraints. We decompose the task of automatic merging for all the CAVs in a control zone around a merging point into same-lane safety constraints and different-lane safe merging, and implement these requirements using control barrier functions (CBFs). We consider two main objectives. First, to minimize travel time, we make the CAVs reach the road maximum speed with exponentially stabilizing control Lyapunov functions (CLF). Second, we penalize energy consumption as a cost in an optimization problem. We then decompose the merging problem into decentralized subproblems formulated as a sequence of quadratic programs (QP), which are solved in real time. Our simulations and comparisons show that the method proposed here outperforms ad hoc controllers used in traffic system simulators and provides comparable results to the optimal control solution of the merging problem in earlier work.",
+          "subjects": []
+        },
+        {
+          "title": "Control Barrier Functions for Systems with High Relative Degree",
+          "authors": [
+            "Wei Xiao",
+            "Calin A. Belta"
+          ],
+          "year": 2019,
+          "date": "2019-03-12",
+          "citations": 0,
+          "arxiv_id": "1903.04706",
+          "paper_id": "220908593c4bf729041989905ea86ceea2de27d7",
+          "url": "https://arxiv.org/abs/1903.04706",
+          "abstract": "This paper extends control barrier functions (CBFs) to high order control barrier functions (HOCBFs) that can be used for high relative degree constraints. The proposed HOCBFs are more general than recently proposed (exponential) HOCBFs. We introduce high order barrier functions (HOBFs), and show that their satisfaction of Lyapunov-like conditions implies the forward invariance of the intersection of a series of sets. We then introduce HOCBF, and show that any control input that satisfies the HOCBF constraint renders the intersection of a series of sets forward invariant. We formulate optimal control problems with constraints given by HOCBF and control Lyapunov functions (CLF), and provide a promising method to address the conflict between HOCBF constraints and control limitations by penalizing the class $\\mathcal{K}$ functions. We illustrate the proposed method on an adaptive cruise control problem.",
+          "subjects": []
         }
       ],
-      []
+      [
+        {
+          "title": "Tourist Loyalty in Intangible Cultural Heritage Tourism: The Roles of Perceived Attributes, Involvement, and Cultural Identity",
+          "authors": [
+            "Wei Xiao",
+            "Bowen Yu",
+            "Han-Yue Zhang"
+          ],
+          "year": 2025,
+          "date": "2025-09-07",
+          "citations": 26,
+          "arxiv_id": null,
+          "paper_id": "e29959d3a4c389e5295a24e9a56ead8fef265b68",
+          "url": "https://www.semanticscholar.org/paper/e29959d3a4c389e5295a24e9a56ead8fef265b68",
+          "abstract": "Intangible cultural heritage (ICH) is an evolving repository of collective meaning; however, many ICH destinations face threats from over-commercialization and homogenization, which weaken authentic transmission and visitor engagement. Drawing on the Stimulus–Organism–Response (S-O-R) framework and a cultural identity perspective, this study examines how two stimulus sets—ICH attributes (perceived authenticity, vitality) and tourism involvement (cognitive, behavioral)—influence tourist loyalty, with experiential value as a mediator and cultural identity as a moderator. 385 valid online survey responses were analyzed using structural equation modeling and moderated mediation tests. Results show that perceived authenticity and vitality each exert significant positive effects on loyalty, and higher cognitive and behavioral involvement similarly strengthens loyalty. Experiential value partially mediates the effects of ICH attributes and involvement on loyalty. Cultural identity positively moderates several pathways; notably, when cultural identity is high, experiential value no longer mediates the link between tourism involvement and loyalty. These findings advance understanding of visitor-centered authenticity in living ICH contexts and offer guidance for destination managers seeking to build engaging, identity-sensitive heritage experiences.",
+          "subjects": []
+        },
+        {
+          "title": "Foundation models and intelligent decision-making: Progress, challenges, and perspectives",
+          "authors": [
+            "Jincai Huang",
+            "Yong-Jun Xu",
+            "Qi Wang",
+            "Qi Cheems Wang",
+            "Xingxing Liang",
+            "Fei Wang",
+            "Zhao Zhang",
+            "Wei Wei",
+            "Bo-Xuan Zhang",
+            "Li-Bo Huang",
+            "Jing Chang",
+            "Lian-Tao Ma",
+            "T. Ma",
+            "Yuxuan Liang",
+            "Jie Zhang",
+            "Jian Guo",
+            "Xuhui Jiang",
+            "Xinxin Fan",
+            "Zhu-Lin An",
+            "Ting-Ting Li",
+            "Xue-Fei Li",
+            "Zezhi Shao",
+            "Tang-Wen Qian",
+            "Tao Sun",
+            "Bo-Yu Diao",
+            "Chuan-Guang Yang",
+            "Chenqing Yu",
+            "Yiqing Wu",
+            "Meng-Xian Li",
+            "Haifeng Zhang",
+            "Yong-Cheng Zeng",
+            "Zhi-Cheng Zhang",
+            "Zheng-Qiu Zhu",
+            "Yi-Qin Lv",
+            "Aming Li",
+            "Xu Chen",
+            "Bo An",
+            "Wei Xiao",
+            "Chenguang Bai",
+            "Yu-Xing Mao",
+            "Zhi-Gang Yin",
+            "Sheng Gui",
+            "Wen-Tao Su",
+            "Ying Zhu",
+            "Jun-Yi Gao",
+            "Xin-Yu He",
+            "Yizhou Li",
+            "Guangyin Jin",
+            "Xiang Ao",
+            "Xue-Hao Zhai",
+            "Hao-Ran Tan",
+            "Li-Jun Yun",
+            "Hongquan Shi",
+            "Jun Li",
+            "Chang-Jun Fan",
+            "Kuihua Huang",
+            "E. Harrison",
+            "Victor C. M. Leung",
+            "Si-Hang Qiu",
+            "Yan-Jie Dong",
+            "Xiao-Long Zheng",
+            "Gang Wang",
+            "Yu Zheng",
+            "Yuan-Zhuo Wang",
+            "Jia-Feng Guo",
+            "Lizhe Wang",
+            "Xue-Qi Cheng",
+            "Yao-Nan Wang",
+            "Shanlin Yang",
+            "Meng-Ying Fu",
+            "Ai-Guo Fei"
+          ],
+          "year": 2025,
+          "date": "2025-05-01",
+          "citations": 138,
+          "arxiv_id": null,
+          "paper_id": "060617252126279a1ebac3e10237430ae484f97a",
+          "url": "https://www.semanticscholar.org/paper/060617252126279a1ebac3e10237430ae484f97a",
+          "abstract": "Intelligent decision-making (IDM) is a cornerstone of artificial intelligence (AI) designed to automate or augment decision processes. Modern IDM paradigms integrate advanced frameworks to enable intelligent agents to make effective and adaptive choices and decompose complex tasks into manageable steps, such as AI agents and high-level reinforcement learning. Recent advances in multimodal foundation-based approaches unify diverse input modalities—such as vision, language, and sensory data—into a cohesive decision-making process. Foundation models (FMs) have become pivotal in science and industry, transforming decision-making and research capabilities. Their large-scale, multimodal data-processing abilities foster adaptability and interdisciplinary breakthroughs across fields such as healthcare, life sciences, and education. This survey examines IDM’s evolution, advanced paradigms with FMs and their transformative impact on decision-making across diverse scientific and industrial domains, highlighting the challenges and opportunities in building efficient, adaptive, and ethical decision systems.",
+          "subjects": []
+        },
+        {
+          "title": "Rethinking LLM Uncertainty: A Multi-Agent Approach to Estimating Black-Box Model Uncertainty",
+          "authors": [
+            "Yu Feng",
+            "Phu Mon Htut",
+            "Zheng Qi",
+            "Wei Xiao",
+            "Manuel Mager",
+            "Nikolaos Pappas",
+            "Kishaloy Halder",
+            "Yang Li",
+            "Yassine Benajiba",
+            "Dan Roth"
+          ],
+          "year": 2024,
+          "date": "2024-12-12",
+          "citations": 0,
+          "arxiv_id": "2412.09572",
+          "paper_id": "85ea184dbf72dbc0a09ea126f6e0368bebeaef18",
+          "url": "https://arxiv.org/abs/2412.09572",
+          "abstract": "Quantifying uncertainty in black-box LLMs is vital for reliable responses and scalable oversight. Existing methods, which gauge a model's uncertainty through evaluating self-consistency in responses to the target query, can be misleading: an LLM may confidently provide an incorrect answer to a target query, yet give a confident and accurate answer to that same target query when answering a knowledge-preserving perturbation of the query. We systematically analyze the model behaviors and demonstrate that this discrepancy stems from suboptimal retrieval of parametric knowledge, often due to contextual biases that prevent consistent access to stored knowledge. We then introduce DiverseAgentEntropy, a novel, theoretically-grounded method employing multi-agent interaction across diverse query variations for uncertainty estimation of black-box LLMs. This approach more accurately assesses an LLM's true uncertainty and improves hallucination detection, outperforming existing self-consistency based techniques.",
+          "subjects": []
+        },
+        {
+          "title": "The transcription factor TGA2 orchestrates salicylic acid signal to regulate cold-induced proline accumulation in Citrus.",
+          "authors": [
+            "Wei Xiao",
+            "Yang Zhang",
+            "Yue Wang",
+            "Yi-Ke Zeng",
+            "Xiang-Ming Shang",
+            "Lin Meng",
+            "Yu Zhang",
+            "Tian Fang",
+            "P. Xiao",
+            "Jing Qu",
+            "Yi-Lei Wang",
+            "Min Wang",
+            "Chun-Long Li",
+            "Ji-Hong Liu"
+          ],
+          "year": 2024,
+          "date": "2024-12-05",
+          "citations": 44,
+          "arxiv_id": null,
+          "paper_id": "7bbae9b60cd985d59ae514cefc61aae321cef533",
+          "url": "https://www.semanticscholar.org/paper/7bbae9b60cd985d59ae514cefc61aae321cef533",
+          "abstract": "Plants subjected to cold stress have been observed to accumulate proline, but the underlying regulatory mechanism remains to be elucidated. In this study, we identified a pyrroline-5-carboxylate synthetase (P5CS)-encoding gene (CtrP5CS1) from trifoliate orange (Citrus trifoliata L.), a cold-hardy citrus species, as a critical gene for cold-induced proline accumulation. CtrTGA2 bound directly to the TGACG motif of the CtrP5CS1 promoter and activated its expression. Moreover, CtrTGA2 functioned positively in cold tolerance via modulation of proline synthesis by regulating CtrP5CS1 expression. Up-regulation of CtrP5CS1 and CtrTGA2 under cold stress was dependent on salicylic acid (SA) biosynthesis. CtrTGA2 directly regulated the expression of CtrICS1, a gene encoding isochorismate synthase (ICS) involved in SA biosynthesis, forming a positive feedback loop to intensify the CtrTGA2-mediated transcriptional activation of CtrP5CS1. The cold-induced SA receptor NONEXPRESSOR OF PATHOGENESIS-RELATED GENES3 (CtrNPR3) interacted with CtrTGA2 to inhibit its transcriptional activation activity; however, the inhibition was released by SA. Our results uncover the CtrTGA2-CtrP5CS1/CtrICS1 regulatory module that orchestrates the SA signal to regulate proline synthesis, giving important insights into the transcriptional mechanism underlying proline accumulation in plants under cold stress.",
+          "subjects": []
+        },
+        {
+          "title": "Transcriptome and metabolome atlas reveals contributions of sphingosine and chlorogenic acid to cold tolerance in Citrus.",
+          "authors": [
+            "P. Xiao",
+            "Jing Qu",
+            "Yue Wang",
+            "Tian Fang",
+            "Wei Xiao",
+            "Yi-Lei Wang",
+            "Yu Zhang",
+            "Madiha Khan",
+            "Qi-Yu Chen",
+            "Xiao-Yong Xu",
+            "Chun-Long Li",
+            "Ji-Hong Liu"
+          ],
+          "year": 2024,
+          "date": "2024-06-14",
+          "citations": 57,
+          "arxiv_id": null,
+          "paper_id": "81a80b0ead04f4a1b95399a5f3fd366138b9deb9",
+          "url": "https://www.semanticscholar.org/paper/81a80b0ead04f4a1b95399a5f3fd366138b9deb9",
+          "abstract": "Citrus is one of the most important fruit crop genera in the world, but many Citrus species are vulnerable to cold stress. Ichang papeda (Citrus ichangensis), a cold-hardy citrus species, holds great potential for identifying valuable metabolites that are critical for cold tolerance in Citrus. However, the metabolic changes and underlying mechanisms that regulate Ichang papeda cold tolerance remain largely unknown. In this study, we compared the metabolomes and transcriptomes of Ichang papeda and HB pummelo (Citrus grandis 'Hirado Buntan', a cold-sensitive species) to explore the critical metabolites and genes responsible for cold tolerance. Metabolomic analyses led to the identification of common and genotype-specific metabolites, consistent with transcriptomic alterations. Compared to HB pummelo under cold stress, Ichang papeda accumulated more sugars, flavonoids, and unsaturated fatty acids, which are well-characterized metabolites involved in stress responses. Interestingly, sphingosine and chlorogenic acid substantially accumulated only in Ichang papeda. Knockdown of CiSPT (C. ichangensis serine palmitoyltransferase) and CiHCT2 (C. ichangensis hydroxycinnamoyl-CoA: shikimate hydroxycinnamoyltransferase2), two genes involved in sphingosine and chlorogenic acid biosynthesis, dramatically decreased endogenous sphingosine and chlorogenic acid levels, respectively. This reduction in sphingosine and chlorogenic acid notably compromised the cold tolerance of Ichang papeda, whereas exogenous application of these metabolites increased plant cold tolerance. Taken together, our findings indicate that greater accumulation of a spectrum of metabolites, particularly sphingosine and chlorogenic acid, promotes cold tolerance in cold-tolerant citrus species. These findings broaden our understanding of plant metabolic alterations in response to cold stress and provide valuable targets that can be manipulated to improve Citrus cold tolerance.",
+          "subjects": []
+        },
+        {
+          "title": "The Universal Super Cation-Conductivity in Multiple-cation Mixed Chloride Solid-State Electrolytes.",
+          "authors": [
+            "Xiao-Na Li",
+            "Yang Xu",
+            "Chang-Tai Zhao",
+            "Duo-Jie Wu",
+            "Li-Min Wang",
+            "M. Zheng",
+            "Xu Han",
+            "Si-Meng Zhang",
+            "Jun-Yi Yue",
+            "Bi-Wei Xiao",
+            "Wei Xiao",
+            "Li-Gen Wang",
+            "Tao Mei",
+            "M. Gu",
+            "Jian-Wen Liang",
+            "X. Sun"
+          ],
+          "year": 2023,
+          "date": "2023-10-06",
+          "citations": 99,
+          "arxiv_id": null,
+          "paper_id": "059f83b2dafea0100249ff10941f72558be2314c",
+          "url": "https://www.semanticscholar.org/paper/059f83b2dafea0100249ff10941f72558be2314c",
+          "abstract": "As exciting candidates for next-generation energy storage, all-solid-state lithium batteries (ASSLBs) are highly dependent on advanced solid-state electrolytes (SSEs). Here, using cost-effective LaCl3 and CeCl3 lattice (UCl3-type structure) as the host and further combined with a multiple-cation mixed strategy, we report a series of UCl3-type SSEs with high room-temperature ionic conductivities over 10-3 S cm-1 and good compatibility with high-voltage oxide cathodes. The intrinsic large-size hexagonal one-dimensional channels and highly disordered amorphous phase induced by multi-metal cation species are believed to trigger fast multiple ionic conductions of Li+, Na+, K+, Cu+, and Ag+. The UCl3-type SSEs enable a stable prototype ASSLB capable of over 3000 cycles and high reversibility at -30 °C. Further exploration of the brand-new multiple-cation mixed chlorides is likely to lead to the development of advanced halide SSEs suitable for ASSLBs with high energy density.",
+          "subjects": []
+        },
+        {
+          "title": "A movable unshielded magnetocardiography system",
+          "authors": [
+            "Wei Xiao",
+            "Chenxi Sun",
+            "Liang Shen",
+            "Yu-Long Feng",
+            "Menglong Liu",
+            "Yulong Wu",
+            "Xi-Yu Liu",
+            "Teng Wu",
+            "Xiang Peng",
+            "Hong Guo"
+          ],
+          "year": 2023,
+          "date": "2023-03-01",
+          "citations": 116,
+          "arxiv_id": null,
+          "paper_id": "4d6fabd84f00ef73e5bceecc3bc36252a7b06c54",
+          "url": "https://www.semanticscholar.org/paper/4d6fabd84f00ef73e5bceecc3bc36252a7b06c54",
+          "abstract": "Magnetocardiography (MCG), which uses high-sensitivity magnetometers to record magnetic field signals generated by electrical activity in the heart, is a noninvasive method for evaluating heart diseases such as arrhythmia and ischemia. The MCG measurements usually require the participant keeping still in a magnetically shielded room due to the immovable sensor and noisy external environments. These requirements limit MCG applications, such as exercise MCG tests and long-term MCG observations, which are useful for early detections of heart diseases. Here, we introduce a movable MCG system that can clearly record MCG signals of freely behaving participants in an unshielded environment. On the basis of optically pumped magnetometers with a sensitivity of 140 fT/Hz1/2, we successfully demonstrated the resting MCG and the exercise MCG tests. Our method is promising to realize a practical movable multichannel unshielded MCG system that nearly sets no limits to participants and brings another kind of insight into the medical diagnosis of heart disease.",
+          "subjects": []
+        },
+        {
+          "title": "High‐speed shear dispersion of\n MWCNTs\n assisted by\n PVP\n in water and its effective combination with wet‐mixing technology for\n NR\n /\n MWCNTs\n nanocomposites",
+          "authors": [
+            "Wei Xiao",
+            "Shengtao Yu",
+            "Xujia Cao",
+            "Kaiyu Su",
+            "Qing-Long Qu",
+            "Yijing Tan",
+            "F. Zhao",
+            "Shuai Zhao",
+            "Guangfa Zhang",
+            "Ai-Lin Gao",
+            "Jian Cui",
+            "Ye-Hai Yan"
+          ],
+          "year": 2022,
+          "date": "2022-04-14",
+          "citations": 19,
+          "arxiv_id": null,
+          "paper_id": "966d1f86c7a7e70fca9c4e4819153408f868901c",
+          "url": "https://www.semanticscholar.org/paper/966d1f86c7a7e70fca9c4e4819153408f868901c",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "LncRNA-mediated DNA methylation: an emerging mechanism in cancer and beyond",
+          "authors": [
+            "Wanxu Huang",
+            "Hua Li",
+            "Qingsong Yu",
+            "Wei Xiao",
+            "D. Wang"
+          ],
+          "year": 2022,
+          "date": "2022-03-15",
+          "citations": 195,
+          "arxiv_id": null,
+          "paper_id": "9398460ec2ef3fe209f36563f807813832f80206",
+          "url": "https://www.semanticscholar.org/paper/9398460ec2ef3fe209f36563f807813832f80206",
+          "abstract": "DNA methylation is one of the most important epigenetic mechanisms to regulate gene expression, which is highly dynamic during development and specifically maintained in somatic cells. Aberrant DNA methylation patterns are strongly associated with human diseases including cancer. How are the cell-specific DNA methylation patterns established or disturbed is a pivotal question in developmental biology and cancer epigenetics. Currently, compelling evidence has emerged that long non-coding RNA (lncRNA) mediates DNA methylation in both physiological and pathological conditions. In this review, we provide an overview of the current understanding of lncRNA-mediated DNA methylation, with emphasis on the roles of this mechanism in cancer, which to the best of our knowledge, has not been systematically summarized. In addition, we also discuss the potential clinical applications of this mechanism in RNA-targeting drug development.",
+          "subjects": []
+        },
+        {
+          "title": "Toll-like receptor 4 (TLR4) inhibitors: Current research and prospective.",
+          "authors": [
+            "Yongsheng Zhang",
+            "Xinjie Liang",
+            "Xue-Fei Bao",
+            "Wei Xiao",
+            "Guo-Liang Chen"
+          ],
+          "year": 2022,
+          "date": "2022-03-01",
+          "citations": 293,
+          "arxiv_id": null,
+          "paper_id": "a55a85a64ffbc5ad7d695832f71516f65d4fe26c",
+          "url": "https://www.semanticscholar.org/paper/a55a85a64ffbc5ad7d695832f71516f65d4fe26c",
+          "abstract": "Toll-like receptor 4 (TLR4), a member of the Toll-like receptor (TLR) family, is involved in innate immunity and mediates inflammatory responses by recognizing lipopolysaccharide (LPS) or bacterial endotoxins. Hyperactivation of TLR4 triggers the production of various inflammatory factors, which are associated with the development of a variety of diseases, such as sepsis, endotoxemia, acute lung injury, rheumatoid arthritis, and cardiovascular diseases. And anti-inflammatory potential of TLR4 inhibitors have been validated. In this review, we discuss TLR4 inhibitors that can bind directly to TLR4 or the TLR4/MD2 complex, and provide a brief introduction to compounds that can downregulate the expression of TLR4. We focused on the possible modes by which the TLR4 inhibitors bind to the TLR4 or TLR4/MD2 complex. Three compounds targeting TLR4 have entered clinical trials, but unfortunately, two of them have been discontinued due to poor efficacy. Therefore, the discovery of effective small molecular compounds is the main research focus for TLR4 inhibitor design. In this review, by summarizing results from molecular dynamics simulation and molecular docking, we found that the Arg241 residue of TLR4 and the Tyr102, Ser120, and Lys122 residues of MD2 are involved in the binding of antagonistic ligands to the TLR4/MD2 complex; this is useful information for structure-based TLR4 inhibitor design.",
+          "subjects": []
+        },
+        {
+          "title": "High-fidelity multi-physics coupling study on advanced heat pipe reactor",
+          "authors": [
+            "Wei Xiao",
+            "Xiang-Yue Li",
+            "Peijie Li",
+            "Teng-Fei Zhang",
+            "Xiao-Jing Liu"
+          ],
+          "year": 2022,
+          "date": "2022-01-01",
+          "citations": 60,
+          "arxiv_id": null,
+          "paper_id": "d83434a40f738e27601029f8aad32ce897679f4c",
+          "url": "https://www.semanticscholar.org/paper/d83434a40f738e27601029f8aad32ce897679f4c",
+          "abstract": "Abstract The advanced heat pipe cooled reactor is a potential candidate to generate nuclear power for space exploration, and exhibits strong neutron leakage and complicated multi-physics coupled effects. Traditional numerical methods based on single-field simulations do not adequately describe these interactive physical phenomena. It is thus necessary to apply high-fidelity multi-physics coupling simulations for the analysis and design of heat pipe reactors. In this work, a three-dimensional high-fidelity neutronics-thermo-elasticity multi-physics coupling code is developed for the heat pipe reactor, Kilowatt Reactor Using Stirling TechnologY (KRUSTY), based on the Monte Carlo method and the finite element method. The code combines existing open-source codes (OpenMC, Nektar++, SfePy) and implements the functional expansion tally method to perform data mapping between the Monte Carlo and the finite element method solver. An on-the-fly convergence criterion dedicated to the functional expansion tally method is developed based on statistical uncertainties and the L 2 norm. This new criterion is shown to be unconditionally stable with various statistical uncertainties. Using the coupling code, high-fidelity coupling simulations are performed under different steady-state conditions, which provide insights to the physical phenomena of the reactor. The coupling results present same trends as the previous KRUSTY simulation, and illustrate that the feedback from thermal expansion is critical for capturing the negative reactivity feedback. The heat pipe analysis shows that a sufficient heat-removing margin for heat pipe failure accidents is guaranteed. The depletion coupling result shows that the burn-up effects are negligible for the reactor.",
+          "subjects": []
+        },
+        {
+          "title": "Organic matter accumulation mechanism and characteristics in marine-continental transitional shale: A case study of the upper Permian Longtan Formation from the Well F5 in Sichuan Basin, China",
+          "authors": [
+            "Kai Yang",
+            "Bing-Wu Zhang",
+            "Yong-Jun Yao",
+            "Hongyu Yang",
+            "Haiquan Zhang",
+            "Wei Xiao",
+            "Yan Wang"
+          ],
+          "year": 2022,
+          "date": "2022-01-01",
+          "citations": 36,
+          "arxiv_id": null,
+          "paper_id": "40b80d0925529ac9eca6c243001141603e2e88da",
+          "url": "https://www.semanticscholar.org/paper/40b80d0925529ac9eca6c243001141603e2e88da",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Lifelong Pretraining: Continually Adapting Language Models to Emerging Corpora",
+          "authors": [
+            "Xisen Jin",
+            "Dejiao Zhang",
+            "Heng-Hui Zhu",
+            "Wei Xiao",
+            "Shang-Wen Li",
+            "Xiao-Kai Wei",
+            "Andrew O. Arnold",
+            "Xiang Ren"
+          ],
+          "year": 2021,
+          "date": "2021-10-16",
+          "citations": 0,
+          "arxiv_id": "2110.08534",
+          "paper_id": "ed8931af08ce757a92a01ed43a0619522e10e8ff",
+          "url": "https://arxiv.org/abs/2110.08534",
+          "abstract": "Pretrained language models (PTLMs) are typically learned over a large, static corpus and further fine-tuned for various downstream tasks. However, when deployed in the real world, a PTLM-based model must deal with data distributions that deviates from what the PTLM was initially trained on. In this paper, we study a lifelong language model pretraining challenge where a PTLM is continually updated so as to adapt to emerging data. Over a domain-incremental research paper stream and a chronologically-ordered tweet stream, we incrementally pretrain a PTLM with different continual learning algorithms, and keep track of the downstream task performance (after fine-tuning). We evaluate PTLM’s ability to adapt to new corpora while retaining learned knowledge in earlier corpora. Our experiments show distillation-based approaches to be most effective in retaining downstream performance in earlier domains. The algorithms also improve knowledge transfer, allowing models to achieve better downstream performance over latest data, and improve temporal generalization when distribution gaps exist between training and evaluation because of time. We believe our problem formulation, methods, and analysis will inspire future studies towards continual pretraining of language models.",
+          "subjects": []
+        },
+        {
+          "title": "A scalable, cost-effective and salt-rejecting MoS2/SA@melamine foam for continuous solar steam generation",
+          "authors": [
+            "Juanxiu Xiao",
+            "Yang Guo",
+            "W. Luo",
+            "Dong Wang",
+            "S. Zhong",
+            "Y. Yue",
+            "Caina Han",
+            "Rong-Xin Lv",
+            "Jianbo Feng",
+            "Jie-Qiong Wang",
+            "Wei Huang",
+            "Xinlong Tian",
+            "Wei Xiao",
+            "Yi-Jun Shen"
+          ],
+          "year": 2021,
+          "date": "2021-09-01",
+          "citations": 149,
+          "arxiv_id": null,
+          "paper_id": "fd43035111f43f826511301286843dfd590431a8",
+          "url": "https://www.semanticscholar.org/paper/fd43035111f43f826511301286843dfd590431a8",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Catalytic decomposition of methane to produce hydrogen: A review",
+          "authors": [
+            "Ze-Yu Fan",
+            "Wei Weng",
+            "Jing Zhou",
+            "D. Gu",
+            "Wei Xiao"
+          ],
+          "year": 2021,
+          "date": "2021-07-01",
+          "citations": 324,
+          "arxiv_id": null,
+          "paper_id": "3a918322f464f6af12eee2cc2761fe9b3d6246bb",
+          "url": "https://www.semanticscholar.org/paper/3a918322f464f6af12eee2cc2761fe9b3d6246bb",
+          "abstract": "Abstract The increasing demands of hydrogen and the recent discovery of large reserves of methane have prompted the conversion of methane to hydrogen. The challenges raised by intensive CO2 emission from the traditional conversion of methane have provoked emission-free hydrogen production from methane. The catalytic decomposition of methane (CDM) to produce hydrogen and advanced carbon hence comes into consideration due to the short process and environmental benignity. Although many researchers have made considerable progress in CDM research on the laboratory scale, CDM is still in its infancy in industrialization. The history of its development, fundamental mechanisms, and recent research progress in catalysts and catalytic systems are herein highlighted. The problems of catalytic interface degradation are reviewed, focusing on deactivation from coke deposition in the CDM process. The introduction of a liquid phase interface which can in-situ remove carbon products provides a new strategy for this process. Furthermore, the challenges and prospects for future research into novel CDM catalysts or catalyst systems are included.",
+          "subjects": []
+        },
+        {
+          "title": "The protein corona hampers the transcytosis of transferrin-modified nanoparticles through blood-brain barrier and attenuates their targeting ability to brain tumor.",
+          "authors": [
+            "Wei Xiao",
+            "Yazhen Wang",
+            "Hui-Lin Zhang",
+            "Yu-Wei Liu",
+            "Rou Xie",
+            "Xueqin He",
+            "Yang Zhou",
+            "Luqing Liang",
+            "Hui-Le Gao"
+          ],
+          "year": 2021,
+          "date": "2021-05-18",
+          "citations": 160,
+          "arxiv_id": null,
+          "paper_id": "feeec86b3a10df7d05d996f9988c83313e858203",
+          "url": "https://www.semanticscholar.org/paper/feeec86b3a10df7d05d996f9988c83313e858203",
+          "abstract": "The modification of targeting ligands on nanoparticles (NPs) is anticipated to enhance the delivery of therapeutics to diseased tissues. However, once exposed to the blood stream, NPs can immediately adsorb proteins to form the \"protein corona,\" which may greatly hinder the targeting ligand from binding to its receptor. For brain-targeting delivery, nanotherapeutics must traverse the blood-brain barrier (BBB) to enter the brain parenchyma and then target the diseased cells. However, it remains elusive whether, apart from receptor recognition, the protein corona can affect other processes involved in BBB transcytosis, such as endocytosis, intracellular trafficking, and exocytosis. Furthermore, the targeting ability of NPs toward diseased cells after transcytosis remains unclear. Herein, transferrin (Tf), a brain-targeting ligand, was coupled to NPs to evaluate BBB transcytosis and brain tumor targeting ability. Different impacts of the in vitro and in vivo protein corona on receptor targeting, lysosomal escape, and BBB transcytosis were found. The in vitro protein corona abolished the Tf-mediated effects of the abovementioned processes, whereas the in vivo protein corona attenuated these effects. After crossing the BBB, Tf retained its targeting specificity towards brain tumor cells. Together, these results revealed that several bound apolipoproteins, especially apolipoprotein A-I, may help NPs traverse the BBB, thereby providing novel insights into the development of brain-targeted delivery.",
+          "subjects": []
+        },
+        {
+          "title": "Constructing high-rate and long-life phosphorus/carbon anodes for potassium-ion batteries through rational nanoconfinement",
+          "authors": [
+            "Wei Xiao",
+            "Xi-Fei Li",
+            "Bin Cao",
+            "Gang Huang",
+            "C. Xie",
+            "Jian Qin",
+            "Huijuan Yang",
+            "Jing-Jing Wang",
+            "X. Sun"
+          ],
+          "year": 2021,
+          "date": "2021-05-01",
+          "citations": 68,
+          "arxiv_id": null,
+          "paper_id": "2e65a92e178b0b801e0f71759dab80649575533a",
+          "url": "https://www.semanticscholar.org/paper/2e65a92e178b0b801e0f71759dab80649575533a",
+          "abstract": "Abstract The development of stable and durable phosphorus anodes for potassium-ion batteries (PIBs) has been retarded by a sluggish reaction kinetics and a notorious volume change with an ambiguous reaction mechanism upon cycling. Herein, the phosphorus nanoparticles have been rationally encapsulated into a commercial porous carbon through an evaporation-condensation strategy. Benefitted from the improved structural integrity/stability of electronically/ionically insulating phosphorus in a conductive/robust carbon matrix with abundant K+/electron migration channels, the phosphorus/carbon anode material with an appropriate phosphorus content (59.4 wt%) would achieve a large initial charging capacity of 744 mA h g−1 at 100 mA g−1 and a highly reversible capacity of 212 mA h g−1 at 3200 mA g−1 over 10,000 cycles with a superior rate capability of 287 mA h g−1 at 11,200 mA g−1. Simultaneously, the electrochemical importance of phosphorus loading on potassium storage capability of derived phosphorus/carbon composites was also uncovered. Critically, the noticeable capacitive intercalation/extraction of K+ in carbon nanostructure would significantly boost the charge storage process and promote the electrochemical performance of phosphorus/carbon anode. In terms of reaction mechanism for phosphorus/carbon anode, the active phosphorus would prefer to proceed a potassiation below 0.5 V upon discharging and a depotassiation below 1.0 V upon charging, accompanied by a reversible emergence/decomposition of K4P3. This novel study shedding lights on nanostructure design and mechanism clarification of phosphorus anode would contribute to the development of high-energy and long-life PIBs in practical applications.",
+          "subjects": []
+        },
+        {
+          "title": "Direct Observation on p- to n-Type Transformation of Perovskite Surface Region during Defect Passivation Driving High Photovoltaic Efficiency",
+          "authors": [
+            "Shao-Bing Xiong",
+            "Zhangyu Hou",
+            "Shijie Zou",
+            "Xiaoshuang Lu",
+            "Jian-Ming Yang",
+            "Tianyu Hao",
+            "Zi-Hao Zhou",
+            "Jianhua Xu",
+            "Yihan Zeng",
+            "Wei Xiao",
+            "Wei Dong",
+            "Dan-Qin Li",
+            "Xiang Wang",
+            "Zhi-Gao Hu",
+            "Lin Sun",
+            "Yu-Ning Wu",
+            "Xian-Jie Liu",
+            "Li-Ming Ding",
+            "Zhen-Rong Sun",
+            "M. Fahlman",
+            "Q. Bao"
+          ],
+          "year": 2021,
+          "date": "2021-02-17",
+          "citations": 316,
+          "arxiv_id": null,
+          "paper_id": "bbc476ce262e2e41c9d2a4d2bed7bf160f72795f",
+          "url": "https://www.semanticscholar.org/paper/bbc476ce262e2e41c9d2a4d2bed7bf160f72795f",
+          "abstract": "Summary Perovskite solar cells (PSCs) suffer from significant nonradiative recombination, limiting their power conversion efficiencies. Here, for the first time, we directly observe a complete transformation of perovskite MAPbI3 surface region energetics from p- to n-type during defect passivation caused by natural additive capsaicin, attributed to the spontaneous formation of a p-n homojunction in perovskite active layer. We demonstrate that the p-n homojunction locates at ∼100 nm below perovskite surface. The energetics transformation and defect passivation promote charge transport in bulk perovskite layer and at perovskite/PCBM interface, suppressing both defect-assisted recombination and interface carrier recombination. As a result, an efficiency of 21.88% and a fill factor of 83.81% with excellent device stability are achieved, both values are the highest records for polycrystalline MAPbI3 based p-i-n PSCs reported to date. The proposed new concept of synergetic defect passivation and energetic modification via additive provides a huge potential for further improvement of PSC performance.",
+          "subjects": []
+        },
+        {
+          "title": "A New Type of Soft Pneumatic Torsional Actuator With Helical Chambers for Flexible Machines",
+          "authors": [
+            "Wei Xiao",
+            "D. Hu",
+            "Weixiong Chen",
+            "Gang Yang",
+            "Xu Han"
+          ],
+          "year": 2021,
+          "date": "2021-02-01",
+          "citations": 47,
+          "arxiv_id": null,
+          "paper_id": "a64abcbcc9bad52e21494c5cb519a89e60651434",
+          "url": "https://www.semanticscholar.org/paper/a64abcbcc9bad52e21494c5cb519a89e60651434",
+          "abstract": "\n Soft pneumatic actuators (SPAs) that can twist dominantly provide a promising solution for the design of soft robots due to their flexibility, compliance, and easy fabrication. However, the torsional SPAs also face challenges such as overpressure risk and small torsion angle. To tackle those challenges, a new type of torsional SPAs is designed based on the reversible, cooperative buckling of elastomer, which yields a torsion angle of 1.94 deg/mm and an output torque of 26 N .mm with a secure operation pressure. Moreover, this actuator can achieve a wide range of torsional motion by varying the structure parameters, including the height of actuators and the pitch of helical chambers. The relationship between structure parameters and actuator performance is investigated experimentally, and experimental results show that the torsion angle and output torque increase with the height growing from 20 to 44 mm, while decrease with the pitch rising from 75 to 150 mm. The effect of different materials used for constructing the actuator is also studied numerically, and results show that the output torque can be improved by changing the materials. Additionally, several soft machines constructed by utilizing the actuators as a torsional joint are able to perform different manipulating tasks, such as screwing the light bulb, grasping and rotating objects. The actuator developed in this paper is capable of extending the researches on SPAs and offering an alternative for the actuation of soft machines.",
+          "subjects": []
+        },
+        {
+          "title": "0D/2D Co3O4/TiO2 Z-Scheme heterojunction for boosted photocatalytic degradation and mechanism investigation",
+          "authors": [
+            "Yu-Ting Wang",
+            "Chengzhang Zhu",
+            "Gan-Cheng Zuo",
+            "Yang Guo",
+            "Wei Xiao",
+            "Yuxuan Dai",
+            "Ji-Jie Kong",
+            "Xiao-Ming Xu",
+            "Yuxuan Zhou",
+            "Aming Xie",
+            "Cheng Sun",
+            "Qi-Ming Xian"
+          ],
+          "year": 2020,
+          "date": "2020-12-05",
+          "citations": 371,
+          "arxiv_id": null,
+          "paper_id": "34a2da8c4633dceb5f7188acd1a4d81fcd3886a9",
+          "url": "https://www.semanticscholar.org/paper/34a2da8c4633dceb5f7188acd1a4d81fcd3886a9",
+          "abstract": "Abstract The development of stable, efficient photocatalyst for environmental antibiotics degradation is great significant and remains a major challenge. Herein, zero dimensional Co3O4 nanodots are grown in situ onto two dimensional TiO2 nanosheets, successfully producing a Z-scheme heterojunction Co3O4/TiO2 photocatalyst for the photocatalytic degradation of enrofloxacin. The synthesized nanohybrid exhibits superior photodegradation performance (0.0269 min−1 for enrofloxacin) and excellent stability (four cycles). The matched energy bands allow the formation of the Z-scheme heterojunction, and the built-in electric field provides the reaction driving force. The formed Z-scheme heterojunction can simultaneously inhibit photoinduced electron-hole recombination, boost photoinduced charge carrier transfer, and produce more active electrons and holes, therefore generating more active species for eventual photocatalytic degradation. In addition, a the possible enrofloxacin degradation pathway was proposed based on simulated calculations and GC MS analysis. This work can inspire further design and construction of Z-scheme heterojunction photocatalysts.",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Dimos V. Dimarogonas",
@@ -1661,6 +2314,23 @@
           ]
         },
         {
+          "title": "SOC-Net: Second-Order-Cone-Constrained Neural Networks",
+          "authors": [
+            "Seungseok Oh",
+            "Youngjae Min",
+            "Navid Azizan",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-25",
+          "citations": 0,
+          "arxiv_id": "2611.34136",
+          "paper_id": "126ea249c9728f894fbd9277981abbc0b31d2a0d",
+          "url": "https://arxiv.org/abs/2611.34136",
+          "abstract": "In many applications, neural networks must learn input-output maps that respect prior knowledge such as physical laws, safety requirements, and operating limits. These requirements constrain which outputs are admissible for a given input and often admit second-order cone (SOC) representations, including norm bounds and robust linear inequalities. Examples in control include friction cones, thrust bounds, and input-robust control barrier function (CBF) conditions. However, existing approaches to enforcing general input-dependent SOC constraints require a conic solver, an iterative scheme whose feasibility depends on convergence, or an interior feasible point for each input. We propose SOC-Net, a neural network architecture that enforces input-dependent SOC constraints by construction for every input, even outside the training distribution. SOC-Net projects an affine lifting of the backbone output onto the reachable slice of a fixed product of Lorentz cones and maps the correction back to the output space. For separable constraints, this projection splits into one projection per cone, and each is available in closed form or reduces to a single scalar equation, regardless of the cone dimension. We prove that SOC-Net retains the expressive power of the backbone network under regularity conditions and accommodates end-to-end training by standard backpropagation with an explicit Jacobian. Experiments on contact force allocation with friction constraints and 3-D obstacle avoidance with an input-robust CBF demonstrate that SOC-Net satisfies the constraints at every evaluated input, with lower evaluation latency than the tested solver-based and iterative baselines.",
+          "subjects": []
+        },
+        {
           "title": "Non-Myopic Safety Filtering with Learned Intervention Cost-to-Go",
           "authors": [
             "Johannes Autenrieb",
@@ -1678,9 +2348,394 @@
             "eess.SY",
             "cs.LG"
           ]
+        },
+        {
+          "title": "Non-Myopic Safety Filtering with Learned Intervention Cost-to-Go",
+          "authors": [
+            "J. Autenrieb",
+            "Mark Spiller",
+            "D. Silvestre",
+            "Namhoon Cho",
+            "J. Choi"
+          ],
+          "year": 2026,
+          "date": "2026-11-16",
+          "citations": 0,
+          "arxiv_id": "2611.21036",
+          "paper_id": "a9854302b91f4d558bd0e18b08fc9370b808f543",
+          "url": "https://arxiv.org/abs/2611.21036",
+          "abstract": "Control barrier function (CBF) safety filters minimize instantaneous deviation from a nominal control command, but a sequence of pointwise-minimal interventions need not minimize cumulative intervention effort. This paper proposes a discrete-time non-myopic safety filter using a learned approximation of the optimal intervention cost-to-go over CBF-admissible policies. The approximation enters through a relaxed Bellman-residual constraint, while the original barrier condition remains hard. Feasibility is equivalent to that of the conventional CBF filter, and forward invariance remains independent of approximation accuracy under the stated assumptions. We derive a trajectory-wise performance certificate that requires neither the optimal value function nor an approximation-error bound. Under additional approximation and horizon assumptions, a suboptimality bound contains an explicit endpoint approximation-error term together with accumulated tolerance and relaxation terms. Numerical results for a collision-avoidance problem show an approximately 50% reduction in mean cumulative intervention effort relative to conventional CBF filtering over 100 initial conditions not used during training or parameter selection. The improvement is consistent across three independently trained networks, while maintaining the prescribed safety constraints and requiring less online computation than the tested predictive filter.",
+          "subjects": []
+        },
+        {
+          "title": "Combinatorial Safety-Critical Coordination of Multi-Agent Systems via Mixed-Integer Responsibility Allocation and Control Barrier Functions",
+          "authors": [
+            "J. Autenrieb",
+            "Mark Spiller",
+            "Hyo-Sang Shin",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-03-05",
+          "citations": 0,
+          "arxiv_id": "2603.05762",
+          "paper_id": "f95a699e5cfa88bb1a89b4f455b2f3126a465063",
+          "url": "https://arxiv.org/abs/2603.05762",
+          "abstract": "This paper presents a hybrid safety-critical coordination architecture for multi-agent systems operating in dense environments. While control barrier functions (CBFs) provide formal safety guarantees, decentralized implementations typically rely on ego-centric safety filtering and may lead to redundant constraint enforcement and conservative collective behavior. To address this limitation, we introduce a combinatorial coordination layer formulated as a mixed-integer linear program (MILP) that assigns collision-avoidance responsibilities among agents. By explicitly distributing enforcement tasks, redundant reactions are eliminated and computational complexity is reduced. Each agent subsequently solves a reduced local quadratic program enforcing only its assigned constraints.",
+          "subjects": []
         }
       ],
-      []
+      [
+        {
+          "title": "Guidance of Gliding Vehicles with Energy Management Based on Approximate Prediction of Speed",
+          "authors": [
+            "Namhoon Cho",
+            "Youngil Kim",
+            "Hyo-Sang Shin",
+            "Youdan Kim"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "96a907983649a6e8cc7f0225687a6edab34c44ad",
+          "url": "https://www.semanticscholar.org/paper/96a907983649a6e8cc7f0225687a6edab34c44ad",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Learning Feasibility from Failure Data in Vision–Language–Action Models",
+          "authors": [
+            "Jeongeun Park",
+            "Jihwan Yoon",
+            "Byungwoo Jeon",
+            "Juhan Park",
+            "Namhoon Cho",
+            "Kyungjae Lee",
+            "Sangdoo Yun",
+            "Sung-Joon Choi"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "48eb30388ff561952b3b82c331fe1ba366e125e6",
+          "url": "https://www.semanticscholar.org/paper/48eb30388ff561952b3b82c331fe1ba366e125e6",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "APPROXIMATE THREE-DIMENSIONAL PATH GENERATION FOR UAV PATH-FOLLOWING",
+          "authors": [
+            "Namhoon Cho",
+            "Youdan Kim"
+          ],
+          "year": null,
+          "date": "",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "8896eb801a987b9ee36cf322124fc1a7d5715dbb",
+          "url": "https://www.semanticscholar.org/paper/8896eb801a987b9ee36cf322124fc1a7d5715dbb",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Contract2Reach: Discretization-Induced Contractive Dynamic Programming for High-Dimensional Hamilton-Jacobi Reachability",
+          "authors": [
+            "Jaeyoung Lee",
+            "Dong-Gun Lee",
+            "J. Choi",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-24",
+          "citations": 0,
+          "arxiv_id": "2611.32774",
+          "paper_id": "1f88c974c9aeda27546ca61a0ff275342e3d4129",
+          "url": "https://arxiv.org/abs/2611.32774",
+          "abstract": "Physics-informed neural networks (PINNs) enable undiscounted Hamilton-Jacobi (HJ) reachability analysis for high-dimensional systems, but their performance can be sensitive to hyperparameter choices and the underlying system dynamics. We introduce Contract2Reach, which recasts undiscounted finite-horizon reachability as a sequence of contractive fixed-point problems solved by backward time marching. Our formulation combines discretized temporal and spatial derivatives to construct a contractive mapping without introducing a discount factor. Under standard assumptions, we prove that the exact scheme converges to the unique viscosity solution as both the temporal and spatial step sizes tend to zero. Unlike PINNs, our training fits rollout-based value targets via a single regression, without backpropagating through spatial value gradients. In the neural implementation, adaptive zero-level-set sampling and conservative target combination address high-dimensional sample sparsity and false positives, respectively. Experiments on a parameterized vertical drone, a 13D quadrotor, and a 40D publisher-subscriber system show competitive performance against PINNs-based baselines. Boundary evaluations on the vertical drone and publisher-subscriber systems demonstrate improved fidelity and reduced learning-rate sensitivity, revealing errors that volume-based metrics can miss.",
+          "subjects": []
+        },
+        {
+          "title": "Gaussian Process Data-Driven Hamiltonian for Probabilistic Safe Set Construction",
+          "authors": [
+            "Seungseok Oh",
+            "Junho Kim",
+            "J. Choi",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-11-24",
+          "citations": 0,
+          "arxiv_id": "2611.31764",
+          "paper_id": "bc80d5054e24ce03bdbd23dc96f7e77037c60ff0",
+          "url": "https://arxiv.org/abs/2611.31764",
+          "abstract": "Hamilton-Jacobi (HJ) reachability is a general framework for verifying the safety of nonlinear systems, but it relies on an accurate dynamics model. The data-driven Hamiltonian (DDH) framework avoids system identification by lower-bounding the Hamiltonian directly from state-control-velocity data. However, it requires a Lipschitz bound on the unknown dynamics which is hard to certify from finite data, and as a single global constant this bound makes the computed safe sets conservative. We propose the Gaussian process data-driven Hamiltonian (GP-DDH), a fully data-driven framework that constructs safe sets with probabilistic guarantees under a GP prior on the dynamics. Furthermore, we suggest two methods to choose the confidence parameter $\\beta$, both mathematically guaranteed to underbound the Hamiltonian. The computed safe set lies inside the true one with posterior probability at least $1-\\Delta$ for any $\\Delta\\in(0,1)$. Numerical experiments show that GP-DDH recovers a bigger volume of the true safe set than DDH while still correctly providing a conservative approximation, even when DDH is given a Lipschitz constant computed from the true dynamics.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian Under Parametric Uncertainty",
+          "authors": [
+            "Zach Liu",
+            "Namhoon Cho",
+            "J. Choi"
+          ],
+          "year": 2026,
+          "date": "2026-11-19",
+          "citations": 0,
+          "arxiv_id": "2611.25356",
+          "paper_id": "0bd3fd6dd5e30285e8a74720754ecf2f5cd26e8a",
+          "url": "https://arxiv.org/abs/2611.25356",
+          "abstract": "Hamilton--Jacobi (HJ) reachability computes the states from which a system can be kept out of an unsafe region, but it requires knowledge of dynamics. The data-driven Hamiltonian (DDH), under a black-box dynamics setting, lower bounds the Hamiltonian directly from trajectory data, which produces a guaranteed conservative safe set. However, it needs a Lipschitz constant of the dynamics, and its bound loosens with the distance from the data. We consider dynamics that are linear in unknown parameters through a known feature vector, with a Gaussian prior on the parameters, and use this structure to construct a parametric DDH. From a few short trajectories with noisy velocity measurements, the parametric DDH lower-bounds the Hamiltonian at all states and costates with a probability of at least $1-\\delta$. The safe set obtained by replacing the Hamiltonian with this bound is then contained in the true safe set with the same probability. For control-affine systems, evaluating the bound amounts to a second-order cone program, so it can be solved efficiently within existing grid-based and neural PDE solvers. We demonstrate the approach on a two-state system and a six-state lunar lander.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian for Neural Optimal Control",
+          "authors": [
+            "Christopher A. Strong",
+            "Aswin Surya",
+            "Namhoon Cho",
+            "J. Choi",
+            "C. Tomlin"
+          ],
+          "year": 2026,
+          "date": "2026-10-26",
+          "citations": 0,
+          "arxiv_id": "2610.36378",
+          "paper_id": "bcd0e485c4b6057e7c0918162c5515590eb08ed4",
+          "url": "https://arxiv.org/abs/2610.36378",
+          "abstract": "Reinforcement learning (RL) has emerged as a prominent data-driven approach to optimal control, but suffers from sample inefficiency and sensitivity to the data distribution. In this paper, we propose an alternative approach grounded in the well-established Hamilton-Jacobi framework in optimal control theory. Rather than requiring an explicit analytical model of the system dynamics to evaluate the Hamiltonian, we replace this with a Data-Driven Hamiltonian (DDH) that can be applied to a broad class of optimal control problems. In contrast to standard RL approaches, the DDH provides a principled mechanism for quantifying and accounting for uncertainty in regions not covered by the data, requiring only minimal prior system information such as a Lipschitz constant. Additional prior system knowledge, when available, can be readily incorporated to improve performance. For higher-dimensional systems, we further introduce a physics-informed neural approximation of the value function, trained using a novel procedure that generates worst-case fictitious rollouts from the DDH. On an LQR problem, the DDH reaches near-optimal cost on every dataset we test, including random data on which offline RL methods remain far from optimal, and needs far fewer samples than online RL. On a nonlinear lunar lander benchmark, the DDH achieves an optimality gap relative to a trajectory-optimization reference that is less than one-third of those achieved by CQL and FQL, while matching SAC's performance with approximately $37\\times$ fewer samples.",
+          "subjects": []
+        },
+        {
+          "title": "Reachability-Guided Sequential Quadratic Programming-Guarded Model Predictive Path Integral for Safe Nonlinear Predictive Control",
+          "authors": [
+            "A. Didier",
+            "J. Choi",
+            "Namhoon Cho",
+            "C. Tomlin",
+            "M. Zeilinger"
+          ],
+          "year": 2026,
+          "date": "2026-10-03",
+          "citations": 0,
+          "arxiv_id": "2610.04406",
+          "paper_id": "ad2b93190944a1a3117154ee8dd1377251d45a66",
+          "url": "https://arxiv.org/abs/2610.04406",
+          "abstract": "Safe robot control often requires combining long-horizon performance optimization with hard state and input constraints, but existing approaches tend to address this tradeoff partially. Sampling-based model predictive control (MPC) methods such as model predictive path integral (MPPI) are effective in handling nonlinear and nonconvex environments, yet their finite-sample rollouts and unconstrained weighted-average update can return an unsafe control. Deterministic nonlinear MPC can explicitly incorporate constraints, but its real-time safety and performance depends strongly on warm starts and local convergence. Hamilton--Jacobi reachability (HJR) provides rigorous safety certificates, but offline value-function computation remains practical only for reduced-order models. We propose ReSQ-MPPI, a reachability-informed generation--refinement architecture that combines these complementary strengths. An HJR value function computed offline for a reduced-order model guides online MPPI sampling toward safe, promising trajectory candidates. The MPPI solution is then refined by a small number of sequential quadratic programming (SQP) iterations in a full-order MPC problem. A key observation is that the standard MPPI inference step is an unconstrained weighted least-squares problem; ReSQ-MPPI replaces it with a constrained MPC refinement that recovers the MPPI update when it is feasible and minimally modifies it otherwise. Simulations in cluttered navigation and autonomous racing environments demonstrate that ReSQ-MPPI improves safety and performance over standalone MPPI, MPC, and reachability-filtered sampling-based control baselines.",
+          "subjects": []
+        },
+        {
+          "title": "HJ-Gauss: A Monte-Carlo HJ Reachability Scheme",
+          "authors": [
+            "Lekan P. Molu",
+            "Venkatraman Renganathan",
+            "Namhoon Cho"
+          ],
+          "year": 2026,
+          "date": "2026-05-18",
+          "citations": 0,
+          "arxiv_id": "2605.18566",
+          "paper_id": "40867d3474c9574111bff859a90e479da52fda41",
+          "url": "https://arxiv.org/abs/2605.18566",
+          "abstract": "Backward reachable sets or tubes (BRS/Ts), evaluated with grid-based level-set methods over viscous Hamilton-Jacobi (HJ) equations, furnish principled reachability certificates for learning-enabled control. However, these methods incur an $O(M^n)$ memory cost, where $M$ is the number of grid points for every $n$-state dimension, which has precluded their applications in high-dimensional physical phenomena. Towards scalable reachability analysis, we propose a frozen-coefficient Picard iterative Gaussian sampling scheme: with a Cole-Hopf-type transformation, the HJ PDE effectively reduces to a sequence of linear heat equations, whose values are then iteratively recovered via Gaussian heat-kernel expectations. In this sentiment, Monte Carlo roll-outs over Gaussian densities ultimately recover the (approximate) HJ value and its spatial gradient. Ours is a storage- and discretization-free algorithm whose memory footprint scales (for \\textit{i.i.d} samples, $N$) as $N\\cdot n$; we show that sampling is a polynomial power law in $N$ and provide a conditional linear convergence analysis to the \\textit{consistent} viscosity solution. Furthermore, we provide a quasilinearization defect per iteration between frozen coefficient samples to make our HJ sampling scheme tight. Our theoretical machinery is rigorously benchmarked on rocket launch and Dubins pursuit-evasion (P-E) games over Holm-Bonferroni-informed experiments: for a $45D$-multi-rocket launch P-E game, we find an \\textit{almost zero} Picard residual floor. Certifying the safety of \\textbf{$100,000$} European starlings (\\textit{sturnus vulgaris}) in murmurations over their collective value functions reveals vacuole nucleation, cordon formation, and flock splitting on the resulting BRT zero-levelset phase topology as predator attacks evolve , demonstrating the scalability of our approach to large-scale multi-agent systems.",
+          "subjects": []
+        },
+        {
+          "title": "Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection",
+          "authors": [
+            "Soo Won Seo",
+            "K. Lee",
+            "Hyung-Hoon Cho",
+            "Taein Son",
+            "Namhoon Cho",
+            "Jun-Won Choi"
+          ],
+          "year": 2026,
+          "date": "2026-04-02",
+          "citations": 0,
+          "arxiv_id": "2604.02071",
+          "paper_id": "08b5eb3ca9ba4f4d9e461025ceb9d335610313cc",
+          "url": "https://arxiv.org/abs/2604.02071",
+          "abstract": "Human-Object Interaction (HOI) detection aims to localize human-object pairs and classify their interactions from a single image, a task that demands strong visual understanding and nuanced contextual reasoning. Recent approaches have leveraged Vision-Language Models (VLMs) to introduce semantic priors, significantly improving HOI detection performance. However, existing methods often fail to fully capitalize on the diverse contextual cues distributed across the entire scene. To overcome these limitations, we propose the Instance-centric Context Mining Network (InCoM-Net)-a novel framework that effectively integrates rich semantic knowledge extracted from VLMs with instance-specific features produced by an object detector. This design enables deeper interaction reasoning by modeling relationships not only within each detected instance but also across instances and their surrounding scene context. InCoM-Net comprises two core components: Instancecentric Context Refinement (ICR), which separately extracts intra-instance, inter-instance, and global contextual cues from VLM-derived features, and Progressive Context Aggregation (ProCA), which iteratively fuses these multicontext features with instance-level detector features to support high-level HOI reasoning. Extensive experiments on the HICO-DET and V-COCO benchmarks show that InCoM-Net achieves state-of-the-art performance, surpassing previous HOI detection methods. Code is available at https://github.com/nowuss/InCoM-Net.",
+          "subjects": []
+        },
+        {
+          "title": "Time-to-Go Inversion Guidance for Field-of-View Limited Impact Angle and Time Control",
+          "authors": [
+            "Qiu-Ya Li",
+            "Peng-Yu Wang",
+            "Yan-Ning Guo",
+            "Namhoon Cho",
+            "Chang-Hun Lee"
+          ],
+          "year": 2026,
+          "date": "2026",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "e7d2dcb9e638c1378d68f0fc49afbc2261fba5e3",
+          "url": "https://www.semanticscholar.org/paper/e7d2dcb9e638c1378d68f0fc49afbc2261fba5e3",
+          "abstract": "This article presents a time-to-go inversion guidance approach that achieves the simultaneous control of impact time and angle under field-of-view (FOV) constraints. First, a 2-D FOV-limited impact angle control guidance (IACG) law is inversely derived from an explicit time-to-go function. Next, the proposed 2-D FOV-limited IACG law is extended to the 3-D scenario by decoupling the engagement geometry into flight and impact planes. The unique advantage of the 2-D and 3-D FOV-limited IACG laws is that they can offer exact time-to-go predictions in closed-form. Using this property, FOV-limited impact time and angle control guidance (ITACG) laws can be easily developed for both 2-D and 3-D scenarios. Compared with similar studies, the proposed ITACG laws based on the time-to-go inversion guidance approach do not require any linearized approximations or numerical iterations, and thus possess less control effort, reduced computational complexity, and improved stability under large impact-angle errors. Finally, the effectiveness and superiority of the proposed guidance laws are validated through extensive numerical simulations.",
+          "subjects": []
+        },
+        {
+          "title": "Dual-stage risk-aware predictive control system for terrain following using unmanned aircraft with rangefinders",
+          "authors": [
+            "Pol Padilla",
+            "Namhoon Cho",
+            "A. Tsourdos"
+          ],
+          "year": 2026,
+          "date": "2026",
+          "citations": 0,
+          "arxiv_id": null,
+          "paper_id": "13ecb472127088f522ea9a2b5fb652ba00dfe8cf",
+          "url": "https://www.semanticscholar.org/paper/13ecb472127088f522ea9a2b5fb652ba00dfe8cf",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Hierarchical Vision Language Action Model Using Success and Failure Demonstrations",
+          "authors": [
+            "Jeongeun Park",
+            "Jihwan Yoon",
+            "Byungwoo Jeon",
+            "Juhan Park",
+            "Jin-Woo Shin",
+            "Namhoon Cho",
+            "Kyungjae Lee",
+            "Sangdoo Yun",
+            "Sung-Joon Choi"
+          ],
+          "year": 2025,
+          "date": "2025-12-03",
+          "citations": 0,
+          "arxiv_id": "2512.03913",
+          "paper_id": "d9c628227a7d39fd6efbd8f762de50e8f38713cc",
+          "url": "https://arxiv.org/abs/2512.03913",
+          "abstract": "Prior Vision-Language-Action (VLA) models are typically trained on teleoperated successful demonstrations, while discarding numerous failed attempts that occur naturally during data collection. However, these failures encode where and how policies can be fragile, information that can be exploited to improve robustness. We address this problem by leveraging mixed-quality datasets to learn failure-aware reasoning at planning time. We introduce VINE, a hierarchical vision-language-action model that separates high-level reasoning (System 2) from low-level control (System 1) under a hierarchical reinforcement learning formalism, making failures usable as a structured learning signal rather than noisy supervision. System 2 performs feasibility-guided tree search over a 2D scene-graph abstraction: it proposes subgoal transitions, predicts success probabilities from both successes and failures, and prunes brittle branches before execution, effectively casting plan evaluation as feasibility scoring. The selected subgoal sequence is then passed to System 1, which executes low-level actions without modifying the agent's core skills. Trained entirely from offline teleoperation data, VINE integrates negative experience directly into the decision loop. Across challenging manipulation tasks, this approach consistently improves success rates and robustness, demonstrating that failure data is an essential resource for converting the broad competence of VLAs into robust execution.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Hamiltonian for Direct Construction of Safe Set from Trajectory Data",
+          "authors": [
+            "J. Choi",
+            "Christopher A. Strong",
+            "Koushil Sreenath",
+            "Namhoon Cho",
+            "C. Tomlin"
+          ],
+          "year": 2025,
+          "date": "2025-04-04",
+          "citations": 0,
+          "arxiv_id": "2504.03233",
+          "paper_id": "78e4fb9fb90edd1a9d15154491e7f2bb542d3c81",
+          "url": "https://arxiv.org/abs/2504.03233",
+          "abstract": "In continuous-time optimal control, evaluating the Hamiltonian requires solving a constrained optimization problem using the system’s dynamics model. Hamilton-Jacobi reachability analysis for safety verification has demonstrated practical utility only when efficient evaluation of the Hamiltonian over a large state-time grid is possible. In this study, we introduce the concept of a data-driven Hamiltonian (DDH), which circumvents the need for an explicit dynamics model by relying only on mild prior knowledge (e.g., Lipschitz constants), thus enabling the construction of reachable sets directly from trajectory data. Recognizing that the Hamiltonian is the optimal inner product between a given costate and realizable state velocities, the DDH estimates the Hamiltonian using the worstcase realization of the velocity field based on the observed state trajectory data. This formulation ensures a conservative approximation of the true Hamiltonian for uncertain dynamics. The reachable set computed based on the DDH is also ensured to be a conservative approximation of the true reachable set. Next, we propose a data-efficient safe experiment framework for gradual expansion of safe sets using the DDH. This is achieved by iteratively conducting experiments within the computed data-driven safe set and updating the set using newly collected trajectory data. To demonstrate the capabilities of our approach, we showcase its effectiveness in safe flight envelope expansion for a tiltrotor vehicle transitioning from near-hover to forward flight.",
+          "subjects": []
+        },
+        {
+          "title": "Command governor for impact-angle guidance to fast targets under field-of-view constraint",
+          "authors": [
+            "Seokwon Lee",
+            "Namhoon Cho",
+            "Youdan Kim"
+          ],
+          "year": 2025,
+          "date": "2025",
+          "citations": 4,
+          "arxiv_id": null,
+          "paper_id": "9245daac994ea6e09c0e0d1f14a2a58e6df743db",
+          "url": "https://www.semanticscholar.org/paper/9245daac994ea6e09c0e0d1f14a2a58e6df743db",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Coverage Path Planning for Structural Inspections with UAV",
+          "authors": [
+            "Clément Laguerre",
+            "Hae-In Lee",
+            "Namhoon Cho",
+            "A. Tsourdos"
+          ],
+          "year": 2025,
+          "date": "2025",
+          "citations": 1,
+          "arxiv_id": null,
+          "paper_id": "7875e70f638700cd9103234ce92d07a6acbf3ac0",
+          "url": "https://www.semanticscholar.org/paper/7875e70f638700cd9103234ce92d07a6acbf3ac0",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Generalized Time-to-Go Inversion Guidance with Impact Time and Angle Constraints",
+          "authors": [
+            "Peng-Yu Wang",
+            "Chang-Hun Lee",
+            "Namhoon Cho",
+            "B. Wie"
+          ],
+          "year": 2024,
+          "date": "2024-11-25",
+          "citations": 38,
+          "arxiv_id": null,
+          "paper_id": "0bfe5b4e61a91b57330161ccdf280043e400d17c",
+          "url": "https://www.semanticscholar.org/paper/0bfe5b4e61a91b57330161ccdf280043e400d17c",
+          "abstract": "A major challenge in homing guidance is that accurately predicting the time to go for missiles is generally difficult, which limits the practical application of a certain class of guidance laws with impact-time constraints or cooperative capabilities. To address this issue, a generalized method referred to as the time-to-go inversion guidance is presented, where the time to go is first specified as an explicit function and then the corresponding guidance law is inversely derived. By employing this new method, a variety of guidance laws and their globally accurate time-to-go solutions can be developed, regardless of whether the impact-angle constraint is considered or not. Different from all existing studies, the proposed method addresses the problem of time-to-go estimation without relying on any linearizing approximations or numerical iterations. To enhance the practicality of the proposed method, it is augmented with bias commands to result in either the impact time control guidance law or the impact time and angle control guidance law. Numerical simulation results demonstrate the higher accuracy, larger feasible solution region, and lower computational demand of the proposed guidance laws even for the missiles with nonconstant speeds.",
+          "subjects": []
+        },
+        {
+          "title": "Generalized Gaussian Temporal Difference Error For Uncertainty-aware Reinforcement Learning",
+          "authors": [
+            "Seyeon Kim",
+            "Joonhun Lee",
+            "Namhoon Cho",
+            "Sung-Jun Han",
+            "Seungeon Baek"
+          ],
+          "year": 2024,
+          "date": "2024-08-05",
+          "citations": 0,
+          "arxiv_id": "2408.02295",
+          "paper_id": "b144e242dd66405368838f04d3b3bed9c5f0f6b1",
+          "url": "https://arxiv.org/abs/2408.02295",
+          "abstract": "Conventional uncertainty-aware temporal difference (TD) learning often models TD errors as zero-mean Gaussian. This assumption can miss the heavy-tailed and heteroscedastic residuals induced by bootstrapping and exploration. We introduce a state-conditioned shape head based on the Generalized Gaussian Distribution (GGD) and use a numerically modified GGD loss as an online surrogate for nonstationary TD residuals. We distinguish two mathematical facts that are sometimes conflated: the exact GGD likelihood is normalized for every $\\beta>0$, whereas its exponential density kernel is positive definite for $\\beta\\in(0,2]$. We use the learned shape to construct a simple monotone weighting heuristic and propose Batch Inverse Error Variance (BIEV) regularization from the variance and sample excess kurtosis of ensemble TD errors. Across continuous and discrete control benchmarks, the shape-aware variants improve over Gaussian-based variants in several settings, although the gains are task- and regime-dependent.",
+          "subjects": []
+        },
+        {
+          "title": "Π-ORFit: One-Pass Learning with Bregman Projection",
+          "authors": [
+            "Namhoon Cho",
+            "Youngjae Min",
+            "Hyo-Sang Shin",
+            "Navid Azizan"
+          ],
+          "year": 2024,
+          "date": "2024-07-10",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "cf34af6c203d177a9f78f61f5bccb6bb14116bbf",
+          "url": "https://www.semanticscholar.org/paper/cf34af6c203d177a9f78f61f5bccb6bb14116bbf",
+          "abstract": "This paper delves into the problem of one-pass learning, where the objective is to train a model on each datapoint in a stream while maintaining performance on past data without retraining on them. An existing approach to this problem in the context of overparameterized (underdetermined) models is Orthogonal Recursive Fitting (ORFit), which fits every new data point while maintaining predictions on previous datapoints by ensuring that parameter updates are orthogonal to the directions that are critical for past data (i.e., the direction of gradient of the model output with respect to the parameters, for those data). For overparameterized linear models, when initialized at zero, ORFit obtains the parameter vector that perfectly fits the data and has the minimum $\\ell^{2}$ -norm, among the infinitely many perfectly fitting parameter vectors. To generalize this and gain control over the selection of desired parameters, in this paper, we introduce Projected Orthogonal Recursive Fitting (Π-ORFit). We begin by characterizing all parameters that can precisely fit data in general vector-output linear models, employing a formalism based on nullspace projector matrices. This framework yields an alternative derivation of ORFit. Building on this, we further extend ORFit to learn a desired parameter by incorporating a Bregman projection into the update rule. Importantly, we show that the resulting parameter minimizes the potential function that defines the Bregman projection at each update step, enabling the selection of a desired parameter among the (infinitely many) candidates consistent with the data. We provide numerical experiments that validate our analytical findings and underscore the practical significance of this generalized approach.",
+          "subjects": []
+        },
+        {
+          "title": "Recursive Least Squares with Log-Determinant Divergence Regularisation for Online Inertia Identification",
+          "authors": [
+            "Namhoon Cho",
+            "T. Lee",
+            "Hyo-Sang Shin"
+          ],
+          "year": 2024,
+          "date": "2024-05-13",
+          "citations": 3,
+          "arxiv_id": null,
+          "paper_id": "2f3ba95fae8d27b7c87092ebead326c59f15714d",
+          "url": "https://www.semanticscholar.org/paper/2f3ba95fae8d27b7c87092ebead326c59f15714d",
+          "abstract": "This study presents a recursive algorithm for solving the regularised least squares problem for online identification of rigid body dynamic model parameters with emphasis on the physical consistency of estimated inertial parameters. One of the geometric approaches is to use a regulariser that represents how close the pseudo-inertia matrix is to a given reference on the feasible manifold in the regression problem. The proposed extension enables memory-efficient online learning in addition to the benefits of geometry-aware convex regularisation using the log-determinant divergence of the pseudo-inertia matrix. Also, the recursive version endows the estimator with the capability to deal with time-variation of parameters by introducing an optional forgetting mechanism. The characteristics of the recursive regularised least squares algorithm is demonstrated using the MIT Cheetah 3 leg swinging experiment dataset and compared to the existing batch optimisation method.",
+          "subjects": []
+        }
+      ]
     ],
     [
       "Johannes Autenrieb",
@@ -1779,7 +2834,7 @@
           ],
           "year": 2024,
           "date": "2024-01-25",
-          "citations": 122,
+          "citations": 0,
           "arxiv_id": "2401.14554",
           "paper_id": "8f4857384e0573e45e74154704fc89468ab17988",
           "url": "https://arxiv.org/abs/2401.14554",
@@ -1993,6 +3048,40 @@
       "J. Grizzle",
       [
         {
+          "title": "CLF-CBF Constraints for Real-Time Avoidance of Multiple Obstacles in Bipedal Locomotion and Navigation",
+          "authors": [
+            "Jinze Liu",
+            "Min-Zhe Li",
+            "J. Grizzle",
+            "Jiunn-Kai Huang"
+          ],
+          "year": 2023,
+          "date": "2023-10-01",
+          "citations": 17,
+          "arxiv_id": null,
+          "paper_id": "83c9c9c6c21f07e565b2d9e45b5a7630366ce1cb",
+          "url": "https://www.semanticscholar.org/paper/83c9c9c6c21f07e565b2d9e45b5a7630366ce1cb",
+          "abstract": "This paper presents a reactive planning system that allows a Cassie-series bipedal robot to avoid multiple non-overlapping obstacles via a single, continuously differentiable control barrier function (CBF). The overall system detects an individual obstacle via a height map derived from a LiDAR point cloud and computes an elliptical outer approximation, which is then turned into a CBF. The QP-CLF-CBF formalism developed by Ames et al. is applied to ensure that safe trajectories are generated. Safe planning in environments with multiple obstacles is demonstrated both in simulation and experimentally on the Cassie biped.",
+          "subjects": []
+        },
+        {
+          "title": "Robustness of Control Barrier Functions for Safety Critical Control",
+          "authors": [
+            "Xiangru Xu",
+            "P. Tabuada",
+            "J. Grizzle",
+            "A. Ames"
+          ],
+          "year": 2016,
+          "date": "2016-12-05",
+          "citations": 744,
+          "arxiv_id": "1612.01554",
+          "paper_id": "3098826a91ba89250332fa1de1881207e619d6ea",
+          "url": "https://arxiv.org/abs/1612.01554",
+          "abstract": "Abstract Barrier functions (also called certificates) have been an important tool for the verification of hybrid systems, and have also played important roles in optimization and multi-objective control. The extension of a barrier function to a controlled system results in a control barrier function. This can be thought of as being analogous to how Sontag extended Lyapunov functions to control Lypaunov functions in order to enable controller synthesis for stabilization tasks. A control barrier function enables controller synthesis for safety requirements specified by forward invariance of a set using a Lyapunov-like condition. This paper develops several important extensions to the notion of a control barrier function. The first involves robustness under perturbations to the vector field defining the system. Input-to-State stability conditions are given that provide for forward invariance, when disturbances are present, of a “relaxation” of set rendered invariant without disturbances. A control barrier function can be combined with a control Lyapunov function in a quadratic program to achieve a control objective subject to safety guarantees. The second result of the paper gives conditions for the control law obtained by solving the quadratic program to be Lipschitz continuous and therefore to gives rise to well-defined solutions of the resulting closed-loop system.",
+          "subjects": []
+        },
+        {
           "title": "Control Barrier Function Based Quadratic Programs for Safety Critical Systems",
           "authors": [
             "A. Ames",
@@ -2029,6 +3118,430 @@
           "subjects": []
         }
       ],
+      [
+        {
+          "title": "Demonstrating a Robust Walking Algorithm for Underactuated Bipedal Robots in Non-flat, Non-stationary Environments",
+          "authors": [
+            "Oluwami Dosunmu-Ogunbi",
+            "Aayushi Shrivastava",
+            "J. Grizzle"
+          ],
+          "year": 2024,
+          "date": "2024-03-04",
+          "citations": 0,
+          "arxiv_id": "2403.02486",
+          "paper_id": "3d464901afb39e322390515af46f217614c88840",
+          "url": "https://arxiv.org/abs/2403.02486",
+          "abstract": "This work explores an innovative algorithm designed to enhance the mobility of underactuated bipedal robots across challenging terrains, especially when navigating through spaces with constrained opportunities for foot support, like steps or stairs. By combining ankle torque with a refined angular momentum-based linear inverted pendulum model (ALIP), our method allows variability in the robot’s center of mass height. We employ a dual-strategy controller that merges virtual constraints for precise motion regulation across essential degrees of freedom with an ALIP-centric model predictive control (MPC) framework, aimed at enforcing gait stability. The effectiveness of our feedback design is demonstrated through its application on the Cassie bipedal robot, which features 20 degrees of freedom. Key to our implementation is the development of tailored nominal trajectories and an optimized MPC that reduces the execution time to under 500 microseconds—and, hence, is compatible with Cassie’s controller update frequency. This paper not only showcases the successful hardware deployment but also demonstrates a new capability, a bipedal robot using a moving walkway.",
+          "subjects": []
+        },
+        {
+          "title": "Stair Climbing Using the Angular Momentum Linear Inverted Pendulum Model and Model Predictive Control",
+          "authors": [
+            "Oluwami Dosunmu-Ogunbi",
+            "Aayush Shrivastava",
+            "G. Gibson",
+            "J. Grizzle"
+          ],
+          "year": 2023,
+          "date": "2023-07-05",
+          "citations": 0,
+          "arxiv_id": "2307.02448",
+          "paper_id": "6b314173bfd97084f4388a75a4b2d4a28f2fef43",
+          "url": "https://arxiv.org/abs/2307.02448",
+          "abstract": "A new control paradigm using angular momentum and foot placement as state variables in the linear inverted pendulum model has expanded the realm of possibilities for the control of bipedal robots. This new paradigm, known as the ALIP model, has shown effectiveness in cases where a robot's center of mass height can be assumed to be constant or near constant as well as in cases where there are no non-kinematic restrictions on foot placement. Walking up and down stairs violates both of these assumptions, where center of mass height varies significantly within a step and the geometry of the stairs restrict the effectiveness of foot placement. In this paper, we explore a variation of the ALIP model that allows the length of the virtual pendulum formed by the robot's stance foot and center of mass to follow smooth trajectories during a step. We couple this model with a control strategy constructed from a novel combination of virtual constraint-based control and a model predictive control algorithm to stabilize a stair climbing gait that does not soley rely on foot placement. Simulations on a 20-degree of freedom model of the Cassie biped in the SimMechanics simulation environment show that the controller is able to achieve periodic gait.",
+          "subjects": []
+        },
+        {
+          "title": "Exploring Kinodynamic Fabrics for Reactive Whole-Body Control of Underactuated Humanoid Robots",
+          "authors": [
+            "Alphonsus Adu-Bredu",
+            "G. Gibson",
+            "J. Grizzle"
+          ],
+          "year": 2023,
+          "date": "2023-03-07",
+          "citations": 0,
+          "arxiv_id": "2303.04279",
+          "paper_id": "ce25bc678e70170507b0da8727888a5a0f96da64",
+          "url": "https://arxiv.org/abs/2303.04279",
+          "abstract": "For bipedal humanoid robots to successfully operate in the real world, they must be competent at simultaneously executing multiple motion tasks while reacting to unforeseen external disturbances in real-time. We propose Kinodynamic Fabrics as an approach for the specification, solution and simultaneous execution of multiple motion tasks in real-time while being reactive to dynamism in the environment. Kinodynamic Fabrics allows for the specification of prioritized motion tasks as forced spectral semi-sprays and solves for desired robot joint accelerations at real-time frequencies. We evaluate the capabilities of Kinodynamic fabrics on diverse physically-challenging whole-body control tasks with a bipedal humanoid robot both in simulation and in the real-world. Kinodynamic Fabrics outperforms the state-of-the-art Quadratic Program based whole-body controller on a variety of whole-body control tasks on run-time and reactivity metrics in our experiments. Our open-source implementation of Kinodynamic Fabrics as well as robot demonstration videos can be found at this url: https://adubredu.github.io/kinofabs",
+          "subjects": []
+        },
+        {
+          "title": "Terrain-Adaptive, ALIP-Based Bipedal Locomotion Controller via Model Predictive Control and Virtual Constraints",
+          "authors": [
+            "G. Gibson",
+            "Oluwami Dosunmu-Ogunbi",
+            "Yu-Kai Gong",
+            "J. Grizzle"
+          ],
+          "year": 2021,
+          "date": "2021-09-30",
+          "citations": 0,
+          "arxiv_id": "2109.14862",
+          "paper_id": "1406abbae2831d8bef655641f83d2d47ac80fc6d",
+          "url": "https://arxiv.org/abs/2109.14862",
+          "abstract": "This paper presents a gait controller for bipedal robots to achieve highly agile walking over various terrains given local slope and friction cone information. Without these considerations, untimely impacts can cause a robot to trip and inadequate tangential reaction forces at the stance foot can cause slippages. We address these challenges by combining, in a novel manner, a model based on an Angular Momentum Linear Inverted Pendulum (ALIP) and a Model Predictive Control (MPC) foot placement planner that is executed by the method of virtual constraints. The process starts with abstracting from the full dynamics of a Cassie 3D bipedal robot, an exact low-dimensional representation of its center of mass dynamics, parameterized by angular momentum. Under a piecewise planar terrain assumption and the elimination of terms for the angular momentum about the robot's center of mass, the centroidal dynamics about the contact point become linear and have dimension four. Importantly, we include the intra-step dynamics at uniformly-spaced intervals in the MPC formulation so that realistic workspace constraints on the robot's evolution can be imposed from step-to-step. The output of the low-dimensional MPC controller is directly implemented on a high-dimensional Cassie robot through the method of virtual constraints. In experiments, we validate the performance of our control strategy for the robot on a variety of surfaces with varied inclinations and textures.",
+          "subjects": []
+        },
+        {
+          "title": "Versatile Dynamic Motion Generation Framework: Demonstration With a Crutch-Less Exoskeleton on Real-Life Obstacles at the Cybathlon 2020 With a Complete Paraplegic Person",
+          "authors": [
+            "V. Huynh",
+            "Guillaume Burger",
+            "Q. Dang",
+            "Raphaël Pelgé",
+            "Guilhem Boéris",
+            "J. Grizzle",
+            "A. Ames",
+            "Matthieu Masselin"
+          ],
+          "year": 2021,
+          "date": "2021-09-24",
+          "citations": 6,
+          "arxiv_id": null,
+          "paper_id": "f5676c3446b833670fe724b2496991633c21564b",
+          "url": "https://www.semanticscholar.org/paper/f5676c3446b833670fe724b2496991633c21564b",
+          "abstract": "Lower-limb exoskeletons are a promising option to increase the mobility of persons with leg impairments in a near future. However, it is still challenging for them to ensure the necessary stability and agility to face obstacles, particularly the variety that makes the urban environment. That is why most of the lower-limb exoskeletons must be used with crutches: the stability and agility features are deferred to the patient. Clinical experience shows that the use of crutches not only leads to shoulder pain and exhaustion, but also fully occupies the hands for daily tasks. In November 2020, Wandercraft presented Atalante Evolution, the first self-stabilized and crutch-less exoskeleton, to the powered exoskeleton race of the Cybathlon 2020 Global Edition. The Cybathlon aims at promoting research and development in the field of powered assistive technology to the public, contrary to the Paralympics where only participants with unpowered assistive technology are allowed. The race is designed to represent the challenges that a person could face every day in their environment: climbing stairs, walking through rough terrain, or descending ramps. Atalante Evolution is a 12 degree-of-freedom exoskeleton capable of moving dynamically with a complete paraplegic person. The challenge of this competition is to generate and execute new dynamic motions in a short time, to achieve different tasks. In this paper, an overview of Atalante Evolution system and of our framework for dynamic trajectory generation based on the direct collocation method will be presented. Next, the flexibility and efficiency of the dynamic motion generation framework are demonstrated by our tools developed for generating the important variety of stable motions required by the competition. A smartphone application has been developed to allow the pilot to choose between different modes and to control the motion direction according to the real situation to reach a destination. The advanced mechatronic design and the active cooperation of the pilot with the device will also be highlighted. As a result, Atalante Evolution allowed the pilot to complete four out of six obstacles, without crutches. Our developments lead to stable dynamic movements of the exoskeleton, hands-free walking, more natural stand-up and turning moves, and consequently a better physical condition of the pilot after the race compared to the challengers. The versatility and good results of these developments give hope that exoskeletons will soon be able to evolve in challenging everyday-life environments, allowing patients to live a normal life in complete autonomy.",
+          "subjects": []
+        },
+        {
+          "title": "A New Framework for Registration of Semantic Point Clouds from Stereo and RGB-D Cameras",
+          "authors": [
+            "Ray Zhang",
+            "Tzu-Yuan Lin",
+            "Chien-Erh Lin",
+            "Steven A. Parkison",
+            "William A. Clark",
+            "J. Grizzle",
+            "R. Eustice",
+            "Maani Ghaffari"
+          ],
+          "year": 2020,
+          "date": "2020-11-10",
+          "citations": 0,
+          "arxiv_id": "2012.03683",
+          "paper_id": "a8ea6d1af3f3ce8f75925941a4228d8e7cfdba2f",
+          "url": "https://arxiv.org/abs/2012.03683",
+          "abstract": "This paper reports on a novel nonparametric rigid point cloud registration framework, Semantic Continuous Visual Odometry (CVO), that jointly integrates geometric and semantic measurements such as color or semantic labels into the alignment process and does not require explicit data association. The point clouds are represented as nonparametric functions in a reproducible kernel Hilbert space. The alignment problem is formulated as maximizing the inner product between two functions, essentially a sum of weighted kernels, each of which exploits the local geometric and semantic features. As a result of the continuous models, analytical gradients can be computed, and a local solution can be obtained by optimization over the rigid body transformation group. Besides, we present a new point cloud alignment metric that is intrinsic to the proposed framework and takes into account geometric and semantic information. The evaluations using publicly available stereo and RGB-D datasets show that the proposed method outperforms state-of-the-art outdoor and indoor frame-to-frame registration methods. An open-source GPU implementation is also provided.",
+          "subjects": []
+        },
+        {
+          "title": "Improvements to Target-Based 3D LiDAR to Camera Calibration",
+          "authors": [
+            "Jiunn-Kai Huang",
+            "J. Grizzle"
+          ],
+          "year": 2019,
+          "date": "2019-10-07",
+          "citations": 0,
+          "arxiv_id": "1910.03126",
+          "paper_id": "87b155cf29132d053f5c0d7276ba0b4f40ae5335",
+          "url": "https://arxiv.org/abs/1910.03126",
+          "abstract": "The rigid-body transformation between a LiDAR and monocular camera is required for sensor fusion tasks, such as SLAM. While determining such a transformation is not considered glamorous in any sense of the word, it is nonetheless crucial for many modern autonomous systems. Indeed, an error of a few degrees in rotation or a few percent in translation can lead to 20 cm reprojection errors at a distance of 5 m when overlaying a LiDAR image on a camera image. The biggest impediments to determining the transformation accurately are the relative sparsity of LiDAR point clouds and systematic errors in their distance measurements. This paper proposes (1) the use of targets of known dimension and geometry to ameliorate target pose estimation in face of the quantization and systematic errors inherent in a LiDAR image of a target, (2) a fitting method for the LiDAR to monocular camera transformation that avoids the tedious task of target edge extraction from the point cloud, and (3) a “cross-validation study” based on projection of the 3D LiDAR target vertices to the corresponding corners in the camera image. The end result is a 50% reduction in projection error and a 70% reduction in its variance with respect to baseline.",
+          "subjects": []
+        },
+        {
+          "title": "Bayesian Spatial Kernel Smoothing for Scalable Dense Semantic Mapping",
+          "authors": [
+            "Lu Gan",
+            "Ray Zhang",
+            "J. Grizzle",
+            "R. Eustice",
+            "Maani Ghaffari"
+          ],
+          "year": 2019,
+          "date": "2019-09-10",
+          "citations": 0,
+          "arxiv_id": "1909.04631",
+          "paper_id": "2d6abfa55b93ab9f0a697e2d6f0088ee1edb8c16",
+          "url": "https://arxiv.org/abs/1909.04631",
+          "abstract": "This article develops a Bayesian continuous 3D semantic occupancy map from noisy point clouds by generalizing the Bayesian kernel inference model for building occupancy maps, a binary problem, to semantic maps, a multi-class problem. The proposed method provides a unified probabilistic model for both occupancy and semantic probabilities and nicely reverts to the original occupancy mapping framework when only one occupied class exists in obtained measurements. The Bayesian spatial kernel inference relaxes the independent grid assumption and brings smoothness and continuity to the map inference, enabling to exploit local correlations present in the environment and increasing the performance. The accompanying software uses multi-threading and vectorization, and runs at about 2 $\\mathrm{Hz}$ on a laptop CPU. Evaluations using multiple sequences of stereo camera and LiDAR datasets show that the proposed method consistently outperforms current baselines. We also present a qualitative evaluation using data collected with a bipedal robot platform on the University of Michigan - North Campus.",
+          "subjects": []
+        },
+        {
+          "title": "Contact-aided invariant extended Kalman filtering for robot state estimation",
+          "authors": [
+            "Ross Hartley",
+            "Maani Ghaffari Jadidi",
+            "R. Eustice",
+            "J. Grizzle"
+          ],
+          "year": 2019,
+          "date": "2019-04-19",
+          "citations": 0,
+          "arxiv_id": "1904.09251",
+          "paper_id": "b5e33d796b313a202200ab3715c68294509ceb04",
+          "url": "https://arxiv.org/abs/1904.09251",
+          "abstract": "Legged robots require knowledge of pose and velocity in order to maintain stability and execute walking paths. Current solutions either rely on vision data, which is susceptible to environmental and lighting conditions, or fusion of kinematic and contact data with measurements from an inertial measurement unit (IMU). In this work, we develop a contact-aided invariant extended Kalman filter (InEKF) using the theory of Lie groups and invariant observer design. This filter combines contact-inertial dynamics with forward kinematic corrections to estimate pose and velocity along with all current contact points. We show that the error dynamics follows a log-linear autonomous differential equation with several important consequences: (a) the observable state variables can be rendered convergent with a domain of attraction that is independent of the system’s trajectory; (b) unlike the standard EKF, neither the linearized error dynamics nor the linearized observation model depend on the current state estimate, which (c) leads to improved convergence properties and (d) a local observability matrix that is consistent with the underlying nonlinear system. Furthermore, we demonstrate how to include IMU biases, add/remove contacts, and formulate both world-centric and robo-centric versions. We compare the convergence of the proposed InEKF with the commonly used quaternion-based extended Kalman filter (EKF) through both simulations and experiments on a Cassie-series bipedal robot. Filter accuracy is analyzed using motion capture, while a LiDAR mapping experiment provides a practical use case. Overall, the developed contact-aided InEKF provides better performance in comparison with the quaternion-based EKF as a result of exploiting symmetries present in system.",
+          "subjects": []
+        },
+        {
+          "title": "Continuous Direct Sparse Visual Odometry from RGB-D Images",
+          "authors": [
+            "Maani Ghaffari Jadidi",
+            "William A. Clark",
+            "A. Bloch",
+            "R. Eustice",
+            "J. Grizzle"
+          ],
+          "year": 2019,
+          "date": "2019-04-03",
+          "citations": 0,
+          "arxiv_id": "1904.02266",
+          "paper_id": "cf52277d161166c026273183944cabdcc3b12034",
+          "url": "https://arxiv.org/abs/1904.02266",
+          "abstract": "This paper reports on a novel formulation and evaluation of visual odometry from RGB-D images. Assuming a static scene, the developed theoretical framework generalizes the widely used direct energy formulation (photometric error minimization) technique for obtaining a rigid body transformation that aligns two overlapping RGB-D images to a continuous formulation. The continuity is achieved through functional treatment of the problem and representing the process models over RGB-D images in a reproducing kernel Hilbert space; consequently, the registration is not limited to the specific image resolution and the framework is fully analytical with a closed-form derivation of the gradient. We solve the problem by maximizing the inner product between two functions defined over RGB-D images, while the continuous action of the rigid body motion Lie group is captured through the integration of the flow in the corresponding Lie algebra. Energy-based approaches have been extremely successful and the developed framework in this paper shares many of their desired properties such as the parallel structure on both CPUs and GPUs, sparsity, semi-dense tracking, avoiding explicit data association which is computationally expensive, and possible extensions to the simultaneous localization and mapping frameworks. The evaluations on experimental data and comparison with the equivalent energy-based formulation of the problem confirm the effectiveness of the proposed technique, especially, when the lack of structure and texture in the environment is evident.",
+          "subjects": []
+        },
+        {
+          "title": "Data-Driven Computation of Minimal Robust Control Invariant Set",
+          "authors": [
+            "Yuxiao Chen",
+            "Huei Peng",
+            "J. Grizzle",
+            "Necmiye Ozay"
+          ],
+          "year": 2018,
+          "date": "2018-12-01",
+          "citations": 46,
+          "arxiv_id": null,
+          "paper_id": "9aa5b9672a8266003630023bbacabd226051fbe6",
+          "url": "https://www.semanticscholar.org/paper/9aa5b9672a8266003630023bbacabd226051fbe6",
+          "abstract": "We propose a data-driven framework to compute an approximation of a minimal robust control invariant set (mRCI) for an uncertain dynamical system where the model of the system is also unknown and should be learned from data. First, the set of admissible models is characterized via a set of linear constraints extracted from the experimental data. Each model in the set of admissible models contains information about the nominal model, as well as the characterization of the model uncertainty, including additive and multiplicative uncertainties. Then an iterative algorithm based on robust optimization is proposed to simultaneously compute a minimal robust control invariant set while selecting an optimal model from the admissible set. The numerical results show that the proposed method greatly reduces the size of the invariant set compared to a benchmark method that sequentially selects a model with least squares and then computes the invariant set.",
+          "subjects": []
+        },
+        {
+          "title": "Feedback Control of a Cassie Bipedal Robot: Walking, Standing, and Riding a Segway",
+          "authors": [
+            "Yu-Kai Gong",
+            "Ross Hartley",
+            "Xing-Ye Da",
+            "Ayonga Hereid",
+            "Omar Harib",
+            "Jiunn-Kai Huang",
+            "J. Grizzle"
+          ],
+          "year": 2018,
+          "date": "2018-09-19",
+          "citations": 0,
+          "arxiv_id": "1809.07279",
+          "paper_id": "76a89e10661d5ccb96af2c76625c24e909ab3b84",
+          "url": "https://arxiv.org/abs/1809.07279",
+          "abstract": "The Cassie bipedal robot designed by Agility Robotics is providing academics with a common platform for sharing and comparing algorithms for locomotion, perception, and navigation. This paper focuses on feedback control for standing and walking using the methods of virtual constraints and gait libraries. The designed controller was implemented six weeks after the robot arrived at the University of Michigan and allowed it to stand in place as well as walk over sidewalks, grass, snow, sand, and burning brush. The controller for standing also enables the robot to ride a Segway. Software supporting the work in this paper is available on GitHub.",
+          "subjects": []
+        },
+        {
+          "title": "Rapid Trajectory optimization Using C-FROST with Illustration on a Cassie-Series Dynamic Walking Biped",
+          "authors": [
+            "Ayonga Hereid",
+            "Omar Harib",
+            "Ross Hartley",
+            "Yu-Kai Gong",
+            "J. Grizzle"
+          ],
+          "year": 2018,
+          "date": "2018-07-17",
+          "citations": 0,
+          "arxiv_id": "1807.06614",
+          "paper_id": "ea2a00f2d3bcbe39ebe8e3fa437eecd0186cee41",
+          "url": "https://arxiv.org/abs/1807.06614",
+          "abstract": "One of the big attractions of low-dimensional models for gait design has been the ability to compute solutions rapidly, whereas one of their drawbacks has been the difficulty in mapping the solutions back to the target robot. This paper presents a set of tools for rapidly determining solutions for “humanoids” without removing or lumping degrees of freedom. The main tools are: (1) C-FROST, an open-source C++ interface for FROST, a direct collocation optimization tool; and (2) multi-threading. The results will be illustrated on a 20-DoF floating-base model for a Cassie-series bipedal robot through numerical optimization and physical experiments.",
+          "subjects": []
+        },
+        {
+          "title": "Contact-Aided Invariant Extended Kalman Filtering for Legged Robot State Estimation",
+          "authors": [
+            "Ross Hartley",
+            "Maani Ghaffari Jadidi",
+            "J. Grizzle",
+            "R. Eustice"
+          ],
+          "year": 2018,
+          "date": "2018-05-26",
+          "citations": 0,
+          "arxiv_id": "1805.10410",
+          "paper_id": "ea626bf506b3efce37a32311f9370c3c551b7a7a",
+          "url": "https://arxiv.org/abs/1805.10410",
+          "abstract": "This paper derives a contact-aided inertial navigation observer for a 3D bipedal robot using the theory of invariant observer design. Aided inertial navigation is fundamentally a nonlinear observer design problem; thus, current solutions are based on approximations of the system dynamics, such as an Extended Kalman Filter (EKF), which uses a system's Jacobian linearization along the current best estimate of its trajectory. On the basis of the theory of invariant observer design by Barrau and Bonnabel, and in particular, the Invariant EKF (InEKF), we show that the error dynamics of the point contact-inertial system follows a log-linear autonomous differential equation; hence, the observable state variables can be rendered convergent with a domain of attraction that is independent of the system's trajectory. Due to the log-linear form of the error dynamics, it is not necessary to perform a nonlinear observability analysis to show that when using an Inertial Measurement Unit (IMU) and contact sensors, the absolute position of the robot and a rotation about the gravity vector (yaw) are unobservable. We further augment the state of the developed InEKF with IMU biases, as the online estimation of these parameters has a crucial impact on system performance. We evaluate the convergence of the proposed system with the commonly used quaternion-based EKF observer using a Monte-Carlo simulation. In addition, our experimental evaluation using a Cassie-series bipedal robot shows that the contact-aided InEKF provides better performance in comparison with the quaternion-based EKF as a result of exploiting symmetries present in the system dynamics.",
+          "subjects": []
+        },
+        {
+          "title": "Hybrid Contact Preintegration for Visual-Inertial-Contact State Estimation Using Factor Graphs",
+          "authors": [
+            "Ross Hartley",
+            "M. G. Jadidi",
+            "Lu Gan",
+            "Jiunn-Kai Huang",
+            "J. Grizzle",
+            "R. Eustice"
+          ],
+          "year": 2018,
+          "date": "2018-03-20",
+          "citations": 0,
+          "arxiv_id": "1803.07531",
+          "paper_id": "799a183f5612504dd05f385335e81e48a31e3f5a",
+          "url": "https://arxiv.org/abs/1803.07531",
+          "abstract": "The factor graph framework is a convenient modeling technique for robotic state estimation where states are represented as nodes, and measurements are modeled as factors. When designing a sensor fusion framework for legged robots, one often has access to visual, inertial, joint encoder, and contact sensors. While visual-inertial odometry has been studied extensively in this framework, the addition of a preintegrated contact factor for legged robots has been only recently proposed. This allowed for integration of encoder and contact measurements into existing factor graphs, however, new nodes had to be added to the graph every time contact was made or broken. In this work, to cope with the problem of switching contact frames, we propose a hybrid contact preintegration theory that allows contact information to be integrated through an arbitrary number of contact switches. The proposed hybrid modeling approach reduces the number of required variables in the nonlinear optimization problem by only requiring new states to be added alongside camera or selected keyframes. This method is evaluated using real experimental data collected from a Cassie-series robot where the trajectory of the robot produced by a motion capture system is used as a proxy for ground truth. The evaluation shows that inclusion of the proposed preintegrated hybrid contact factor alongside visual-inertial navigation systems improves estimation accuracy as well as robustness to vision failure, while its generalization makes it more accessible for legged platforms.",
+          "subjects": []
+        },
+        {
+          "title": "Symmetry in legged locomotion: a new method for designing stable periodic gaits",
+          "authors": [
+            "Hamed Razavi",
+            "A. Bloch",
+            "C. Chevallereau",
+            "J. Grizzle"
+          ],
+          "year": 2017,
+          "date": "2017-06-01",
+          "citations": 37,
+          "arxiv_id": null,
+          "paper_id": "ac1387cd8af6ea8567f6b97650c36f3e926f5e58",
+          "url": "https://www.semanticscholar.org/paper/ac1387cd8af6ea8567f6b97650c36f3e926f5e58",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Closed-form controlled invariant sets for pedestrian avoidance",
+          "authors": [
+            "Yasser Shoukry",
+            "P. Tabuada",
+            "Stephanie Tsuei",
+            "Mark B. Milam",
+            "J. Grizzle",
+            "A. Ames"
+          ],
+          "year": 2017,
+          "date": "2017-05-01",
+          "citations": 9,
+          "arxiv_id": null,
+          "paper_id": "8b8595dad297418dd8fe70a4747ba9ede1eb5386",
+          "url": "https://www.semanticscholar.org/paper/8b8595dad297418dd8fe70a4747ba9ede1eb5386",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Correct by construction design of autonomous vehicles through a barrier function method",
+          "authors": [
+            "Yuxiao Chen",
+            "Huei Peng",
+            "J. Grizzle"
+          ],
+          "year": 2017,
+          "date": "2017-05-01",
+          "citations": 2,
+          "arxiv_id": null,
+          "paper_id": "0bdce07c1bd54fe70700ef33b10157bc9296cef9",
+          "url": "https://www.semanticscholar.org/paper/0bdce07c1bd54fe70700ef33b10157bc9296cef9",
+          "abstract": "",
+          "subjects": []
+        },
+        {
+          "title": "Self-synchronization and self-stabilization of 3D bipedal walking gaits",
+          "authors": [
+            "C. Chevallereau",
+            "Hamed Razavi",
+            "Damien Six",
+            "Y. Aoustin",
+            "J. Grizzle"
+          ],
+          "year": 2017,
+          "date": "2017-02-23",
+          "citations": 0,
+          "arxiv_id": "1702.07312",
+          "paper_id": "dbf2ac1196c3c9649d971ae9097930e2dec7c14d",
+          "url": "https://arxiv.org/abs/1702.07312",
+          "abstract": "Abstract This paper seeks insight into stabilization mechanisms for periodic walking gaits in 3D bipedal robots. Based on this insight, a control strategy based on virtual constraints, which imposes coordination between joints rather than a temporal evolution, will be proposed for achieving asymptotic convergence toward a periodic motion. For planar bipeds with one degree of underactuation, it is known that a vertical displacement of the center of mass – with downward velocity at the step transition – inducesstability of a walking gait. This paper concerns the qualitative extension of this type of property to 3D walking with two degrees of underactuation. It is shown that a condition on the position of the center of mass in the horizontal plane at the transition between steps induces synchronization between the motions in the sagittal and frontal planes. A combination of the conditions for self-synchronization and vertical oscillations leads to stable gaits. The algorithm for self-stabilization of 3D walking gaits is first developed for a simplified model of a walking robot (an inverted pendulum with variable length legs), and then it is extended to a complex model of the humanoid robot Romeo using the notion of Hybrid Zero Dynamics. Simulations of the model of the robot illustrate the efficacy of the method and its robustness.",
+          "subjects": []
+        },
+        {
+          "title": "Experimental results for 3D bipedal robot walking based on systematic optimization of virtual constraints",
+          "authors": [
+            "B. Buss",
+            "K. Akbari Hamed",
+            "Brent A. Griffin",
+            "J. Grizzle"
+          ],
+          "year": 2016,
+          "date": "2016-07-06",
+          "citations": 40,
+          "arxiv_id": null,
+          "paper_id": "7ea769d42aff6a754c5bbf422cf87d3eab994d01",
+          "url": "https://www.semanticscholar.org/paper/7ea769d42aff6a754c5bbf422cf87d3eab994d01",
+          "abstract": "",
+          "subjects": []
+        }
+      ]
+    ],
+    [
+      "Xiaoyu Luo",
+      [
+        {
+          "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+          "authors": [
+            "Xiaoyu Luo",
+            "Berrydal Moshe",
+            "Ricardo de Castro"
+          ],
+          "date": "2026-12-15",
+          "citations": 0,
+          "arxiv_id": "2612.25131v1",
+          "url": "https://arxiv.org/abs/2612.25131v1",
+          "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+          "subjects": [
+            "eess.SY",
+            "math.OC"
+          ]
+        }
+      ],
+      []
+    ],
+    [
+      "Berrydal Moshe",
+      [
+        {
+          "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+          "authors": [
+            "Xiaoyu Luo",
+            "Berrydal Moshe",
+            "Ricardo de Castro"
+          ],
+          "date": "2026-12-15",
+          "citations": 0,
+          "arxiv_id": "2612.25131v1",
+          "url": "https://arxiv.org/abs/2612.25131v1",
+          "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+          "subjects": [
+            "eess.SY",
+            "math.OC"
+          ]
+        }
+      ],
+      []
+    ],
+    [
+      "Ricardo de Castro",
+      [
+        {
+          "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+          "authors": [
+            "Xiaoyu Luo",
+            "Berrydal Moshe",
+            "Ricardo de Castro"
+          ],
+          "date": "2026-12-15",
+          "citations": 0,
+          "arxiv_id": "2612.25131v1",
+          "url": "https://arxiv.org/abs/2612.25131v1",
+          "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+          "subjects": [
+            "eess.SY",
+            "math.OC"
+          ]
+        }
+      ],
       []
     ],
     [
@@ -2054,133 +3567,7 @@
           ]
         }
       ],
-      [
-        {
-          "title": "Amortized Nonlinear Model Predictive Control",
-          "authors": [
-            "Francesco Pillitteri",
-            "A. Bemporad"
-          ],
-          "year": 2026,
-          "date": "2026-06-04",
-          "citations": 0,
-          "arxiv_id": "2606.05840",
-          "paper_id": "b3752e5ffc60fd2704e94ab90390dd867463cd69",
-          "url": "https://arxiv.org/abs/2606.05840",
-          "abstract": "Nonlinear Model Predictive Control requires solving a constrained nonlinear program (NLP) in real-time at every sampling instant, a computational bottleneck that limits deployment on resource-constrained hardware or at high sampling rates. We address this challenge for the broad class of input-affine nonlinear systems to show that the optimal control move can be approximated by a state-dependent quadratic program (QP) whose cost parameters depend on the current state and reference. We propose a single-network residual-corrector architecture: a state-dependent analytic baseline provides initial QP parameters, and the network learns only the corrections needed to match the full NLP solution; the QP is solved by a differentiable interior-point layer, guaranteeing constraint satisfaction for the first control action. The network is trained offline on data generated by an NLP solver using a hybrid loss that combines supervised imitation and KKT-residual penalties. We validate the approach on a three-link planar robotic arm with Cartesian end-effector tracking, demonstrating orders-of-magnitude speedup over the NLP solver while maintaining comparable tracking performance.",
-          "subjects": []
-        },
-        {
-          "title": "The four spheres of value co-creation in humanitarian professional services",
-          "authors": [
-            "Francesco Pillitteri",
-            "E. Mazzola",
-            "M. Bruccoleri"
-          ],
-          "year": 2021,
-          "date": "2021-02-25",
-          "citations": 7,
-          "arxiv_id": null,
-          "paper_id": "7ab77a5b87e3bb0ca8009a6d4dbb31c6b83fbf56",
-          "url": "https://www.semanticscholar.org/paper/7ab77a5b87e3bb0ca8009a6d4dbb31c6b83fbf56",
-          "abstract": "Purpose – The study focuses on the value co-creation processes in humanitarian professional services provision, analysing the key enabling factors of beneficiaries’ participation, involved in long-term integration programmes (L-TIPs). Design/methodology/approach – Through an in-depth case study, the research looks at the practices of value co-creation in humanitarian professional services, considering both the perspectives of the professional service provider and beneficiary. Findings – In professional services beneficiary’s participation affects the success of the L-TIPs outcomes. Participation’s enablers can be classified into four different spheres, each belonging to different elements of professional service: the beneficiary, the professionals, the service design and the external environment. Research limitations/implications – This paper contributes to the literature on humanitarian operations & supply chain management. By focussing on an understudied phase of the disaster life-cycle management, it contributes to the theory of value co-creation by exploring new issues and drivers of beneficiary’s participation. Practical implications – This research has interesting implications for policymakers and humanitarian practitioners. First, guidelines for professionals’ behaviours and interventions should be designed as well as new practices and strategies should be adopted. Second, governments should avoid concentrating L-TIPs in few big humanitarian centres. Originality/value – The study focuses on an understudied stage of humanitarian operations, namely the L-TIPs, and uses this setting to build on the theory of value co-creation in professional services by identifying its enabling factors, clustered into four spheres, namely beneficiary, professional, service design and environmental.",
-          "subjects": []
-        },
-        {
-          "title": "Sicurezza ed Efficacia dell’ Inserto Ologen™ Nella Chirurgia Del Glaucoma: Risultati Di Uno Studio Prospettico Di Fase II.",
-          "authors": [
-            "A. Casuccio",
-            "F. Di Pace",
-            "S. Cillino",
-            "Francesco Pillitteri",
-            "Giovanni Cillino"
-          ],
-          "year": 2009,
-          "date": "2009",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "051b2a7c6cbe76e9b29039ee2f64b5071557cd11",
-          "url": "https://www.semanticscholar.org/paper/051b2a7c6cbe76e9b29039ee2f64b5071557cd11",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "One-year outcomes with new-generation multifocal intraocular lenses.",
-          "authors": [
-            "S. Cillino",
-            "A. Casuccio",
-            "F. Di Pace",
-            "Raffaella Morreale",
-            "Francesco Pillitteri",
-            "Giovanni Cillino",
-            "G. Lodato"
-          ],
-          "year": 2008,
-          "date": "2008-09-01",
-          "citations": 234,
-          "arxiv_id": null,
-          "paper_id": "03c542165df15faf1a3ca7a57ab9d7aeacb78f59",
-          "url": "https://www.semanticscholar.org/paper/03c542165df15faf1a3ca7a57ab9d7aeacb78f59",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "A five-year retrospective study of the epidemiological characteristics and visual outcomes of patients hospitalized for ocular trauma in a Mediterranean area",
-          "authors": [
-            "S. Cillino",
-            "A. Casuccio",
-            "F. Di Pace",
-            "Francesco Pillitteri",
-            "Giovanni Cillino"
-          ],
-          "year": 2008,
-          "date": "2008-04-22",
-          "citations": 49,
-          "arxiv_id": null,
-          "paper_id": "e4195f66a9c90b3a6b4e1479ac7716a7407dca30",
-          "url": "https://www.semanticscholar.org/paper/e4195f66a9c90b3a6b4e1479ac7716a7407dca30",
-          "abstract": "BackgroundTo determine the epidemiological characteristics and visual outcome of ocular trauma in southern Italy.MethodsAll cases of ocular trauma admitted to Department of Ophthalmology of Palermo University, Italy, from January 2001–December 2005 were retrospectively reviewed for open- or closed-globe injury (OGI or CGI). Data extracted included age, sex, residence, initial and final visual acuity (VA), cause and treatment of injury, hospitalization. The injuries were classified by Ocular Trauma Classification System (OTCS) and Birmingham Eye Trauma Terminology (BETT). We also referred to the Ocular Trauma Score (OTS) in evaluating the final visual outcome.ResultsOf the 298 eyes, there were 146 OGI and 152 CGI. Fifty eyes (16.8%) had an intraocular foreign body (IOFB). The annual incidence of eye injuries was 4.9 per 100,000. Most injuries occurred in men (84.6%, p < 0.0005), with an average age of 33.0 vs. 49.9 for women (p = 0.005). Cause of injury differed significantly by gender (p = 0.001) and urban vs. rural location (p = 0.009). The most frequent causes in men were outdoor activities related injuries (30.9%), work-related (25.4%), and sport-related (17.5%), and in women were home-related (52.2%) and outdoor activities related injuries (30.4%). In urban areas, road accidents were more frequent; in rural areas, work-related injuries were more frequent with a greater rate of IOFBs than in urban areas (p = 0.002).The incidence of OGI and CGI differed in work-related injuries (p < 0.0005), sport-related injuries (p < 0.0005), and assaults (p = 0.033). The final visual acuity was 20/40 (6/12) or better in 144 eyes (48.3%), 20/40–20/200 (6/12–6/60) in 90 eyes (30.2%), and <20/200 (6/60) or less in 46 eyes (15.5%). Eighteen eyes (6%) had a final acuity of no light perception. Of those eyes that presented with hand motion vision or better, 220 (86.6%) had a final vision of better than 20/200 (6/60). Initial visual acuity was found to be correlated with final visual acuity (Spearman's correlation coefficient = 0.658; p < 0.001). The likelihood of the final visual acuities in the OTS categories was correlated to that of the OTS study group in 12 of 14 cases (85.7%).ConclusionThis analysis provides insight into the epidemiology of patients hospitalized for ocular trauma. The findings indicate that ocular trauma is a significant cause of visual loss in this population.",
-          "subjects": []
-        },
-        {
-          "title": "Comfort visivo e indipendenza da occhiali con IOLs multifocali di nuova generazione: follow-up a 1 anno",
-          "authors": [
-            "G. Lodato",
-            "A. Casuccio",
-            "F. Di Pace",
-            "S. Cillino",
-            "Francesco Pillitteri",
-            "Giovanni Cillino"
-          ],
-          "year": 2008,
-          "date": "2008",
-          "citations": 0,
-          "arxiv_id": null,
-          "paper_id": "0286b02eb73499daf067db4c9835fe2a644bbd7a",
-          "url": "https://www.semanticscholar.org/paper/0286b02eb73499daf067db4c9835fe2a644bbd7a",
-          "abstract": "",
-          "subjects": []
-        },
-        {
-          "title": "Day care cataract surgery in Central and Southern Italy: a multicentric survey",
-          "authors": [
-            "S. Cillino",
-            "A. Casuccio",
-            "F. Di Pace",
-            "Francesco Pillitteri",
-            "Giovanni Cillino",
-            "G. Lodato"
-          ],
-          "year": 2007,
-          "date": "2007-02-01",
-          "citations": 9,
-          "arxiv_id": null,
-          "paper_id": "15edcd6ad9a3fa1f2e49d2a8cb55dd93f6a187e5",
-          "url": "https://www.semanticscholar.org/paper/15edcd6ad9a3fa1f2e49d2a8cb55dd93f6a187e5",
-          "abstract": "BackgroundCataract day surgery has rapidly gained worldwide acceptance, because the new surgical techniques and costs are generally lower than those involved in ordinary hospitalization. Cataract surgery serves as a proxy indicator of the trend towards day surgery hospitalization in Italy and, therefore, of regional variability in health-care delivery and cost. The aim of this study was to update the diffusion of cataract day surgery through various surgical ophthalmological centers in central and southern Italy during 2005.MethodsA two-stage stratified cluster sampling method was used to draw a sample of Cataract Surgery Unit from Ophthalmic Units of central and southern Italy. A questionnaire was sent to 25 cataract surgery centers in nine health districts that represented the range of establishments (public, private, accredited or otherwise) in which cataract surgery is performed. Data were collected on numbers of procedures performed in 2005, hospital admission type, time from the onset of cataract day surgery, surgical procedure, and presence of other surgical centers.ResultsThe response rate was 42% (10 surveys), resulting in at least one completed questionnaire for each of these 9 districts. There is a positive trend towards day surgery hospitalization in all surgical centers. The percentage of patients treated as outpatients during 2005 varied from 50–60% (Avellino, Naples, Campobasso), to 80–90% (Rome, Bari), up to 90–100% (Catania, Palermo, Siracusa and Trapani), with an increasing trend in all the centers studied. Few differences were found in surgical procedures, and these were statistically insignificant.ConclusionOur results confirm a positive trend towards day surgery in place of hospital inpatient admission for cataract surgery. This trend is expected to close the existing regional gap in Italy. Increased efficiency is an overriding need for the National Health Service in order to improve the rationalization of resources.",
-          "subjects": []
-        }
-      ]
+      []
     ],
     [
       "Flavia Sofia Acerbo",
@@ -2375,75 +3762,6 @@
         }
       ],
       []
-    ],
-    [
-      "Naifu Zhang",
-      [
-        {
-          "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
-          "authors": [
-            "Yibo Zhang",
-            "Naifu Zhang",
-            "Jinting Guan",
-            "Xiao Yu"
-          ],
-          "date": "2026-12-11",
-          "citations": 0,
-          "arxiv_id": "2612.18953v1",
-          "url": "https://arxiv.org/abs/2612.18953v1",
-          "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
-          "subjects": [
-            "eess.SY"
-          ]
-        }
-      ],
-      []
-    ],
-    [
-      "Jinting Guan",
-      [
-        {
-          "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
-          "authors": [
-            "Yibo Zhang",
-            "Naifu Zhang",
-            "Jinting Guan",
-            "Xiao Yu"
-          ],
-          "date": "2026-12-11",
-          "citations": 0,
-          "arxiv_id": "2612.18953v1",
-          "url": "https://arxiv.org/abs/2612.18953v1",
-          "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
-          "subjects": [
-            "eess.SY"
-          ]
-        }
-      ],
-      []
-    ],
-    [
-      "Xiao Yu",
-      [
-        {
-          "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
-          "authors": [
-            "Yibo Zhang",
-            "Naifu Zhang",
-            "Jinting Guan",
-            "Xiao Yu"
-          ],
-          "date": "2026-12-11",
-          "citations": 0,
-          "arxiv_id": "2612.18953v1",
-          "url": "https://arxiv.org/abs/2612.18953v1",
-          "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
-          "subjects": [
-            "eess.SY"
-          ]
-        }
-      ],
-      []
     ]
   ],
   "conferences": [
@@ -2477,7 +3795,7 @@
             "Nader Motee"
           ],
           "date": "2026-09-16",
-          "citations": 1,
+          "citations": 0,
           "arxiv_id": "2609.19330v1",
           "url": "https://arxiv.org/abs/2609.19330v1",
           "abstract": "Autonomous robots operating in partially observed environments must navigate safely while acquiring observations that improve future planning. Existing safety formulations generally reason primarily about geometry. Consequently, geometrically similar scene elements may induce comparable control responses despite having different semantic consequences. We present a semantic risk aware safe-active perception framework for navigation in attributed 3D Gaussian maps. Semantic attributes modulate an Average Value-at-Risk collision clearance model through class dependent risk weights, allowing safety-critical Gaussian primitives to receive greater influence in the composite barrier. The resulting weighted clearances are aggregated into a control barrier function, while a trajectory-relevant active perception barrier promotes observations that reduce geometric map uncertainty along the robot's anticipated motion. Both objectives are integrated in a unified CBF-QP that enforces semantic risk-aware collision avoidance as a hard constraint while relaxing information acquisition when it conflicts with safety or task progress. Experiments demonstrate efficient safety constraint, improved navigation through active perception, semantic dependent trajectory adaptation, and real-robot execution under Ackermann dynamics.",
@@ -2520,7 +3838,7 @@
             "Wenhao Luo"
           ],
           "date": "2026-07-17",
-          "citations": 2,
+          "citations": 0,
           "arxiv_id": "2607.16501v1",
           "url": "https://arxiv.org/abs/2607.16501v1",
           "abstract": "Safe model-based reinforcement learning (RL) often bridges control-theoretic analysis and RL for robots to safely explore (partially) unknown system dynamics while deriving control actions for task efficiency. The control performance and safety assurance typically rely on prior knowledge of partially modeled nominal system dynamics and the data-driven models that compensate for residual model uncertainties. However, existing methods often overlook the structure of residual model uncertainties (e.g., components affine in control), which could lead to overly conservative robot behaviors or invalid safety guarantees under the safe learning-based controllers. This paper proposes a safe reinforcement learning framework that learns control-affine dynamics with a certifiable data-driven safe policy using control barrier functions (CBF). Specifically, we first use Control-Affine Random Fourier Features (ARFF) to model robot dynamics in a control-affine form, which offers computational efficiency that scales with dataset size and reduces potential model bias for model-based reinforcement learning. Then, a model-free, efficient uncertainty quantification method using adaptive conformal prediction (ACP) is applied to quantify the uncertainty in the safety constraint arising from the learned control-affine dynamics. This allows for data-driven safety assurance amenable to principled and efficient controller synthesis with CBF. Simulation results on the cartpole and the 3D quadrotor platforms demonstrate the effectiveness of the proposed framework.",
@@ -6351,6 +7669,30 @@
       ],
       [
         {
+          "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+          "authors": [
+            "Yuze Cai",
+            "Zehao Wen",
+            "Justin Ely",
+            "Tuhin Basu",
+            "Yash Jangir",
+            "Homanga Bharadhwaj"
+          ],
+          "date": "2026-12-15",
+          "citations": 0,
+          "arxiv_id": "2612.25144v1",
+          "url": "https://arxiv.org/abs/2612.25144v1",
+          "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
+          "subjects": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "venue": "CoRL",
+          "venue_year": "2026",
+          "is_cbf": false,
+          "is_robotics": true
+        },
+        {
           "title": "Plann3r: Predicting Planning Costs Grounded in 3D",
           "authors": [
             "Aditya Vadali",
@@ -7277,26 +8619,6 @@
           "subjects": [
             "cs.RO",
             "cs.CV"
-          ],
-          "venue": "CoRL",
-          "venue_year": "2026",
-          "is_cbf": false,
-          "is_robotics": true
-        },
-        {
-          "title": "Flip Anything with Agentic Robotics Self-Learning",
-          "authors": [
-            "Shuangyu Xie",
-            "Kaiyuan Chen",
-            "Ken Goldberg"
-          ],
-          "date": "2026-11-09",
-          "citations": 0,
-          "arxiv_id": "2611.11941v1",
-          "url": "https://arxiv.org/abs/2611.11941v1",
-          "abstract": "Flipping is a fundamental robotic manipulation skill that requires reorienting a target object in a stable pose on a planar support surface by rotating it 180$^\\circ$ about an axis parallel to the support surface -- think of flipping a coin from heads to tails. Although flipping is a common objective in industrial tasks such as parts inspection, mechanical assembly, and tool use, coding a bimanual robot with grippers to flip diverse objects is a significant challenge. In this paper, we show that a coding agent can autonomously develop and refine object-flipping strategies through iterative learning in physics simulations across diverse object geometries. Progressive skill acquisition, from basic handover to toppling and pushing, robust grasping and sensing, and thin-object manipulation with recovery, improves task success from 24.7% to 95.0%. The resulting graph-based code integrates high-level strategy selection with reactive control, enabling multi-stage flipping on physical robots.",
-          "subjects": [
-            "cs.RO"
           ],
           "venue": "CoRL",
           "venue_year": "2026",
